@@ -1,6 +1,7 @@
 import NorthStarProofs
 import NorthStarProofs.Campaign3Mod360360
 import NorthStarProofs.Campaign4CollatzAndSchur
+import NorthStarProofs.Campaign4Mod16384
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -133,3 +134,5 @@ import NorthStarProofs.Campaign4CollatzAndSchur
 #print axioms NorthStarProofs.Campaign4.schur3_lower_bound_13
 #print axioms NorthStarProofs.Campaign4.schur4_lower_bound_44
 #print axioms NorthStarProofs.Campaign4.schur5_lower_bound_160
+#print axioms NorthStarProofs.Campaign4.collatz_mod16384_drop_count_verified
+#print axioms NorthStarProofs.Campaign4.collatz_mod16384_universal_drop

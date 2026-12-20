@@ -1,0 +1,195 @@
+{
+  "complexes": {
+    "MSA-2_QAD_6UKM": {
+      "compound_id": "MSA-2_QAD_6UKM",
+      "label": "Native MSA-2 (6UKM QAD)",
+      "smiles": "COc1cc2cc(C(=O)CCC(=O)O)sc2cc1OC",
+      "cip_label": "Achiral",
+      "qsar_pActivity": 5.39,
+      "qed": 0.805,
+      "stoichiometry": "2:1 (Homodimer Chains A+B + 2 symmetric COO- ligands)",
+      "total_ligand_charge_e": -2,
+      "num_heavy_atoms_per_ligand": 20,
+      "pose_meta": {
+        "pose_method": "exact_6UKM_crystal_QAD_plus_2_654_symop",
+        "core_rmsd_vs_6UKM_QAD_A": 0.0
+      },
+      "n_snapshots": 20,
+      "dG_bind_total_mean": -119.705,
+      "dG_bind_total_sd": 7.002,
+      "dG_bind_per_lig_mean": -59.852,
+      "dG_bind_per_lig_sd": 3.501,
+      "ligand_efficiency_kcal_per_HA": -2.993,
+      "dE_vdW_mean": -78.21,
+      "dE_vdW_sd": 3.813,
+      "dE_elec_mean": -111.863,
+      "dE_elec_sd": 17.469,
+      "dG_GB_mean": 82.874,
+      "dG_GB_sd": 12.079,
+      "dG_SA_mean": -12.507,
+      "dG_SA_sd": 0.176,
+      "dG_lig_lig_coop_mean": -7.135,
+      "dG_lig_lig_coop_sd": 1.396,
+      "max_bonded_cancel_err_kcal": 6.203038083185675e-12,
+      "cip_pass_A": "20/20",
+      "cip_pass_B": "20/20",
+      "mean_contacts_A": {
+        "Arg238_COO_A": 2.779,
+        "Arg238_COO_B": 2.81,
+        "Thr263_A": 3.249,
+        "Thr263_B": 2.894,
+        "Ser162_A": 2.783,
+        "Ser162_B": 3.191,
+        "Tyr167_pi_A": 6.153,
+        "Tyr167_pi_B": 5.798,
+        "LigA_LigB_pi_centroid_A": 3.771
+      },
+      "wall_time_s": 120.5
+    },
+    "NSP-STING-01": {
+      "compound_id": "NSP-STING-01",
+      "label": "NSP-STING-01 (4-F,5-Br cis-cPr)",
+      "smiles": "COc1cc2sc(C(=O)[C@H]3C[C@H]3C(=O)O)cc2c(F)c1Br",
+      "cip_label": "(1S,2R)-cis",
+      "qsar_pActivity": 5.9206,
+      "qed": 0.83,
+      "stoichiometry": "2:1 (Homodimer Chains A+B + 2 symmetric COO- ligands)",
+      "total_ligand_charge_e": -2,
+      "num_heavy_atoms_per_ligand": 21,
+      "pose_meta": {
+        "mcs_heavy_atoms": 18,
+        "core_rmsd_vs_6UKM_QAD_A": 0.1894,
+        "min_protein_heavy_dist_A": 2.56,
+        "min_ligA_ligB_dist_A": 3.462,
+        "clash_penalty_prot": 0.0,
+        "clash_penalty_ll": 0.0,
+        "mmff94s_energy_kcal": 36.071,
+        "cip_A": [
+          [
+            9,
+            "S"
+          ],
+          [
+            11,
+            "R"
+          ]
+        ],
+        "cip_B": [
+          [
+            9,
+            "S"
+          ],
+          [
+            11,
+            "R"
+          ]
+        ]
+      },
+      "n_snapshots": 20,
+      "dG_bind_total_mean": -102.665,
+      "dG_bind_total_sd": 4.275,
+      "dG_bind_per_lig_mean": -51.332,
+      "dG_bind_per_lig_sd": 2.137,
+      "ligand_efficiency_kcal_per_HA": -2.444,
+      "dE_vdW_mean": -81.399,
+      "dE_vdW_sd": 4.196,
+      "dE_elec_mean": -51.355,
+      "dE_elec_sd": 12.613,
+      "dG_GB_mean": 42.435,
+      "dG_GB_sd": 13.322,
+      "dG_SA_mean": -12.347,
+      "dG_SA_sd": 0.192,
+      "dG_lig_lig_coop_mean": -8.145,
+      "dG_lig_lig_coop_sd": 1.053,
+      "max_bonded_cancel_err_kcal": 7.570832849523867e-12,
+      "cip_pass_A": "20/20",
+      "cip_pass_B": "20/20",
+      "mean_contacts_A": {
+        "Arg238_COO_A": 2.781,
+        "Arg238_COO_B": 2.758,
+        "Thr263_A": 3.88,
+        "Thr263_B": 3.381,
+        "Ser162_A": 4.144,
+        "Ser162_B": 4.291,
+        "Tyr167_pi_A": 5.976,
+        "Tyr167_pi_B": 5.741,
+        "LigA_LigB_pi_centroid_A": 3.793
+      },
+      "wall_time_s": 126.6
+    },
+    "NSP-STING-02": {
+      "compound_id": "NSP-STING-02",
+      "label": "NSP-STING-02 (4-F,5-Cl cis-cPr)",
+      "smiles": "COc1cc2sc(C(=O)[C@H]3C[C@H]3C(=O)O)cc2c(F)c1Cl",
+      "cip_label": "(1S,2R)-cis",
+      "qsar_pActivity": 5.8854,
+      "qed": 0.871,
+      "stoichiometry": "2:1 (Homodimer Chains A+B + 2 symmetric COO- ligands)",
+      "total_ligand_charge_e": -2,
+      "num_heavy_atoms_per_ligand": 21,
+      "pose_meta": {
+        "mcs_heavy_atoms": 18,
+        "core_rmsd_vs_6UKM_QAD_A": 0.1893,
+        "min_protein_heavy_dist_A": 2.706,
+        "min_ligA_ligB_dist_A": 3.463,
+        "clash_penalty_prot": 0.0,
+        "clash_penalty_ll": 0.0,
+        "mmff94s_energy_kcal": 39.374,
+        "cip_A": [
+          [
+            9,
+            "S"
+          ],
+          [
+            11,
+            "R"
+          ]
+        ],
+        "cip_B": [
+          [
+            9,
+            "S"
+          ],
+          [
+            11,
+            "R"
+          ]
+        ]
+      },
+      "n_snapshots": 20,
+      "dG_bind_total_mean": -118.318,
+      "dG_bind_total_sd": 2.935,
+      "dG_bind_per_lig_mean": -59.159,
+      "dG_bind_per_lig_sd": 1.468,
+      "ligand_efficiency_kcal_per_HA": -2.817,
+      "dE_vdW_mean": -77.503,
+      "dE_vdW_sd": 4.733,
+      "dE_elec_mean": -112.689,
+      "dE_elec_sd": 15.524,
+      "dG_GB_mean": 84.218,
+      "dG_GB_sd": 12.95,
+      "dG_SA_mean": -12.344,
+      "dG_SA_sd": 0.108,
+      "dG_lig_lig_coop_mean": -8.272,
+      "dG_lig_lig_coop_sd": 0.766,
+      "max_bonded_cancel_err_kcal": 4.945377440890297e-12,
+      "cip_pass_A": "20/20",
+      "cip_pass_B": "20/20",
+      "mean_contacts_A": {
+        "Arg238_COO_A": 2.793,
+        "Arg238_COO_B": 2.784,
+        "Thr263_A": 2.897,
+        "Thr263_B": 2.855,
+        "Ser162_A": 4.068,
+        "Ser162_B": 4.179,
+        "Tyr167_pi_A": 5.993,
+        "Tyr167_pi_B": 5.863,
+        "LigA_LigB_pi_centroid_A": 3.76
+      },
+      "wall_time_s": 231.1
+    }
+  },
+  "charge_policy_disclosure": "CHARGE POLICY DISCLOSURE: AmberTools (sqm) AM1-BCC unavailable (AmberTools (sqm/antechamber) not installed on workstation.). Assigned RDKit MMFF94 partial charges (net charge -1.000000 e/ligand, -2.0 e total for 2:1 dimer) with OpenFF Sage (openff-2.2.0).",
+  "max_bonded_cancel_err_global_kcal": 7.570832849523867e-12,
+  "max_nb_split_err_global_kcal": 0.03107
+}

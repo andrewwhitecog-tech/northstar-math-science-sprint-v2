@@ -1,0 +1,1001 @@
+{
+  "timestamp_utc": "2026-12-20T16:23:09Z",
+  "cube_depth_per_branch": 5,
+  "cubes_per_branch": 32,
+  "total_cubes": 64,
+  "conflict_budget_per_cube": 75000,
+  "branches": {
+    "A": {
+      "branch": "A",
+      "vars": 13020,
+      "clauses": 30069,
+      "cube_vars": 5,
+      "cubes_total": 32,
+      "cubes_unsat": 8,
+      "cubes_sat": 0,
+      "total_conflicts": 1800019,
+      "wall_time_sec": 216.513,
+      "cube_results": [
+        {
+          "branch": "A",
+          "cube_id": 0,
+          "assumptions": [
+            -363,
+            -481,
+            -601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 23.355,
+          "conflicts": 75000,
+          "propagations": 23845354
+        },
+        {
+          "branch": "A",
+          "cube_id": 1,
+          "assumptions": [
+            363,
+            -481,
+            -601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 29.016,
+          "conflicts": 75000,
+          "propagations": 23926001
+        },
+        {
+          "branch": "A",
+          "cube_id": 2,
+          "assumptions": [
+            -363,
+            481,
+            -601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 29.123,
+          "conflicts": 75001,
+          "propagations": 24289548
+        },
+        {
+          "branch": "A",
+          "cube_id": 3,
+          "assumptions": [
+            363,
+            481,
+            -601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 27.569,
+          "conflicts": 75002,
+          "propagations": 23257504
+        },
+        {
+          "branch": "A",
+          "cube_id": 4,
+          "assumptions": [
+            -363,
+            -481,
+            601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 38.075,
+          "conflicts": 75000,
+          "propagations": 24417054
+        },
+        {
+          "branch": "A",
+          "cube_id": 5,
+          "assumptions": [
+            363,
+            -481,
+            601,
+            -171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 34.323,
+          "conflicts": 75003,
+          "propagations": 23360956
+        },
+        {
+          "branch": "A",
+          "cube_id": 6,
+          "assumptions": [
+            -363,
+            481,
+            601,
+            -171,
+            -49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.087,
+          "conflicts": 0,
+          "propagations": 645
+        },
+        {
+          "branch": "A",
+          "cube_id": 7,
+          "assumptions": [
+            363,
+            481,
+            601,
+            -171,
+            -49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.079,
+          "conflicts": 0,
+          "propagations": 645
+        },
+        {
+          "branch": "A",
+          "cube_id": 8,
+          "assumptions": [
+            -363,
+            -481,
+            -601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 33.18,
+          "conflicts": 75001,
+          "propagations": 22994760
+        },
+        {
+          "branch": "A",
+          "cube_id": 9,
+          "assumptions": [
+            363,
+            -481,
+            -601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 37.447,
+          "conflicts": 75000,
+          "propagations": 24166610
+        },
+        {
+          "branch": "A",
+          "cube_id": 10,
+          "assumptions": [
+            -363,
+            481,
+            -601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 46.505,
+          "conflicts": 75000,
+          "propagations": 24243817
+        },
+        {
+          "branch": "A",
+          "cube_id": 11,
+          "assumptions": [
+            363,
+            481,
+            -601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 47.726,
+          "conflicts": 75000,
+          "propagations": 24587667
+        },
+        {
+          "branch": "A",
+          "cube_id": 12,
+          "assumptions": [
+            -363,
+            -481,
+            601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 43.666,
+          "conflicts": 75001,
+          "propagations": 22361711
+        },
+        {
+          "branch": "A",
+          "cube_id": 13,
+          "assumptions": [
+            363,
+            -481,
+            601,
+            171,
+            -49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 42.852,
+          "conflicts": 75001,
+          "propagations": 22585752
+        },
+        {
+          "branch": "A",
+          "cube_id": 14,
+          "assumptions": [
+            -363,
+            481,
+            601,
+            171,
+            -49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.076,
+          "conflicts": 0,
+          "propagations": 643
+        },
+        {
+          "branch": "A",
+          "cube_id": 15,
+          "assumptions": [
+            363,
+            481,
+            601,
+            171,
+            -49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.105,
+          "conflicts": 0,
+          "propagations": 643
+        },
+        {
+          "branch": "A",
+          "cube_id": 16,
+          "assumptions": [
+            -363,
+            -481,
+            -601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.74,
+          "conflicts": 75000,
+          "propagations": 22989224
+        },
+        {
+          "branch": "A",
+          "cube_id": 17,
+          "assumptions": [
+            363,
+            -481,
+            -601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 32.684,
+          "conflicts": 75000,
+          "propagations": 24591503
+        },
+        {
+          "branch": "A",
+          "cube_id": 18,
+          "assumptions": [
+            -363,
+            481,
+            -601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 30.645,
+          "conflicts": 75002,
+          "propagations": 23891892
+        },
+        {
+          "branch": "A",
+          "cube_id": 19,
+          "assumptions": [
+            363,
+            481,
+            -601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.759,
+          "conflicts": 75002,
+          "propagations": 23805282
+        },
+        {
+          "branch": "A",
+          "cube_id": 20,
+          "assumptions": [
+            -363,
+            -481,
+            601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 30.873,
+          "conflicts": 75001,
+          "propagations": 24206217
+        },
+        {
+          "branch": "A",
+          "cube_id": 21,
+          "assumptions": [
+            363,
+            -481,
+            601,
+            -171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 32.531,
+          "conflicts": 75000,
+          "propagations": 23660231
+        },
+        {
+          "branch": "A",
+          "cube_id": 22,
+          "assumptions": [
+            -363,
+            481,
+            601,
+            -171,
+            49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.111,
+          "conflicts": 0,
+          "propagations": 645
+        },
+        {
+          "branch": "A",
+          "cube_id": 23,
+          "assumptions": [
+            363,
+            481,
+            601,
+            -171,
+            49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.117,
+          "conflicts": 0,
+          "propagations": 645
+        },
+        {
+          "branch": "A",
+          "cube_id": 24,
+          "assumptions": [
+            -363,
+            -481,
+            -601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 33.614,
+          "conflicts": 75001,
+          "propagations": 24650170
+        },
+        {
+          "branch": "A",
+          "cube_id": 25,
+          "assumptions": [
+            363,
+            -481,
+            -601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 35.185,
+          "conflicts": 75000,
+          "propagations": 23907597
+        },
+        {
+          "branch": "A",
+          "cube_id": 26,
+          "assumptions": [
+            -363,
+            481,
+            -601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 40.886,
+          "conflicts": 75001,
+          "propagations": 23891530
+        },
+        {
+          "branch": "A",
+          "cube_id": 27,
+          "assumptions": [
+            363,
+            481,
+            -601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 38.907,
+          "conflicts": 75000,
+          "propagations": 23483740
+        },
+        {
+          "branch": "A",
+          "cube_id": 28,
+          "assumptions": [
+            -363,
+            -481,
+            601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 38.44,
+          "conflicts": 75000,
+          "propagations": 22946851
+        },
+        {
+          "branch": "A",
+          "cube_id": 29,
+          "assumptions": [
+            363,
+            -481,
+            601,
+            171,
+            49
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 38.274,
+          "conflicts": 75003,
+          "propagations": 23641051
+        },
+        {
+          "branch": "A",
+          "cube_id": 30,
+          "assumptions": [
+            -363,
+            481,
+            601,
+            171,
+            49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.131,
+          "conflicts": 0,
+          "propagations": 643
+        },
+        {
+          "branch": "A",
+          "cube_id": 31,
+          "assumptions": [
+            363,
+            481,
+            601,
+            171,
+            49
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.14,
+          "conflicts": 0,
+          "propagations": 643
+        }
+      ]
+    },
+    "B": {
+      "branch": "B",
+      "vars": 13020,
+      "clauses": 30071,
+      "cube_vars": 5,
+      "cubes_total": 32,
+      "cubes_unsat": 14,
+      "cubes_sat": 0,
+      "total_conflicts": 1350028,
+      "wall_time_sec": 118.175,
+      "cube_results": [
+        {
+          "branch": "B",
+          "cube_id": 0,
+          "assumptions": [
+            -243,
+            -481,
+            -601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 26.263,
+          "conflicts": 75002,
+          "propagations": 22816059
+        },
+        {
+          "branch": "B",
+          "cube_id": 1,
+          "assumptions": [
+            243,
+            -481,
+            -601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.427,
+          "conflicts": 75000,
+          "propagations": 23136185
+        },
+        {
+          "branch": "B",
+          "cube_id": 2,
+          "assumptions": [
+            -243,
+            481,
+            -601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.343,
+          "conflicts": 75000,
+          "propagations": 23781504
+        },
+        {
+          "branch": "B",
+          "cube_id": 3,
+          "assumptions": [
+            243,
+            481,
+            -601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.69,
+          "conflicts": 75002,
+          "propagations": 24243068
+        },
+        {
+          "branch": "B",
+          "cube_id": 4,
+          "assumptions": [
+            -243,
+            -481,
+            601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 30.782,
+          "conflicts": 75001,
+          "propagations": 24638047
+        },
+        {
+          "branch": "B",
+          "cube_id": 5,
+          "assumptions": [
+            243,
+            -481,
+            601,
+            -123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.401,
+          "conflicts": 75003,
+          "propagations": 23556575
+        },
+        {
+          "branch": "B",
+          "cube_id": 6,
+          "assumptions": [
+            -243,
+            481,
+            601,
+            -123,
+            -121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.135,
+          "conflicts": 0,
+          "propagations": 754
+        },
+        {
+          "branch": "B",
+          "cube_id": 7,
+          "assumptions": [
+            243,
+            481,
+            601,
+            -123,
+            -121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.189,
+          "conflicts": 0,
+          "propagations": 754
+        },
+        {
+          "branch": "B",
+          "cube_id": 8,
+          "assumptions": [
+            -243,
+            -481,
+            -601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 26.7,
+          "conflicts": 75000,
+          "propagations": 22882635
+        },
+        {
+          "branch": "B",
+          "cube_id": 9,
+          "assumptions": [
+            243,
+            -481,
+            -601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 28.73,
+          "conflicts": 75003,
+          "propagations": 24826944
+        },
+        {
+          "branch": "B",
+          "cube_id": 10,
+          "assumptions": [
+            -243,
+            481,
+            -601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 16.282,
+          "conflicts": 75000,
+          "propagations": 22974643
+        },
+        {
+          "branch": "B",
+          "cube_id": 11,
+          "assumptions": [
+            243,
+            481,
+            -601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 17.228,
+          "conflicts": 75003,
+          "propagations": 23590392
+        },
+        {
+          "branch": "B",
+          "cube_id": 12,
+          "assumptions": [
+            -243,
+            -481,
+            601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 18.406,
+          "conflicts": 75007,
+          "propagations": 25661890
+        },
+        {
+          "branch": "B",
+          "cube_id": 13,
+          "assumptions": [
+            243,
+            -481,
+            601,
+            123,
+            -121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 15.977,
+          "conflicts": 75000,
+          "propagations": 23641579
+        },
+        {
+          "branch": "B",
+          "cube_id": 14,
+          "assumptions": [
+            -243,
+            481,
+            601,
+            123,
+            -121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.079,
+          "conflicts": 0,
+          "propagations": 781
+        },
+        {
+          "branch": "B",
+          "cube_id": 15,
+          "assumptions": [
+            243,
+            481,
+            601,
+            123,
+            -121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.099,
+          "conflicts": 0,
+          "propagations": 781
+        },
+        {
+          "branch": "B",
+          "cube_id": 16,
+          "assumptions": [
+            -243,
+            -481,
+            -601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.094,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 17,
+          "assumptions": [
+            243,
+            -481,
+            -601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.131,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 18,
+          "assumptions": [
+            -243,
+            481,
+            -601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.066,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 19,
+          "assumptions": [
+            243,
+            481,
+            -601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.091,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 20,
+          "assumptions": [
+            -243,
+            -481,
+            601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.111,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 21,
+          "assumptions": [
+            243,
+            -481,
+            601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.158,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 22,
+          "assumptions": [
+            -243,
+            481,
+            601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.083,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 23,
+          "assumptions": [
+            243,
+            481,
+            601,
+            -123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.083,
+          "conflicts": 0,
+          "propagations": 557
+        },
+        {
+          "branch": "B",
+          "cube_id": 24,
+          "assumptions": [
+            -243,
+            -481,
+            -601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 20.563,
+          "conflicts": 75000,
+          "propagations": 24863111
+        },
+        {
+          "branch": "B",
+          "cube_id": 25,
+          "assumptions": [
+            243,
+            -481,
+            -601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 18.995,
+          "conflicts": 75003,
+          "propagations": 23781710
+        },
+        {
+          "branch": "B",
+          "cube_id": 26,
+          "assumptions": [
+            -243,
+            481,
+            -601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 19.757,
+          "conflicts": 75001,
+          "propagations": 23457655
+        },
+        {
+          "branch": "B",
+          "cube_id": 27,
+          "assumptions": [
+            243,
+            481,
+            -601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 19.668,
+          "conflicts": 75002,
+          "propagations": 23230052
+        },
+        {
+          "branch": "B",
+          "cube_id": 28,
+          "assumptions": [
+            -243,
+            -481,
+            601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 21.197,
+          "conflicts": 75000,
+          "propagations": 22093366
+        },
+        {
+          "branch": "B",
+          "cube_id": 29,
+          "assumptions": [
+            243,
+            -481,
+            601,
+            123,
+            121
+          ],
+          "status": "BUDGET_REACHED",
+          "wall_time_sec": 22.641,
+          "conflicts": 75001,
+          "propagations": 23689961
+        },
+        {
+          "branch": "B",
+          "cube_id": 30,
+          "assumptions": [
+            -243,
+            481,
+            601,
+            123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.127,
+          "conflicts": 0,
+          "propagations": 781
+        },
+        {
+          "branch": "B",
+          "cube_id": 31,
+          "assumptions": [
+            243,
+            481,
+            601,
+            123,
+            121
+          ],
+          "status": "UNSAT",
+          "wall_time_sec": 0.134,
+          "conflicts": 0,
+          "propagations": 781
+        }
+      ]
+    }
+  },
+  "total_cubes_unsat": 22,
+  "total_cubes_sat": 0,
+  "total_conflicts_all": 3150047,
+  "unsat_pct": 34.38,
+  "total_wall_time_sec": 334.858,
+  "payload_sha256": "0f1966af3772dcabb6cd0b2b84e708bab4b902e82df8ad9fab993d1afb2e0e26"
+}

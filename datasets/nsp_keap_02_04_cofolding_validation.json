@@ -1,0 +1,1383 @@
+{
+  "engine": "Boltz-2 (MIT License, local weights ~/.boltz/boltz2_conf.ckpt)",
+  "target_protein": "Human KEAP1 Kelch domain (UniProt Q14145, residues 321-609, 289 aa)",
+  "reference_crystal": {
+    "pdb_id": "8XGK",
+    "resolution_A": 1.32,
+    "path": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\8XGK.cif",
+    "crystal_ligand": "A1LVB",
+    "a1lvb_heavy_atoms": 32
+  },
+  "reference_sprint_v1_template": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_20261129\\chemistry_drug_discovery\\cofolding\\CHEMBL4644995_true_stereo_constrained.sdf",
+  "leads": {
+    "NSP-KEAP-02": {
+      "slug": "NSP_KEAP_02",
+      "role": "#1 Potency (pred pActivity = 7.925, 11.9 nM, (2S,3S))",
+      "smiles": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)cc(OC)cc3C)CC4)[C@H](C)C(=O)O)ccc21",
+      "qsar_metrics": {
+        "pred_pActivity": 7.925,
+        "pred_Kd_nM": 11.9,
+        "cLogP": 5.44,
+        "Ro5_violations": 2
+      },
+      "boltz2_run": {
+        "accelerator": "gpu",
+        "cuda_visible_devices": "1",
+        "wall_time_sec": 501.36,
+        "confidence_score": 0.972281277179718,
+        "ptm": 0.9813175797462463,
+        "iptm": 0.9888489842414856,
+        "ligand_iptm": 0.9888489842414856,
+        "protein_iptm": 0.0,
+        "complex_plddt": 0.9681392908096313,
+        "complex_iplddt": 0.9559259414672852,
+        "complex_pde": 0.28761738538742065,
+        "complex_ipde": 0.31689587235450745,
+        "mean_ligand_plddt_from_cif": 94.0315
+      },
+      "cip_chirality_audit": {
+        "c2_canonical_idx": 32,
+        "c3_canonical_idx": 9,
+        "expected_2S3S": "(2S,3S)",
+        "expected_centers": [
+          [
+            9,
+            "S"
+          ],
+          [
+            32,
+            "S"
+          ]
+        ],
+        "boltz2_observed_3d": "(2R,3S)",
+        "boltz2_observed_centers": [
+          [
+            9,
+            "S"
+          ],
+          [
+            32,
+            "R"
+          ]
+        ],
+        "c2_retained": false,
+        "c3_retained": true,
+        "both_retained": false,
+        "verdict": "INVERTED C2 -> (2R,3S) [C2 inverted S->R; C3 retained]",
+        "raw_boltz2_mean_ligand_plddt": 94.0315
+      },
+      "raw_boltz2_validation": {
+        "kabsch_vs_8XGK": {
+          "matched_ca_residues": 288,
+          "global_ca_rmsd_A": 1.3255,
+          "pocket_17res_ca_rmsd_A": 0.2428,
+          "ligand_centroid_dist_to_A1LVB_A": 0.9438,
+          "ligand_atoms_within_2_5A_of_A1LVB_pct": 92.5,
+          "ligand_atoms_within_4_0A_of_A1LVB_pct": 100.0
+        },
+        "sterics": {
+          "min_prot_lig_heavy_dist_A": 2.538,
+          "clashes_lt_2_0A": 0,
+          "clashes_lt_2_3A": 0,
+          "clashes_lt_2_5A": 0
+        },
+        "key_polar_residue_distances": {
+          "ARG380": {
+            "min_dist_A": 8.419,
+            "protein_atom": "O",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ASN382": {
+            "min_dist_A": 6.311,
+            "protein_atom": "ND2",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ASN414": {
+            "min_dist_A": 6.342,
+            "protein_atom": "ND2",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ARG415": {
+            "min_dist_A": 4.633,
+            "protein_atom": "NH1",
+            "ligand_atom": "O36(COO-)",
+            "within_3_5A": false
+          },
+          "ARG483": {
+            "min_dist_A": 3.006,
+            "protein_atom": "NH2",
+            "ligand_atom": "O36(COO-)",
+            "within_3_5A": true
+          },
+          "SER508": {
+            "min_dist_A": 2.605,
+            "protein_atom": "OG",
+            "ligand_atom": "O35(COO-)",
+            "within_3_5A": true
+          },
+          "GLN530": {
+            "min_dist_A": 2.831,
+            "protein_atom": "NE2",
+            "ligand_atom": "N3(N)",
+            "within_3_5A": true
+          },
+          "SER555": {
+            "min_dist_A": 2.777,
+            "protein_atom": "OG",
+            "ligand_atom": "N4(N)",
+            "within_3_5A": true
+          },
+          "SER602": {
+            "min_dist_A": 2.538,
+            "protein_atom": "OG",
+            "ligand_atom": "O19(O)",
+            "within_3_5A": true
+          }
+        },
+        "aromatic_ring_distances": {
+          "TYR334": {
+            "min_ring_centroid_dist_A": 5.461,
+            "interplanar_angle_deg": 25.7,
+            "lateral_offset_A": 3.35
+          },
+          "TYR525": {
+            "min_ring_centroid_dist_A": 3.619,
+            "interplanar_angle_deg": 5.3,
+            "lateral_offset_A": 1.04
+          },
+          "TYR572": {
+            "min_ring_centroid_dist_A": 5.329,
+            "interplanar_angle_deg": 62.3,
+            "lateral_offset_A": 1.47
+          },
+          "PHE577": {
+            "min_ring_centroid_dist_A": 5.255,
+            "interplanar_angle_deg": 78.6,
+            "lateral_offset_A": 5.21
+          }
+        },
+        "plif_counts": {
+          "hydrogen_bonds": 7,
+          "salt_bridges_pH7_4": 2,
+          "pi_stacking": 3,
+          "hydrophobic_atom_pairs": 38,
+          "hydrophobic_residue_count": 12,
+          "pocket_residue_count": 16
+        },
+        "plif_hbonds_detail": [
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.04,
+            "angle_degrees": 123.1,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.01,
+            "angle_degrees": 109.4,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O4",
+            "protein_atom": "NH2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "530",
+            "residue_name": "GLN",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.83,
+            "angle_degrees": 135.9,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N2",
+            "protein_atom": "NE2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "508",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.6,
+            "angle_degrees": 103.5,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "555",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.48,
+            "angle_degrees": 117.0,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N2",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "555",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.78,
+            "angle_degrees": 103.9,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "602",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.54,
+            "angle_degrees": 119.5,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O1",
+            "protein_atom": "OG"
+          }
+        ],
+        "plif_salt_bridges_detail": [
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.53,
+            "ligand_atom": "O4",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.01,
+            "ligand_atom": "O4",
+            "protein_atom": "NH2"
+          }
+        ],
+        "plif_pi_stacking_detail": [
+          {
+            "chain": "A",
+            "residue_number": "577",
+            "residue_name": "PHE",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 5.26,
+            "angle_degrees": 78.6,
+            "offset_angstrom": 5.21,
+            "geometry": "t_shaped",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          },
+          {
+            "chain": "A",
+            "residue_number": "525",
+            "residue_name": "TYR",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 3.62,
+            "angle_degrees": 5.3,
+            "offset_angstrom": 1.04,
+            "geometry": "parallel",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          },
+          {
+            "chain": "A",
+            "residue_number": "572",
+            "residue_name": "TYR",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 5.33,
+            "angle_degrees": 62.3,
+            "offset_angstrom": 1.47,
+            "geometry": "t_shaped",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          }
+        ],
+        "hydrophobic_residues": [
+          "ALA556",
+          "ARG415",
+          "GLY364",
+          "GLY462",
+          "GLY509",
+          "ILE461",
+          "PHE478",
+          "PHE577",
+          "SER555",
+          "TYR334",
+          "TYR525",
+          "TYR572"
+        ],
+        "mmff94s_strain": {
+          "e_bound_kcal_mol": 95.374,
+          "e_global_min_kcal_mol": 73.275,
+          "delta_e_strain_kcal_mol": 22.099
+        },
+        "verified_3d_cip_centers": [
+          [
+            9,
+            "S"
+          ],
+          [
+            32,
+            "R"
+          ]
+        ]
+      },
+      "stereolocked_refinement": {
+        "core_atoms_tethered": 35,
+        "seeds_tested": 12,
+        "valid_2S3S_poses": 12,
+        "clash_free_lt_2_5A_poses": 8,
+        "e_global_min_mmff94s_kcal_mol": 73.275,
+        "selected_best_pose": {
+          "seed": 4,
+          "composite_score": -12.265,
+          "strain_kcal_mol": 1.776,
+          "e_bound_mmff94s_kcal_mol": 75.051,
+          "core_rmsd_to_boltz2_A": 0.48,
+          "min_prot_lig_heavy_dist_A": 2.577,
+          "clashes_lt_2_5A": 0,
+          "clashes_lt_2_3A": 0,
+          "polar_triad_hbonds_le_3_5A": 5,
+          "key_polar_dists_A": {
+            "ARG415": 2.789,
+            "ARG483": 6.295,
+            "SER508": 2.933,
+            "GLN530": 2.577,
+            "SER555": 3.15,
+            "SER602": 2.851
+          },
+          "verified_3d_chiral": [
+            [
+              9,
+              "S"
+            ],
+            [
+              32,
+              "S"
+            ]
+          ]
+        },
+        "all_seed_scores": [
+          {
+            "seed": 4,
+            "score": -12.265,
+            "strain_kcal": 1.776,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.577
+          },
+          {
+            "seed": 12,
+            "score": -11.08,
+            "strain_kcal": 2.811,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.548
+          },
+          {
+            "seed": 2,
+            "score": -8.916,
+            "strain_kcal": 5.012,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.59
+          },
+          {
+            "seed": 5,
+            "score": -8.916,
+            "strain_kcal": 5.012,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.59
+          },
+          {
+            "seed": 11,
+            "score": -8.916,
+            "strain_kcal": 5.012,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.59
+          },
+          {
+            "seed": 3,
+            "score": -8.914,
+            "strain_kcal": 5.012,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.59
+          },
+          {
+            "seed": 9,
+            "score": -8.913,
+            "strain_kcal": 5.012,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.59
+          },
+          {
+            "seed": 6,
+            "score": -7.694,
+            "strain_kcal": 6.3,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.599
+          },
+          {
+            "seed": 8,
+            "score": 47.087,
+            "strain_kcal": 7.806,
+            "clashes_lt_2_5A": 1,
+            "hbonds": 4,
+            "min_dist_A": 2.469
+          },
+          {
+            "seed": 10,
+            "score": 94.224,
+            "strain_kcal": 5.31,
+            "clashes_lt_2_5A": 2,
+            "hbonds": 4,
+            "min_dist_A": 2.397
+          },
+          {
+            "seed": 7,
+            "score": 296.109,
+            "strain_kcal": 7.137,
+            "clashes_lt_2_5A": 2,
+            "hbonds": 4,
+            "min_dist_A": 2.274
+          },
+          {
+            "seed": 1,
+            "score": 296.11,
+            "strain_kcal": 7.139,
+            "clashes_lt_2_5A": 2,
+            "hbonds": 4,
+            "min_dist_A": 2.273
+          }
+        ]
+      },
+      "stereolocked_validation": {
+        "kabsch_vs_8XGK": {
+          "matched_ca_residues": 288,
+          "global_ca_rmsd_A": 1.3255,
+          "pocket_17res_ca_rmsd_A": 0.2428,
+          "ligand_centroid_dist_to_A1LVB_A": 0.8638,
+          "ligand_atoms_within_2_5A_of_A1LVB_pct": 92.5,
+          "ligand_atoms_within_4_0A_of_A1LVB_pct": 100.0
+        },
+        "sterics": {
+          "min_prot_lig_heavy_dist_A": 2.577,
+          "clashes_lt_2_0A": 0,
+          "clashes_lt_2_3A": 0,
+          "clashes_lt_2_5A": 0
+        },
+        "key_polar_residue_distances": {
+          "ARG380": {
+            "min_dist_A": 7.97,
+            "protein_atom": "O",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ASN382": {
+            "min_dist_A": 5.899,
+            "protein_atom": "ND2",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ASN414": {
+            "min_dist_A": 6.007,
+            "protein_atom": "ND2",
+            "ligand_atom": "N17(N)",
+            "within_3_5A": false
+          },
+          "ARG415": {
+            "min_dist_A": 2.789,
+            "protein_atom": "NH1",
+            "ligand_atom": "O36(COO-)",
+            "within_3_5A": true
+          },
+          "ARG483": {
+            "min_dist_A": 6.295,
+            "protein_atom": "NE",
+            "ligand_atom": "O35(COO-)",
+            "within_3_5A": false
+          },
+          "SER508": {
+            "min_dist_A": 2.933,
+            "protein_atom": "OG",
+            "ligand_atom": "O35(COO-)",
+            "within_3_5A": true
+          },
+          "GLN530": {
+            "min_dist_A": 2.577,
+            "protein_atom": "NE2",
+            "ligand_atom": "N3(N)",
+            "within_3_5A": true
+          },
+          "SER555": {
+            "min_dist_A": 3.15,
+            "protein_atom": "OG",
+            "ligand_atom": "N4(N)",
+            "within_3_5A": true
+          },
+          "SER602": {
+            "min_dist_A": 2.851,
+            "protein_atom": "OG",
+            "ligand_atom": "O19(O)",
+            "within_3_5A": true
+          }
+        },
+        "aromatic_ring_distances": {
+          "TYR334": {
+            "min_ring_centroid_dist_A": 5.437,
+            "interplanar_angle_deg": 19.3,
+            "lateral_offset_A": 3.15
+          },
+          "TYR525": {
+            "min_ring_centroid_dist_A": 3.328,
+            "interplanar_angle_deg": 27.5,
+            "lateral_offset_A": 0.88
+          },
+          "TYR572": {
+            "min_ring_centroid_dist_A": 5.594,
+            "interplanar_angle_deg": 66.6,
+            "lateral_offset_A": 1.67
+          },
+          "PHE577": {
+            "min_ring_centroid_dist_A": 5.467,
+            "interplanar_angle_deg": 75.5,
+            "lateral_offset_A": 5.44
+          }
+        },
+        "plif_counts": {
+          "hydrogen_bonds": 5,
+          "salt_bridges_pH7_4": 2,
+          "pi_stacking": 2,
+          "hydrophobic_atom_pairs": 38,
+          "hydrophobic_residue_count": 11,
+          "pocket_residue_count": 14
+        },
+        "plif_hbonds_detail": [
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.79,
+            "angle_degrees": 114.1,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O4",
+            "protein_atom": "NH1"
+          },
+          {
+            "chain": "A",
+            "residue_number": "530",
+            "residue_name": "GLN",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.58,
+            "angle_degrees": 138.0,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N2",
+            "protein_atom": "NE2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "508",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.93,
+            "angle_degrees": 169.5,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "555",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.15,
+            "angle_degrees": 96.7,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "602",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.85,
+            "angle_degrees": 128.7,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O1",
+            "protein_atom": "OG"
+          }
+        ],
+        "plif_salt_bridges_detail": [
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.46,
+            "ligand_atom": "O4",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 2.79,
+            "ligand_atom": "O4",
+            "protein_atom": "NH1"
+          }
+        ],
+        "plif_pi_stacking_detail": [
+          {
+            "chain": "A",
+            "residue_number": "577",
+            "residue_name": "PHE",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 5.47,
+            "angle_degrees": 75.5,
+            "offset_angstrom": 5.44,
+            "geometry": "t_shaped",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          },
+          {
+            "chain": "A",
+            "residue_number": "525",
+            "residue_name": "TYR",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 3.33,
+            "angle_degrees": 27.5,
+            "offset_angstrom": 0.88,
+            "geometry": "parallel",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          }
+        ],
+        "hydrophobic_residues": [
+          "ALA556",
+          "ARG415",
+          "GLY364",
+          "GLY509",
+          "GLY603",
+          "ILE461",
+          "SER508",
+          "SER555",
+          "TYR334",
+          "TYR525",
+          "TYR572"
+        ],
+        "mmff94s_strain": {
+          "e_bound_kcal_mol": 75.051,
+          "e_global_min_kcal_mol": 73.275,
+          "delta_e_strain_kcal_mol": 1.776
+        },
+        "verified_3d_cip_centers": [
+          [
+            9,
+            "S"
+          ],
+          [
+            32,
+            "S"
+          ]
+        ]
+      },
+      "raw_vs_stereolocked_heavy_rmsd_A": 1.0796,
+      "output_files": {
+        "boltz2_yaml": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_02_boltz2.yaml",
+        "boltz2_raw_cif": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_02_boltz2_model_0.cif",
+        "boltz2_confidence_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_02_boltz2_confidence_0.json",
+        "boltz2_raw_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_02_boltz2_raw_pose.sdf",
+        "boltz2_raw_plif_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_02_boltz2_raw_plif.csv",
+        "stereolocked_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_02_stereolocked_2S3S.sdf",
+        "stereolocked_complex_pdb": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_02_stereolocked_complex.pdb",
+        "stereolocked_plif_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_02_stereolocked_plif.csv"
+      }
+    },
+    "NSP-KEAP-04": {
+      "slug": "NSP_KEAP_04",
+      "role": "#1 MPO / 0 Ro5 (pred pActivity = 7.053, 88.5 nM, cLogP = 3.93, (2S,3S))",
+      "smiles": "Cc1noc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+      "qsar_metrics": {
+        "pred_pActivity": 7.053,
+        "pred_Kd_nM": 88.5,
+        "cLogP": 3.93,
+        "Ro5_violations": 0
+      },
+      "boltz2_run": {
+        "accelerator": "gpu",
+        "cuda_visible_devices": "1",
+        "wall_time_sec": 287.13,
+        "confidence_score": 0.9704216122627258,
+        "ptm": 0.9798787832260132,
+        "iptm": 0.9883789420127869,
+        "ligand_iptm": 0.9883789420127869,
+        "protein_iptm": 0.0,
+        "complex_plddt": 0.965932309627533,
+        "complex_iplddt": 0.9527942538261414,
+        "complex_pde": 0.29293760657310486,
+        "complex_ipde": 0.3314515948295593,
+        "mean_ligand_plddt_from_cif": 93.3292
+      },
+      "cip_chirality_audit": {
+        "c2_canonical_idx": 28,
+        "c3_canonical_idx": 16,
+        "expected_2S3S": "(2S,3S)",
+        "expected_centers": [
+          [
+            16,
+            "S"
+          ],
+          [
+            28,
+            "S"
+          ]
+        ],
+        "boltz2_observed_3d": "(2R,3S)",
+        "boltz2_observed_centers": [
+          [
+            16,
+            "S"
+          ],
+          [
+            28,
+            "R"
+          ]
+        ],
+        "c2_retained": false,
+        "c3_retained": true,
+        "both_retained": false,
+        "verdict": "INVERTED C2 -> (2R,3S) [C2 inverted S->R; C3 retained]",
+        "raw_boltz2_mean_ligand_plddt": 93.3292
+      },
+      "raw_boltz2_validation": {
+        "kabsch_vs_8XGK": {
+          "matched_ca_residues": 288,
+          "global_ca_rmsd_A": 1.3111,
+          "pocket_17res_ca_rmsd_A": 0.2402,
+          "ligand_centroid_dist_to_A1LVB_A": 0.5113,
+          "ligand_atoms_within_2_5A_of_A1LVB_pct": 97.2,
+          "ligand_atoms_within_4_0A_of_A1LVB_pct": 100.0
+        },
+        "sterics": {
+          "min_prot_lig_heavy_dist_A": 2.63,
+          "clashes_lt_2_0A": 0,
+          "clashes_lt_2_3A": 0,
+          "clashes_lt_2_5A": 0
+        },
+        "key_polar_residue_distances": {
+          "ARG380": {
+            "min_dist_A": 8.229,
+            "protein_atom": "O",
+            "ligand_atom": "O8(O)",
+            "within_3_5A": false
+          },
+          "ASN382": {
+            "min_dist_A": 6.263,
+            "protein_atom": "ND2",
+            "ligand_atom": "N9(N)",
+            "within_3_5A": false
+          },
+          "ASN414": {
+            "min_dist_A": 6.17,
+            "protein_atom": "ND2",
+            "ligand_atom": "N9(N)",
+            "within_3_5A": false
+          },
+          "ARG415": {
+            "min_dist_A": 4.629,
+            "protein_atom": "NH1",
+            "ligand_atom": "O32(COO-)",
+            "within_3_5A": false
+          },
+          "ARG483": {
+            "min_dist_A": 3.019,
+            "protein_atom": "NH2",
+            "ligand_atom": "O32(COO-)",
+            "within_3_5A": true
+          },
+          "SER508": {
+            "min_dist_A": 2.63,
+            "protein_atom": "OG",
+            "ligand_atom": "O31(COO-)",
+            "within_3_5A": true
+          },
+          "GLN530": {
+            "min_dist_A": 2.792,
+            "protein_atom": "NE2",
+            "ligand_atom": "N23(N)",
+            "within_3_5A": true
+          },
+          "SER555": {
+            "min_dist_A": 2.845,
+            "protein_atom": "OG",
+            "ligand_atom": "N22(N)",
+            "within_3_5A": true
+          },
+          "SER602": {
+            "min_dist_A": 2.695,
+            "protein_atom": "OG",
+            "ligand_atom": "O8(O)",
+            "within_3_5A": true
+          }
+        },
+        "aromatic_ring_distances": {
+          "TYR334": {
+            "min_ring_centroid_dist_A": 4.84,
+            "interplanar_angle_deg": 17.5,
+            "lateral_offset_A": 2.57
+          },
+          "TYR525": {
+            "min_ring_centroid_dist_A": 3.586,
+            "interplanar_angle_deg": 5.1,
+            "lateral_offset_A": 0.95
+          },
+          "TYR572": {
+            "min_ring_centroid_dist_A": 6.011,
+            "interplanar_angle_deg": 58.7,
+            "lateral_offset_A": 5.85
+          },
+          "PHE577": {
+            "min_ring_centroid_dist_A": 5.456,
+            "interplanar_angle_deg": 69.5,
+            "lateral_offset_A": 5.45
+          }
+        },
+        "plif_counts": {
+          "hydrogen_bonds": 6,
+          "salt_bridges_pH7_4": 2,
+          "pi_stacking": 2,
+          "hydrophobic_atom_pairs": 44,
+          "hydrophobic_residue_count": 12,
+          "pocket_residue_count": 17
+        },
+        "plif_hbonds_detail": [
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.03,
+            "angle_degrees": 121.5,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.02,
+            "angle_degrees": 110.6,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O4",
+            "protein_atom": "NH2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "530",
+            "residue_name": "GLN",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.79,
+            "angle_degrees": 139.9,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N4",
+            "protein_atom": "NE2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "508",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.63,
+            "angle_degrees": 104.9,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "555",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.84,
+            "angle_degrees": 105.3,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "602",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.69,
+            "angle_degrees": 120.1,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O2",
+            "protein_atom": "OG"
+          }
+        ],
+        "plif_salt_bridges_detail": [
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.6,
+            "ligand_atom": "O4",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "483",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.02,
+            "ligand_atom": "O4",
+            "protein_atom": "NH2"
+          }
+        ],
+        "plif_pi_stacking_detail": [
+          {
+            "chain": "A",
+            "residue_number": "577",
+            "residue_name": "PHE",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 5.46,
+            "angle_degrees": 69.5,
+            "offset_angstrom": 5.45,
+            "geometry": "t_shaped",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          },
+          {
+            "chain": "A",
+            "residue_number": "525",
+            "residue_name": "TYR",
+            "interaction_type": "pi_stacking",
+            "distance_angstrom": 3.59,
+            "angle_degrees": 5.1,
+            "offset_angstrom": 0.95,
+            "geometry": "parallel",
+            "ligand_atom": "RING",
+            "protein_atom": "RING"
+          }
+        ],
+        "hydrophobic_residues": [
+          "ALA556",
+          "ARG415",
+          "GLY364",
+          "GLY462",
+          "GLY509",
+          "GLY603",
+          "ILE461",
+          "PHE478",
+          "SER555",
+          "TYR334",
+          "TYR525",
+          "TYR572"
+        ],
+        "mmff94s_strain": {
+          "e_bound_kcal_mol": 47.167,
+          "e_global_min_kcal_mol": 25.838,
+          "delta_e_strain_kcal_mol": 21.329
+        },
+        "verified_3d_cip_centers": [
+          [
+            16,
+            "S"
+          ],
+          [
+            28,
+            "R"
+          ]
+        ]
+      },
+      "stereolocked_refinement": {
+        "core_atoms_tethered": 31,
+        "seeds_tested": 12,
+        "valid_2S3S_poses": 12,
+        "clash_free_lt_2_5A_poses": 10,
+        "e_global_min_mmff94s_kcal_mol": 25.838,
+        "selected_best_pose": {
+          "seed": 1,
+          "composite_score": -13.76,
+          "strain_kcal_mol": 0.102,
+          "e_bound_mmff94s_kcal_mol": 25.94,
+          "core_rmsd_to_boltz2_A": 0.569,
+          "min_prot_lig_heavy_dist_A": 2.572,
+          "clashes_lt_2_5A": 0,
+          "clashes_lt_2_3A": 0,
+          "polar_triad_hbonds_le_3_5A": 5,
+          "key_polar_dists_A": {
+            "ARG415": 3.145,
+            "ARG483": 6.286,
+            "SER508": 2.798,
+            "GLN530": 2.572,
+            "SER555": 3.237,
+            "SER602": 3.302
+          },
+          "verified_3d_chiral": [
+            [
+              16,
+              "S"
+            ],
+            [
+              28,
+              "S"
+            ]
+          ]
+        },
+        "all_seed_scores": [
+          {
+            "seed": 1,
+            "score": -13.76,
+            "strain_kcal": 0.102,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.572
+          },
+          {
+            "seed": 10,
+            "score": -13.76,
+            "strain_kcal": 0.102,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.572
+          },
+          {
+            "seed": 7,
+            "score": -12.702,
+            "strain_kcal": 1.04,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.55
+          },
+          {
+            "seed": 3,
+            "score": -12.7,
+            "strain_kcal": 1.04,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.548
+          },
+          {
+            "seed": 5,
+            "score": -12.7,
+            "strain_kcal": 1.04,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.55
+          },
+          {
+            "seed": 9,
+            "score": -12.7,
+            "strain_kcal": 1.04,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.549
+          },
+          {
+            "seed": 2,
+            "score": -12.699,
+            "strain_kcal": 1.039,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.55
+          },
+          {
+            "seed": 11,
+            "score": -12.699,
+            "strain_kcal": 1.039,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.55
+          },
+          {
+            "seed": 6,
+            "score": -12.697,
+            "strain_kcal": 1.038,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.551
+          },
+          {
+            "seed": 12,
+            "score": -9.945,
+            "strain_kcal": 3.74,
+            "clashes_lt_2_5A": 0,
+            "hbonds": 5,
+            "min_dist_A": 2.593
+          },
+          {
+            "seed": 4,
+            "score": 46.413,
+            "strain_kcal": 4.05,
+            "clashes_lt_2_5A": 1,
+            "hbonds": 3,
+            "min_dist_A": 2.437
+          },
+          {
+            "seed": 8,
+            "score": 294.612,
+            "strain_kcal": 5.553,
+            "clashes_lt_2_5A": 2,
+            "hbonds": 4,
+            "min_dist_A": 2.171
+          }
+        ]
+      },
+      "stereolocked_validation": {
+        "kabsch_vs_8XGK": {
+          "matched_ca_residues": 288,
+          "global_ca_rmsd_A": 1.3111,
+          "pocket_17res_ca_rmsd_A": 0.2402,
+          "ligand_centroid_dist_to_A1LVB_A": 0.3954,
+          "ligand_atoms_within_2_5A_of_A1LVB_pct": 97.2,
+          "ligand_atoms_within_4_0A_of_A1LVB_pct": 100.0
+        },
+        "sterics": {
+          "min_prot_lig_heavy_dist_A": 2.572,
+          "clashes_lt_2_0A": 0,
+          "clashes_lt_2_3A": 0,
+          "clashes_lt_2_5A": 0
+        },
+        "key_polar_residue_distances": {
+          "ARG380": {
+            "min_dist_A": 7.379,
+            "protein_atom": "O",
+            "ligand_atom": "O8(O)",
+            "within_3_5A": false
+          },
+          "ASN382": {
+            "min_dist_A": 5.498,
+            "protein_atom": "ND2",
+            "ligand_atom": "O8(O)",
+            "within_3_5A": false
+          },
+          "ASN414": {
+            "min_dist_A": 5.839,
+            "protein_atom": "OD1",
+            "ligand_atom": "N9(N)",
+            "within_3_5A": false
+          },
+          "ARG415": {
+            "min_dist_A": 3.145,
+            "protein_atom": "NH1",
+            "ligand_atom": "O32(COO-)",
+            "within_3_5A": true
+          },
+          "ARG483": {
+            "min_dist_A": 6.286,
+            "protein_atom": "NH2",
+            "ligand_atom": "N24(N)",
+            "within_3_5A": false
+          },
+          "SER508": {
+            "min_dist_A": 2.798,
+            "protein_atom": "OG",
+            "ligand_atom": "O31(COO-)",
+            "within_3_5A": true
+          },
+          "GLN530": {
+            "min_dist_A": 2.572,
+            "protein_atom": "NE2",
+            "ligand_atom": "N23(N)",
+            "within_3_5A": true
+          },
+          "SER555": {
+            "min_dist_A": 3.237,
+            "protein_atom": "OG",
+            "ligand_atom": "N22(N)",
+            "within_3_5A": true
+          },
+          "SER602": {
+            "min_dist_A": 3.302,
+            "protein_atom": "OG",
+            "ligand_atom": "O8(O)",
+            "within_3_5A": true
+          }
+        },
+        "aromatic_ring_distances": {
+          "TYR334": {
+            "min_ring_centroid_dist_A": 4.981,
+            "interplanar_angle_deg": 33.0,
+            "lateral_offset_A": 2.45
+          },
+          "TYR525": {
+            "min_ring_centroid_dist_A": 3.236,
+            "interplanar_angle_deg": 31.5,
+            "lateral_offset_A": 0.89
+          },
+          "TYR572": {
+            "min_ring_centroid_dist_A": 6.149,
+            "interplanar_angle_deg": 79.8,
+            "lateral_offset_A": 6.06
+          },
+          "PHE577": {
+            "min_ring_centroid_dist_A": 5.722,
+            "interplanar_angle_deg": 85.1,
+            "lateral_offset_A": 5.72
+          }
+        },
+        "plif_counts": {
+          "hydrogen_bonds": 6,
+          "salt_bridges_pH7_4": 2,
+          "pi_stacking": 0,
+          "hydrophobic_atom_pairs": 44,
+          "hydrophobic_residue_count": 11,
+          "pocket_residue_count": 13
+        },
+        "plif_hbonds_detail": [
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.14,
+            "angle_degrees": 102.4,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O4",
+            "protein_atom": "NH1"
+          },
+          {
+            "chain": "A",
+            "residue_number": "530",
+            "residue_name": "GLN",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.48,
+            "angle_degrees": 119.8,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N3",
+            "protein_atom": "NE2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "530",
+            "residue_name": "GLN",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.57,
+            "angle_degrees": 137.9,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N4",
+            "protein_atom": "NE2"
+          },
+          {
+            "chain": "A",
+            "residue_number": "508",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 2.8,
+            "angle_degrees": 166.7,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "555",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.24,
+            "angle_degrees": 95.6,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "N3",
+            "protein_atom": "OG"
+          },
+          {
+            "chain": "A",
+            "residue_number": "602",
+            "residue_name": "SER",
+            "interaction_type": "hydrogen_bond",
+            "distance_angstrom": 3.3,
+            "angle_degrees": 134.2,
+            "angle_criterion": "R-D...A",
+            "ligand_atom": "O2",
+            "protein_atom": "OG"
+          }
+        ],
+        "plif_salt_bridges_detail": [
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.45,
+            "ligand_atom": "O4",
+            "protein_atom": "NE"
+          },
+          {
+            "chain": "A",
+            "residue_number": "415",
+            "residue_name": "ARG",
+            "interaction_type": "salt_bridge",
+            "distance_angstrom": 3.14,
+            "ligand_atom": "O4",
+            "protein_atom": "NH1"
+          }
+        ],
+        "plif_pi_stacking_detail": [],
+        "hydrophobic_residues": [
+          "ALA556",
+          "ARG415",
+          "GLY364",
+          "GLY462",
+          "GLY509",
+          "GLY603",
+          "ILE461",
+          "SER508",
+          "SER555",
+          "TYR334",
+          "TYR525"
+        ],
+        "mmff94s_strain": {
+          "e_bound_kcal_mol": 25.94,
+          "e_global_min_kcal_mol": 25.838,
+          "delta_e_strain_kcal_mol": 0.102
+        },
+        "verified_3d_cip_centers": [
+          [
+            16,
+            "S"
+          ],
+          [
+            28,
+            "S"
+          ]
+        ]
+      },
+      "raw_vs_stereolocked_heavy_rmsd_A": 1.1862,
+      "output_files": {
+        "boltz2_yaml": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_04_boltz2.yaml",
+        "boltz2_raw_cif": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_04_boltz2_model_0.cif",
+        "boltz2_confidence_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_04_boltz2_confidence_0.json",
+        "boltz2_raw_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_04_boltz2_raw_pose.sdf",
+        "boltz2_raw_plif_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_04_boltz2_raw_plif.csv",
+        "stereolocked_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_04_stereolocked_2S3S.sdf",
+        "stereolocked_complex_pdb": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\KEAP1_Kelch_NSP_KEAP_04_stereolocked_complex.pdb",
+        "stereolocked_plif_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\docking_and_cofolding\\NSP_KEAP_04_stereolocked_plif.csv"
+      }
+    }
+  }
+}

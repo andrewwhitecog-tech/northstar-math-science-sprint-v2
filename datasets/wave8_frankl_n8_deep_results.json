@@ -1,0 +1,1717 @@
+{
+  "timestamp_utc": "2026-12-20T06:53:03Z",
+  "n": 8,
+  "total_sizes": 255,
+  "infeasible_count": 166,
+  "pigeonhole_infeasible_count": 89,
+  "cpsat_infeasible_count": 77,
+  "infeasible_ms": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    114,
+    116,
+    118,
+    120,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256
+  ],
+  "wall_time_sec": 14047.47,
+  "results": [
+    {
+      "n": 8,
+      "m": 2,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 11,
+      "max_freq_sum_bound": 0
+    },
+    {
+      "n": 8,
+      "m": 3,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 11,
+      "max_freq_sum_bound": 8
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 17,
+      "max_freq_sum_bound": 8
+    },
+    {
+      "n": 8,
+      "m": 5,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 17,
+      "max_freq_sum_bound": 16
+    },
+    {
+      "n": 8,
+      "m": 6,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 23,
+      "max_freq_sum_bound": 16
+    },
+    {
+      "n": 8,
+      "m": 7,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 2.914,
+      "min_weight_sum": 23,
+      "max_freq_sum_bound": 24
+    },
+    {
+      "n": 8,
+      "m": 8,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 29,
+      "max_freq_sum_bound": 24
+    },
+    {
+      "n": 8,
+      "m": 9,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 16.291,
+      "min_weight_sum": 29,
+      "max_freq_sum_bound": 32
+    },
+    {
+      "n": 8,
+      "m": 10,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 35,
+      "max_freq_sum_bound": 32
+    },
+    {
+      "n": 8,
+      "m": 11,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 18.779,
+      "min_weight_sum": 35,
+      "max_freq_sum_bound": 40
+    },
+    {
+      "n": 8,
+      "m": 12,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 41,
+      "max_freq_sum_bound": 40
+    },
+    {
+      "n": 8,
+      "m": 13,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 19.567,
+      "min_weight_sum": 41,
+      "max_freq_sum_bound": 48
+    },
+    {
+      "n": 8,
+      "m": 90,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 8.909,
+      "min_weight_sum": 308,
+      "max_freq_sum_bound": 352
+    },
+    {
+      "n": 8,
+      "m": 91,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 20.327,
+      "min_weight_sum": 308,
+      "max_freq_sum_bound": 360
+    },
+    {
+      "n": 8,
+      "m": 92,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 13.535,
+      "min_weight_sum": 316,
+      "max_freq_sum_bound": 360
+    },
+    {
+      "n": 8,
+      "m": 93,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 20.505,
+      "min_weight_sum": 316,
+      "max_freq_sum_bound": 368
+    },
+    {
+      "n": 8,
+      "m": 94,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 16.943,
+      "min_weight_sum": 324,
+      "max_freq_sum_bound": 368
+    },
+    {
+      "n": 8,
+      "m": 95,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 20.644,
+      "min_weight_sum": 324,
+      "max_freq_sum_bound": 376
+    },
+    {
+      "n": 8,
+      "m": 96,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 13.226,
+      "min_weight_sum": 332,
+      "max_freq_sum_bound": 376
+    },
+    {
+      "n": 8,
+      "m": 97,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 21.502,
+      "min_weight_sum": 332,
+      "max_freq_sum_bound": 384
+    },
+    {
+      "n": 8,
+      "m": 98,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 13.495,
+      "min_weight_sum": 340,
+      "max_freq_sum_bound": 384
+    },
+    {
+      "n": 8,
+      "m": 99,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 20.696,
+      "min_weight_sum": 340,
+      "max_freq_sum_bound": 392
+    },
+    {
+      "n": 8,
+      "m": 100,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 8.231,
+      "min_weight_sum": 348,
+      "max_freq_sum_bound": 392
+    },
+    {
+      "n": 8,
+      "m": 101,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 9.145,
+      "min_weight_sum": 348,
+      "max_freq_sum_bound": 400
+    },
+    {
+      "n": 8,
+      "m": 102,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 4.455,
+      "min_weight_sum": 356,
+      "max_freq_sum_bound": 400
+    },
+    {
+      "n": 8,
+      "m": 103,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.044,
+      "min_weight_sum": 356,
+      "max_freq_sum_bound": 408
+    },
+    {
+      "n": 8,
+      "m": 104,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 2.167,
+      "min_weight_sum": 364,
+      "max_freq_sum_bound": 408
+    },
+    {
+      "n": 8,
+      "m": 105,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 2.574,
+      "min_weight_sum": 364,
+      "max_freq_sum_bound": 416
+    },
+    {
+      "n": 8,
+      "m": 106,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 2.895,
+      "min_weight_sum": 372,
+      "max_freq_sum_bound": 416
+    },
+    {
+      "n": 8,
+      "m": 107,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.438,
+      "min_weight_sum": 372,
+      "max_freq_sum_bound": 424
+    },
+    {
+      "n": 8,
+      "m": 108,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 4.787,
+      "min_weight_sum": 380,
+      "max_freq_sum_bound": 424
+    },
+    {
+      "n": 8,
+      "m": 109,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.177,
+      "min_weight_sum": 380,
+      "max_freq_sum_bound": 432
+    },
+    {
+      "n": 8,
+      "m": 110,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 4.126,
+      "min_weight_sum": 388,
+      "max_freq_sum_bound": 432
+    },
+    {
+      "n": 8,
+      "m": 111,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 13.892,
+      "min_weight_sum": 388,
+      "max_freq_sum_bound": 440
+    },
+    {
+      "n": 8,
+      "m": 112,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 20.549,
+      "min_weight_sum": 396,
+      "max_freq_sum_bound": 440
+    },
+    {
+      "n": 8,
+      "m": 113,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 21.451,
+      "min_weight_sum": 396,
+      "max_freq_sum_bound": 448
+    },
+    {
+      "n": 8,
+      "m": 114,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 22.01,
+      "min_weight_sum": 404,
+      "max_freq_sum_bound": 448
+    },
+    {
+      "n": 8,
+      "m": 115,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 24.967,
+      "min_weight_sum": 404,
+      "max_freq_sum_bound": 456
+    },
+    {
+      "n": 8,
+      "m": 116,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 17.356,
+      "min_weight_sum": 412,
+      "max_freq_sum_bound": 456
+    },
+    {
+      "n": 8,
+      "m": 117,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 21.755,
+      "min_weight_sum": 412,
+      "max_freq_sum_bound": 464
+    },
+    {
+      "n": 8,
+      "m": 118,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 16.789,
+      "min_weight_sum": 420,
+      "max_freq_sum_bound": 464
+    },
+    {
+      "n": 8,
+      "m": 119,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 21.215,
+      "min_weight_sum": 420,
+      "max_freq_sum_bound": 472
+    },
+    {
+      "n": 8,
+      "m": 120,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 16.559,
+      "min_weight_sum": 428,
+      "max_freq_sum_bound": 472
+    },
+    {
+      "n": 8,
+      "m": 121,
+      "status": "UNKNOWN",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 20.523,
+      "min_weight_sum": 428,
+      "max_freq_sum_bound": 480
+    },
+    {
+      "n": 8,
+      "m": 122,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 17.644,
+      "min_weight_sum": 436,
+      "max_freq_sum_bound": 480
+    },
+    {
+      "n": 8,
+      "m": 123,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 15.243,
+      "min_weight_sum": 436,
+      "max_freq_sum_bound": 488
+    },
+    {
+      "n": 8,
+      "m": 124,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 12.271,
+      "min_weight_sum": 444,
+      "max_freq_sum_bound": 488
+    },
+    {
+      "n": 8,
+      "m": 125,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 10.425,
+      "min_weight_sum": 444,
+      "max_freq_sum_bound": 496
+    },
+    {
+      "n": 8,
+      "m": 126,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 16.448,
+      "min_weight_sum": 452,
+      "max_freq_sum_bound": 496
+    },
+    {
+      "n": 8,
+      "m": 127,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.27,
+      "min_weight_sum": 452,
+      "max_freq_sum_bound": 504
+    },
+    {
+      "n": 8,
+      "m": 128,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 1.16,
+      "min_weight_sum": 461,
+      "max_freq_sum_bound": 504
+    },
+    {
+      "n": 8,
+      "m": 129,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 2.227,
+      "min_weight_sum": 461,
+      "max_freq_sum_bound": 512
+    },
+    {
+      "n": 8,
+      "m": 130,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 5.411,
+      "min_weight_sum": 471,
+      "max_freq_sum_bound": 512
+    },
+    {
+      "n": 8,
+      "m": 131,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 5.231,
+      "min_weight_sum": 471,
+      "max_freq_sum_bound": 520
+    },
+    {
+      "n": 8,
+      "m": 132,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.457,
+      "min_weight_sum": 481,
+      "max_freq_sum_bound": 520
+    },
+    {
+      "n": 8,
+      "m": 133,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 8.742,
+      "min_weight_sum": 481,
+      "max_freq_sum_bound": 528
+    },
+    {
+      "n": 8,
+      "m": 134,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 5.052,
+      "min_weight_sum": 491,
+      "max_freq_sum_bound": 528
+    },
+    {
+      "n": 8,
+      "m": 135,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 4.588,
+      "min_weight_sum": 491,
+      "max_freq_sum_bound": 536
+    },
+    {
+      "n": 8,
+      "m": 136,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.633,
+      "min_weight_sum": 501,
+      "max_freq_sum_bound": 536
+    },
+    {
+      "n": 8,
+      "m": 137,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 7.711,
+      "min_weight_sum": 501,
+      "max_freq_sum_bound": 544
+    },
+    {
+      "n": 8,
+      "m": 138,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.378,
+      "min_weight_sum": 511,
+      "max_freq_sum_bound": 544
+    },
+    {
+      "n": 8,
+      "m": 139,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.573,
+      "min_weight_sum": 511,
+      "max_freq_sum_bound": 552
+    },
+    {
+      "n": 8,
+      "m": 140,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 2.363,
+      "min_weight_sum": 521,
+      "max_freq_sum_bound": 552
+    },
+    {
+      "n": 8,
+      "m": 141,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 2.22,
+      "min_weight_sum": 521,
+      "max_freq_sum_bound": 560
+    },
+    {
+      "n": 8,
+      "m": 142,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 2.084,
+      "min_weight_sum": 531,
+      "max_freq_sum_bound": 560
+    },
+    {
+      "n": 8,
+      "m": 143,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.857,
+      "min_weight_sum": 531,
+      "max_freq_sum_bound": 568
+    },
+    {
+      "n": 8,
+      "m": 144,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.478,
+      "min_weight_sum": 541,
+      "max_freq_sum_bound": 568
+    },
+    {
+      "n": 8,
+      "m": 145,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 5.455,
+      "min_weight_sum": 541,
+      "max_freq_sum_bound": 576
+    },
+    {
+      "n": 8,
+      "m": 146,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 10.273,
+      "min_weight_sum": 551,
+      "max_freq_sum_bound": 576
+    },
+    {
+      "n": 8,
+      "m": 147,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 6.403,
+      "min_weight_sum": 551,
+      "max_freq_sum_bound": 584
+    },
+    {
+      "n": 8,
+      "m": 148,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 7.039,
+      "min_weight_sum": 561,
+      "max_freq_sum_bound": 584
+    },
+    {
+      "n": 8,
+      "m": 149,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 9.589,
+      "min_weight_sum": 561,
+      "max_freq_sum_bound": 592
+    },
+    {
+      "n": 8,
+      "m": 150,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 9.951,
+      "min_weight_sum": 571,
+      "max_freq_sum_bound": 592
+    },
+    {
+      "n": 8,
+      "m": 151,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 7.494,
+      "min_weight_sum": 571,
+      "max_freq_sum_bound": 600
+    },
+    {
+      "n": 8,
+      "m": 152,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 5.415,
+      "min_weight_sum": 581,
+      "max_freq_sum_bound": 600
+    },
+    {
+      "n": 8,
+      "m": 153,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 7.926,
+      "min_weight_sum": 581,
+      "max_freq_sum_bound": 608
+    },
+    {
+      "n": 8,
+      "m": 154,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 6.173,
+      "min_weight_sum": 591,
+      "max_freq_sum_bound": 608
+    },
+    {
+      "n": 8,
+      "m": 155,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 4.255,
+      "min_weight_sum": 591,
+      "max_freq_sum_bound": 616
+    },
+    {
+      "n": 8,
+      "m": 156,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 12.765,
+      "min_weight_sum": 601,
+      "max_freq_sum_bound": 616
+    },
+    {
+      "n": 8,
+      "m": 157,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 5.092,
+      "min_weight_sum": 601,
+      "max_freq_sum_bound": 624
+    },
+    {
+      "n": 8,
+      "m": 158,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 9.858,
+      "min_weight_sum": 611,
+      "max_freq_sum_bound": 624
+    },
+    {
+      "n": 8,
+      "m": 159,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 15.485,
+      "min_weight_sum": 611,
+      "max_freq_sum_bound": 632
+    },
+    {
+      "n": 8,
+      "m": 160,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 0.887,
+      "min_weight_sum": 621,
+      "max_freq_sum_bound": 632
+    },
+    {
+      "n": 8,
+      "m": 161,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 1.194,
+      "min_weight_sum": 621,
+      "max_freq_sum_bound": 640
+    },
+    {
+      "n": 8,
+      "m": 162,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 1.247,
+      "min_weight_sum": 631,
+      "max_freq_sum_bound": 640
+    },
+    {
+      "n": 8,
+      "m": 163,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 1.445,
+      "min_weight_sum": 631,
+      "max_freq_sum_bound": 648
+    },
+    {
+      "n": 8,
+      "m": 164,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 4.249,
+      "min_weight_sum": 641,
+      "max_freq_sum_bound": 648
+    },
+    {
+      "n": 8,
+      "m": 165,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 8.203,
+      "min_weight_sum": 641,
+      "max_freq_sum_bound": 656
+    },
+    {
+      "n": 8,
+      "m": 166,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 4.225,
+      "min_weight_sum": 651,
+      "max_freq_sum_bound": 656
+    },
+    {
+      "n": 8,
+      "m": 167,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 5.769,
+      "min_weight_sum": 651,
+      "max_freq_sum_bound": 664
+    },
+    {
+      "n": 8,
+      "m": 168,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.764,
+      "min_weight_sum": 661,
+      "max_freq_sum_bound": 664
+    },
+    {
+      "n": 8,
+      "m": 169,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.995,
+      "min_weight_sum": 661,
+      "max_freq_sum_bound": 672
+    },
+    {
+      "n": 8,
+      "m": 170,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8_even_empty_excl",
+      "wall_time_sec": 3.662,
+      "min_weight_sum": 671,
+      "max_freq_sum_bound": 672
+    },
+    {
+      "n": 8,
+      "m": 171,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.659,
+      "min_weight_sum": 671,
+      "max_freq_sum_bound": 680
+    },
+    {
+      "n": 8,
+      "m": 172,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 681,
+      "max_freq_sum_bound": 680
+    },
+    {
+      "n": 8,
+      "m": 173,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.502,
+      "min_weight_sum": 681,
+      "max_freq_sum_bound": 688
+    },
+    {
+      "n": 8,
+      "m": 174,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 691,
+      "max_freq_sum_bound": 688
+    },
+    {
+      "n": 8,
+      "m": 175,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 3.038,
+      "min_weight_sum": 691,
+      "max_freq_sum_bound": 696
+    },
+    {
+      "n": 8,
+      "m": 176,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 701,
+      "max_freq_sum_bound": 696
+    },
+    {
+      "n": 8,
+      "m": 177,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 4.019,
+      "min_weight_sum": 701,
+      "max_freq_sum_bound": 704
+    },
+    {
+      "n": 8,
+      "m": 178,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 711,
+      "max_freq_sum_bound": 704
+    },
+    {
+      "n": 8,
+      "m": 179,
+      "status": "INFEASIBLE",
+      "method": "dual_horn_cpsat_wave8",
+      "wall_time_sec": 26.655,
+      "min_weight_sum": 711,
+      "max_freq_sum_bound": 712
+    },
+    {
+      "n": 8,
+      "m": 180,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 721,
+      "max_freq_sum_bound": 712
+    },
+    {
+      "n": 8,
+      "m": 181,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 721,
+      "max_freq_sum_bound": 720
+    },
+    {
+      "n": 8,
+      "m": 182,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 731,
+      "max_freq_sum_bound": 720
+    },
+    {
+      "n": 8,
+      "m": 183,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 731,
+      "max_freq_sum_bound": 728
+    },
+    {
+      "n": 8,
+      "m": 184,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 742,
+      "max_freq_sum_bound": 728
+    },
+    {
+      "n": 8,
+      "m": 185,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 742,
+      "max_freq_sum_bound": 736
+    },
+    {
+      "n": 8,
+      "m": 186,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 754,
+      "max_freq_sum_bound": 736
+    },
+    {
+      "n": 8,
+      "m": 187,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 754,
+      "max_freq_sum_bound": 744
+    },
+    {
+      "n": 8,
+      "m": 188,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 766,
+      "max_freq_sum_bound": 744
+    },
+    {
+      "n": 8,
+      "m": 189,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 766,
+      "max_freq_sum_bound": 752
+    },
+    {
+      "n": 8,
+      "m": 190,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 778,
+      "max_freq_sum_bound": 752
+    },
+    {
+      "n": 8,
+      "m": 191,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 778,
+      "max_freq_sum_bound": 760
+    },
+    {
+      "n": 8,
+      "m": 192,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 790,
+      "max_freq_sum_bound": 760
+    },
+    {
+      "n": 8,
+      "m": 193,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 790,
+      "max_freq_sum_bound": 768
+    },
+    {
+      "n": 8,
+      "m": 194,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 802,
+      "max_freq_sum_bound": 768
+    },
+    {
+      "n": 8,
+      "m": 195,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 802,
+      "max_freq_sum_bound": 776
+    },
+    {
+      "n": 8,
+      "m": 196,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 814,
+      "max_freq_sum_bound": 776
+    },
+    {
+      "n": 8,
+      "m": 197,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 814,
+      "max_freq_sum_bound": 784
+    },
+    {
+      "n": 8,
+      "m": 198,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 826,
+      "max_freq_sum_bound": 784
+    },
+    {
+      "n": 8,
+      "m": 199,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 826,
+      "max_freq_sum_bound": 792
+    },
+    {
+      "n": 8,
+      "m": 200,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 838,
+      "max_freq_sum_bound": 792
+    },
+    {
+      "n": 8,
+      "m": 201,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 838,
+      "max_freq_sum_bound": 800
+    },
+    {
+      "n": 8,
+      "m": 202,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 850,
+      "max_freq_sum_bound": 800
+    },
+    {
+      "n": 8,
+      "m": 203,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 850,
+      "max_freq_sum_bound": 808
+    },
+    {
+      "n": 8,
+      "m": 204,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 862,
+      "max_freq_sum_bound": 808
+    },
+    {
+      "n": 8,
+      "m": 205,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 862,
+      "max_freq_sum_bound": 816
+    },
+    {
+      "n": 8,
+      "m": 206,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 874,
+      "max_freq_sum_bound": 816
+    },
+    {
+      "n": 8,
+      "m": 207,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 874,
+      "max_freq_sum_bound": 824
+    },
+    {
+      "n": 8,
+      "m": 208,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 886,
+      "max_freq_sum_bound": 824
+    },
+    {
+      "n": 8,
+      "m": 209,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 886,
+      "max_freq_sum_bound": 832
+    },
+    {
+      "n": 8,
+      "m": 210,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 898,
+      "max_freq_sum_bound": 832
+    },
+    {
+      "n": 8,
+      "m": 211,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 898,
+      "max_freq_sum_bound": 840
+    },
+    {
+      "n": 8,
+      "m": 212,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 911,
+      "max_freq_sum_bound": 840
+    },
+    {
+      "n": 8,
+      "m": 213,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 911,
+      "max_freq_sum_bound": 848
+    },
+    {
+      "n": 8,
+      "m": 214,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 925,
+      "max_freq_sum_bound": 848
+    },
+    {
+      "n": 8,
+      "m": 215,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 925,
+      "max_freq_sum_bound": 856
+    },
+    {
+      "n": 8,
+      "m": 216,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 939,
+      "max_freq_sum_bound": 856
+    },
+    {
+      "n": 8,
+      "m": 217,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 939,
+      "max_freq_sum_bound": 864
+    },
+    {
+      "n": 8,
+      "m": 218,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_even_empty_excl",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 953,
+      "max_freq_sum_bound": 864
+    },
+    {
+      "n": 8,
+      "m": 219,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_weight_sum_exceeds_8_max_c",
+      "wall_time_sec": 0.0,
+      "min_weight_sum": 953,
+      "max_freq_sum_bound": 872
+    },
+    {
+      "n": 8,
+      "m": 220,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 221,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 222,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 223,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 224,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 225,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 226,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 227,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 228,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 229,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 230,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 231,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 232,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 233,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 234,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 235,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 236,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 237,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 238,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 239,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 240,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 241,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 242,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 243,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 244,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 245,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 246,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 247,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 248,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 249,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 250,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 251,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 252,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 253,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 254,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 255,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    },
+    {
+      "n": 8,
+      "m": 256,
+      "status": "INFEASIBLE",
+      "method": "pigeonhole_card_even_empty_excl",
+      "wall_time_sec": 0.0
+    }
+  ],
+  "payload_sha256": "87f73a1953f9d60ab7fa402ab304d99f54fdf00f05bb45a47d3812db1e765e73"
+}

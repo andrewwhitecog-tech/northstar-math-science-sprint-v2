@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "NorthStar Math & Science Research Sprint v2 (2026-12-19): Lean 4 Kernel Proofs, Exhaustive Frankl n=7, Mod-360,360 Erdos-Straus, KEAP1 QSAR/MMPA & Cross-Domain TDA Spectral Bridge"
+message: "If you use these formal proofs, datasets, or TDA/QSAR benchmarks, please cite this bundle."
+type: software
+authors:
+  - name: "NorthStar Prime Research Team"
+date-released: "2026-12-19"
+version: "2.0.0"
+license: "MIT"

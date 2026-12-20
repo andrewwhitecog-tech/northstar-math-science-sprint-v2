@@ -1,0 +1,274 @@
+[
+  {
+    "Record_ID": "QSAR-01",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-02",
+    "Metric_Primary": "pred pActivity = 7.925",
+    "QED_or_Score": 0.3355,
+    "cLogP_or_Gap": 5.44,
+    "SA_Score": 3.78,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(2S,3S) core + N-Et benzotriazole + 4-OMe-2,6-diMe-benzoyl (C>>OMe MMPA)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-02 SMILES=CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)cc(OC)cc3C)CC4)[C@H](C)C(=O)O)ccc21"
+    }
+  },
+  {
+    "Record_ID": "QSAR-02",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-01",
+    "Metric_Primary": "pred pActivity = 7.19",
+    "QED_or_Score": 0.3817,
+    "cLogP_or_Gap": 4.95,
+    "SA_Score": 3.79,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(2S,3S) core + N-Me benzotriazole + 4-OMe-2,6-diMe-benzoyl (C>>OMe MMPA + LipE)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-01 SMILES=COc1cc(C)c(C(=O)N2CCc3ccc([C@@H](c4ccc5c(nnn5C)c4C)[C@H](C)C(=O)O)cc3C2)c(C)c1"
+    }
+  },
+  {
+    "Record_ID": "QSAR-03",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-03",
+    "Metric_Primary": "pred pActivity = 7.071",
+    "QED_or_Score": 0.4012,
+    "cLogP_or_Gap": 5.08,
+    "SA_Score": 3.8,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(2S,3S) core + N-Me benzotriazole + 4-F-2,6-diMe-benzoyl (metabolic para-block)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-03 SMILES=Cc1cc(F)cc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1"
+    }
+  },
+  {
+    "Record_ID": "QSAR-04",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-04",
+    "Metric_Primary": "pred pActivity = 7.053",
+    "QED_or_Score": 0.4535,
+    "cLogP_or_Gap": 3.93,
+    "SA_Score": 3.84,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(2S,3S) core + N-Me benzotriazole + 3,5-diMe-isoxazole-4-carbonyl (0 Ro5, +TPSA)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-04 SMILES=Cc1noc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1"
+    }
+  },
+  {
+    "Record_ID": "QSAR-05",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-06",
+    "Metric_Primary": "pred pActivity = 6.793",
+    "QED_or_Score": 0.4879,
+    "cLogP_or_Gap": 4.26,
+    "SA_Score": 3.09,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(3S)-pyrrolidine-3-COOH + N-CH2COOH sulfonamide (#1 MMPA N=11 +1.182)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-06 SMILES=Cc1cc(C)c(C)c(S(=O)(=O)N(CC(=O)O)c2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c1C"
+    }
+  },
+  {
+    "Record_ID": "QSAR-06",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-07",
+    "Metric_Primary": "pred pActivity = 6.216",
+    "QED_or_Score": 0.4687,
+    "cLogP_or_Gap": 3.66,
+    "SA_Score": 3.02,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(3S)-pyrrolidine-3-COOH + N-CH2COOH + 4-OMe-2,6-diMe (dual MMPA #1 + C>>OMe)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-07 SMILES=COc1cc(C)c(S(=O)(=O)N(CC(=O)O)c2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1"
+    }
+  },
+  {
+    "Record_ID": "QSAR-07",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-05",
+    "Metric_Primary": "pred pActivity = 6.01",
+    "QED_or_Score": 0.5802,
+    "cLogP_or_Gap": 4.18,
+    "SA_Score": 2.77,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(3S)-pyrrolidine-3-COOH + 4-OMe-2,6-diMe-benzenesulfonamide (C>>OMe MMPA, 0 Ro5)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-05 SMILES=COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1"
+    }
+  },
+  {
+    "Record_ID": "QSAR-08",
+    "Category": "Prospective KEAP1 Analog",
+    "Identifier": "NSP-KEAP-08",
+    "Metric_Primary": "pred pActivity = 5.841",
+    "QED_or_Score": 0.5503,
+    "cLogP_or_Gap": 4.57,
+    "SA_Score": 2.8,
+    "Max_Tanimoto_AD": null,
+    "Safety_or_Status": "PAINS/Brenk Clean | IN_DOMAIN | Novel",
+    "Notes": "(3S)-piperidine-3-COOH ring expansion (#2 MMPA) + 4-OMe-2,6-diMe (0 Ro5)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_QSAR",
+      "source_type": "computation",
+      "verbatim_source_text": "Scored by 2D/Morgan nested-CV QSAR on N=437 CHEMBL2069156 inhibitors; NSP-KEAP-08 SMILES=COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CCC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1"
+    }
+  },
+  {
+    "Record_ID": "MATH-01",
+    "Category": "Pure Math \u2014 Lean 4",
+    "Identifier": "erdos_straus_reduction_mod360360",
+    "Metric_Primary": "359,575 / 360,360 (99.7822%)",
+    "QED_or_Score": 785,
+    "cLogP_or_Gap": 48.39,
+    "SA_Score": 0,
+    "Max_Tanimoto_AD": 1.0,
+    "Safety_or_Status": "PASS (0 sorryAx)",
+    "Notes": "27 infinite Type-I/II progressions + prime 13; 48.39% density reduction vs Mod-27,720",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "erdos_straus_reduction_mod360360: 359,575 / 360,360 (99.7822%) \u2014 27 infinite Type-I/II progressions + prime 13; 48.39% density reduction vs Mod-27,720"
+    }
+  },
+  {
+    "Record_ID": "MATH-02",
+    "Category": "Pure Math \u2014 Exact gmpy2",
+    "Identifier": "Erdos-Straus Scan <= 10^8",
+    "Metric_Primary": "64,956 / 64,956 primes (0 fail)",
+    "QED_or_Score": 100000000,
+    "cLogP_or_Gap": 5.153,
+    "SA_Score": 0,
+    "Max_Tanimoto_AD": 1.0,
+    "Safety_or_Status": "PASS (Exit 0)",
+    "Notes": "Certifies ALL integers 2 <= n <= 100,000,000 via Mod-360,360 Lean 4 reduction",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "Erdos-Straus Scan <= 10^8: 64,956 / 64,956 primes (0 fail) \u2014 Certifies ALL integers 2 <= n <= 100,000,000 via Mod-360,360 Lean 4 reduction"
+    }
+  },
+  {
+    "Record_ID": "MATH-03",
+    "Category": "Pure Math \u2014 Lean 4 + CP-SAT",
+    "Identifier": "Frankl Conjecture n = 7 (2^128)",
+    "Metric_Primary": "127 / 127 INFEASIBLE (100%)",
+    "QED_or_Score": 127,
+    "cLogP_or_Gap": 103.946,
+    "SA_Score": 0,
+    "Max_Tanimoto_AD": 1.0,
+    "Safety_or_Status": "PASS (0 unknowns)",
+    "Notes": "Powered by Lean 4 frankl_doubleton_membership_theorem (76 pigeonhole + 51 CP-SAT)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "Frankl Conjecture n = 7 (2^128): 127 / 127 INFEASIBLE (100%) \u2014 Powered by Lean 4 frankl_doubleton_membership_theorem (76 pigeonhole + 51 CP-SAT)"
+    }
+  },
+  {
+    "Record_ID": "MATH-04",
+    "Category": "Pure Math \u2014 CP-SAT Frontier",
+    "Identifier": "Frankl Conjecture n = 8 (2^256)",
+    "Metric_Primary": "85 / 255 INFEASIBLE",
+    "QED_or_Score": 85,
+    "cLogP_or_Gap": 17.912,
+    "SA_Score": 0,
+    "Max_Tanimoto_AD": 0.333,
+    "Safety_or_Status": "VERIFIED FRONTIER",
+    "Notes": "84 instant arithmetic pigeonhole kills + m=7 Dual Horn CP-SAT",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "Frankl Conjecture n = 8 (2^256): 85 / 255 INFEASIBLE \u2014 84 instant arithmetic pigeonhole kills + m=7 Dual Horn CP-SAT"
+    }
+  },
+  {
+    "Record_ID": "MATH-05",
+    "Category": "Pure Math \u2014 Lean 4 Kernel",
+    "Identifier": "NorthStarProofs Audit v4.37.1",
+    "Metric_Primary": "115/115 Theorems",
+    "QED_or_Score": 67,
+    "cLogP_or_Gap": 0.0,
+    "SA_Score": 0,
+    "Max_Tanimoto_AD": 1.0,
+    "Safety_or_Status": "PASS (0 banned)",
+    "Notes": "12/12 lake jobs, 0 warnings, SHA256=6737c64ec876",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "NorthStarProofs Audit v4.37.1: 115/115 Theorems \u2014 12/12 lake jobs, 0 warnings, SHA256=6737c64ec876"
+    }
+  },
+  {
+    "Record_ID": "TDA-01",
+    "Category": "TDA & Spectral Bridge",
+    "Identifier": "Conway 99 P9 PM CAISC=3124",
+    "Metric_Primary": "gap = 9.245, L2_dev = 11.594",
+    "QED_or_Score": 308,
+    "cLogP_or_Gap": 0.6604,
+    "SA_Score": -20.273,
+    "Max_Tanimoto_AD": 0.9934,
+    "Safety_or_Status": "VERIFIED CPU",
+    "Notes": "Closest witness to ideal srg(99,14,1,2); closes 14 excess H1 cycles vs BSE0",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "Conway 99 P9 PM CAISC=3124: gap = 9.245, L2_dev = 11.594 \u2014 Closest witness to ideal srg(99,14,1,2); closes 14 excess H1 cycles vs BSE0"
+    }
+  },
+  {
+    "Record_ID": "TDA-02",
+    "Category": "TDA & Spectral Bridge",
+    "Identifier": "KEAP1 Boltz-2 vs 8XGK vs 2FLU",
+    "Metric_Primary": "Pocket H1 bottleneck 0.433-0.463 A",
+    "QED_or_Score": 197,
+    "cLogP_or_Gap": 1.386,
+    "SA_Score": -4.44,
+    "Max_Tanimoto_AD": 0.9794,
+    "Safety_or_Status": "VERIFIED CPU",
+    "Notes": "3.1x pocket topological separation between small-molecule (8XGK/Boltz-2) and peptide (2FLU)",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "KEAP1 Boltz-2 vs 8XGK vs 2FLU: Pocket H1 bottleneck 0.433-0.463 A \u2014 3.1x pocket topological separation between small-molecule (8XGK/Boltz-2) and peptide (2FLU)"
+    }
+  },
+  {
+    "Record_ID": "BIO-01",
+    "Category": "Structural & Clinical Axis",
+    "Identifier": "PDB 5NLB (KEAP1 BTB : CUL3)",
+    "Metric_Primary": "211 contacts <4.5A; Cys151=12.74A",
+    "QED_or_Score": 36,
+    "cLogP_or_Gap": 165,
+    "SA_Score": 975,
+    "Max_Tanimoto_AD": 0.605,
+    "Safety_or_Status": "VERIFIED LIVE API",
+    "Notes": "36 KEAP1 + 165 NRF2 trials; 0 approved non-covalent Kelch PPI drugs in Open Targets v4",
+    "provenance": {
+      "paper_id": "NorthStar_Sprint_V2_Verified_Benchmarks",
+      "source_type": "computation",
+      "verbatim_source_text": "PDB 5NLB (KEAP1 BTB : CUL3): 211 contacts <4.5A; Cys151=12.74A \u2014 36 KEAP1 + 165 NRF2 trials; 0 approved non-covalent Kelch PPI drugs in Open Targets v4"
+    }
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "Record_ID": "NSP-V2-A01",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2612.29420v1",
+    "Year": 2026,
+    "Title": "A formally verified proof of the critical connectivity of Kuramoto networks",
+    "First_Author": "Ting-Chun Huang",
+    "Venue": "arXiv (math.DS)",
+    "Quantitative_Key_Finding": "Formalizes in Lean 4 the exact critical minimum-degree connectivity threshold mu_0 = 0.69290770636958636... for global synchronization of Kuramoto networks whenever (delta(G)+1)/n >= mu_0, matching O'Keeffe's 7-cluster lower-bound construction.",
+    "Relevance_to_NorthStar_Sprint_V2": "Demonstrates end-to-end Lean 4 formal verification of spectral/graph-connectivity thresholds and nonlinear dynamical bounds relevant to NorthStar's Lean 4 combinatorics pipeline.",
+    "URL": "https://arxiv.org/abs/2612.29420v1",
+    "provenance": {
+      "paper_id": "arXiv:2612.29420v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "Both equal the algebraic number $μ_0=0.69290770636958636\\ldots$, and the endpoint itself suffices. In fact, both conclusions hold whenever $(δ(G)+1)/n\\geμ_0$."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A02",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2612.17783v1",
+    "Year": 2026,
+    "Title": "Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy",
+    "First_Author": "Vaibhav Bajpai",
+    "Venue": "arXiv (cs.LO)",
+    "Quantitative_Key_Finding": "QED_LEAF adds a proved 20-theorem Lean 4 release gate on top of Lean 4.35.0 lake comparator; rejects all 20/20 adversarial statement/axiom/code attacks, passes 3/3 legitimate proofs, and verifies a 70,418-module Riemann Hypothesis Lean formalization in 8h39min.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly informs NorthStar's axiom-audit and zero-sorry Lean 4 release-gate methodology so automated theorem proving cannot spoof specifications or sneak unapproved axioms.",
+    "URL": "https://arxiv.org/abs/2612.17783v1",
+    "provenance": {
+      "paper_id": "arXiv:2612.17783v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We compared the Gate with lake comparator on 23 test cases (20 attacks, three legitimate candidates); all 69 preregistered predictions held. The Gate rejected or refused every attack and passed all legitimate candidates, one after a profile adjustment."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A03",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2611.15110v1",
+    "Year": 2026,
+    "Title": "On the moduli of distinct covering systems",
+    "First_Author": "Xiangjun Dai",
+    "Venue": "arXiv (math.NT)",
+    "Quantitative_Key_Finding": "Strengthens Balister et al. (2022) on distinct covering systems (Erdos #7): odd-moduli LCM must be divisible by 45 with minimum modulus <= 9; general distinct minimum modulus upper bound drops from 616,000 to 14,000; squarefree minimum modulus drops from 118 to 7.",
+    "Relevance_to_NorthStar_Sprint_V2": "State-of-the-art benchmark for NorthStar's Erdos #7 / covering-systems search and Lean 4 formalization of directional-convexity distortion bounds.",
+    "URL": "https://arxiv.org/abs/2611.15110v1",
+    "provenance": {
+      "paper_id": "arXiv:2611.15110v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We strengthen this necessary condition to divisibility by $45$ and prove that the minimum modulus of an odd distinct covering system is at most $9$. For arbitrary distinct moduli, we lower the upper bound of Balister et al.\\ on the minimum modulus from $616000$ to $14000$. For distinct squarefree moduli, we lower the upper bound of $118$ obtained by Cummings, Filaseta, and Trifonov in 2025 to $7$."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A04",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2610.34541v2",
+    "Year": 2026,
+    "Title": "Results for distinct covering systems with a prime minimum modulus $q \\ge 11$",
+    "First_Author": "Michael Filaseta",
+    "Venue": "arXiv (math.NT)",
+    "Quantitative_Key_Finding": "Proves that any distinct covering system with prime minimum modulus q >= 11 has reciprocal modulus sum >= 1 + 10^-33, forbids covering systems using distinct multiples of q, and proves 10 disjoint-moduli covering systems cannot exist.",
+    "Relevance_to_NorthStar_Sprint_V2": "Provides tight quantitative reciprocal-sum and disjoint-covering obstructions complementing NorthStar's Erdos #7 covering-system verification.",
+    "URL": "https://arxiv.org/abs/2610.34541v2",
+    "provenance": {
+      "paper_id": "arXiv:2610.34541v2",
+      "source_type": "abstract",
+      "verbatim_source_text": "We prove that if the smallest modulus of a covering system is a prime $q \\ge 11$, then the sum of the reciprocals of the moduli is at least $1+10^{-33}$."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A05",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2609.09204v2",
+    "Year": 2026,
+    "Title": "Counting Type I and Type II solutions of the Erdos-Straus equation: concentration, local obstructions, and a pointwise comparison",
+    "First_Author": "Xinyang Jiang",
+    "Venue": "arXiv (math.GM)",
+    "Quantitative_Key_Finding": "Establishes exact divisor-counting identities for Type I/II Erdos-Straus solutions 4/p = 1/x + 1/y + 1/z, proves unconditional uniform Type II bound K log K + O(K) (average O_m((log K)^3 log log K)), and verifies f_I(p) > f_II(p) for all p <= 10^6 (p != 1 mod 8).",
+    "Relevance_to_NorthStar_Sprint_V2": "Anchors NorthStar's Erdos-Straus computational & modular obstruction analyses with exact Elsholtz-Tao Type I/II counting identities.",
+    "URL": "https://arxiv.org/abs/2609.09204v2",
+    "provenance": {
+      "paper_id": "arXiv:2609.09204v2",
+      "source_type": "abstract",
+      "verbatim_source_text": "Our main unconditional result holds for every numerator m: the number of Type II solutions of m/p = 1/x + 1/(pY) + 1/(pZ) with Y <= K is at most sum_{n <= K} tau(n) = K log K + O(K), uniformly in p and m; on average over p <= N it is only O_m((log K)^3 log log K)."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A06",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2612.24914v1",
+    "Year": 2026,
+    "Title": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+    "First_Author": "Rana Dbouk",
+    "Venue": "arXiv (cs.DS)",
+    "Quantitative_Key_Finding": "Resolves two Babai conjectures on strongly regular graphs (SRGs): every nontrivial nongraphic n-vertex SRG has automorphism base size O(log n), |Aut(G)| <= 2^{O((log n)^2)}, and O(log n)-dim Weisfeiler-Leman identification with deterministic n^{O(log n)} isomorphism testing.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly constrains symmetry-breaking, automorphism base size, and walk-probe isomorphism certification for Conway's 99-graph srg(99,14,1,2) witnesses.",
+    "URL": "https://arxiv.org/abs/2612.24914v1",
+    "provenance": {
+      "paper_id": "arXiv:2612.24914v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We prove that the automorphism group of every nontrivial, nongraphic strongly regular graph on $n$ vertices admits a base of size $O(\\log n)$ and hence has order at most $2^{O((\\log n)^2)}$. Symplectic graphs attain both bounds in order of magnitude."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-A07",
+    "Pillar": "Pillar A: Formal & Combinatorial Math",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2612.17059v1",
+    "Year": 2026,
+    "Title": "A Tilted Entropy Lemma for Union-Closed Families",
+    "First_Author": "Sepehr Jahangiri",
+    "Venue": "arXiv (math.CO)",
+    "Quantitative_Key_Finding": "Extends Gilmer/Sawin's entropy proof for Frankl's union-closed sets conjecture via a one-parameter tilted fibre measure, yielding a finite-size improvement alpha + 0.07 / ln|F| above alpha = (3 - sqrt(5))/2 (~0.381966) and explaining why single-pivot tilting cannot shift alpha.",
+    "Relevance_to_NorthStar_Sprint_V2": "Defines the exact 2026 frontier on Frankl's union-closed sets conjecture for NorthStar's combinatorial entropy and Lean 4 formalization work.",
+    "URL": "https://arxiv.org/abs/2612.17059v1",
+    "provenance": {
+      "paper_id": "arXiv:2612.17059v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We also give a quantitative version, whose consequence is a finite-size correction $α+0.07/\\ln|\\mathcal F|$ to the frequency bound, and a multi-pivot generalization. We explain why the method cannot move the constant $α$ itself."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B01",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:38718835",
+    "Year": 2024,
+    "Title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3.",
+    "First_Author": "Abramson J",
+    "Venue": "Nature (DOI: 10.1038/s41586-024-07487-w)",
+    "Quantitative_Key_Finding": "Introduces AlphaFold 3, a unified diffusion-based all-atom biomolecular structure predictor jointly modeling proteins, nucleic acids, small molecules, ions, and modified residues, outperforming specialized docking tools and AlphaFold-Multimer v2.3.",
+    "Relevance_to_NorthStar_Sprint_V2": "Foundational architecture benchmark for all-atom diffusion co-folding underlying NorthStar's KEAP1 Kelch ligand-complex structural workflow.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38718835/",
+    "provenance": {
+      "paper_id": "PMID:38718835",
+      "source_type": "abstract",
+      "verbatim_source_text": "Here we describe our AlphaFold 3 model with a substantially updated diffusion-based architecture that is capable of predicting the joint structure of complexes including proteins, nucleic acids, small molecules, ions and modified residues."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B02",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:40667369",
+    "Year": 2025,
+    "Title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction.",
+    "First_Author": "Passaro S",
+    "Venue": "bioRxiv : the preprint server for biology (DOI: 10.1101/2025.06.14.659707)",
+    "Quantitative_Key_Finding": "Presents open-license Boltz-2 for joint biomolecular structure and binding-affinity prediction, approaching free-energy perturbation (FEP) accuracy while running at least 1000x faster than FEP with method conditioning and distance constraints.",
+    "Relevance_to_NorthStar_Sprint_V2": "Primary co-folding engine used to generate the NorthStar Sprint v1/v2 KEAP1 Kelch non-covalent inhibitor complexes analyzed in our TDA/spectral bridge.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40667369/",
+    "provenance": {
+      "paper_id": "PMID:40667369",
+      "source_type": "abstract",
+      "verbatim_source_text": "Boltz-2 introduces controllability features including experimental method conditioning, distance constraints, and multi-chain template integration for structure prediction, and is, to our knowledge, the first AI model to approach the performance of free-energy perturbation (FEP) methods in estimating small molecule-protein binding affinity. Crucially, it achieves strong correlation with experimental readouts on many benchmarks, while being at least 1000× more computationally efficient than FEP."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B03",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:41592323",
+    "Year": 2026,
+    "Title": "Assessing Boltz-2 Performance for the Binding Classification of Docking Hits.",
+    "First_Author": "Bret G",
+    "Venue": "Journal of chemical information and modeling (DOI: 10.1021/acs.jcim.5c02630)",
+    "Quantitative_Key_Finding": "Independent JCIM 2026 stress test shows Boltz-2 outperforms scoring functions on ultralarge virtual-screening hits, yet its binary active/inactive classification remains surprisingly insensitive to key binding-site mutations and target exchange.",
+    "Relevance_to_NorthStar_Sprint_V2": "Critical scientific guardrail motivating NorthStar's independent topological, spectral, and stereochemical verification of Boltz-2 KEAP1 predictions rather than trusting affinity scores blindly.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41592323/",
+    "provenance": {
+      "paper_id": "PMID:41592323",
+      "source_type": "abstract",
+      "verbatim_source_text": "Binary classification of active vs inactive compounds remains insensitive to key binding site mutations and even in some cases to target exchange, raising concerns on the hidden features governing Boltz-2 affinity predictions."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B04",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:38425520",
+    "Year": 2024,
+    "Title": "PoseBusters: AI-based docking methods fail to generate physically valid poses or generalise to novel sequences.",
+    "First_Author": "Buttenschoen M",
+    "Venue": "Chemical science (DOI: 10.1039/d3sc04185a)",
+    "Quantitative_Key_Finding": "Establishes PoseBusters (RDKit-based stereochemical, bond-length, ring-planarity, and clash suite) across 5 DL docking methods vs AutoDock Vina and CCDC Gold, proving RMSD alone masks widespread physically implausible poses.",
+    "Relevance_to_NorthStar_Sprint_V2": "Defines the mandatory physical-validity and stereochemical audit standard applied to NorthStar's co-folded KEAP1 inhibitor poses.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38425520/",
+    "provenance": {
+      "paper_id": "PMID:38425520",
+      "source_type": "abstract",
+      "verbatim_source_text": "The PoseBusters test suite validates chemical and geometric consistency of a ligand including its stereochemistry, and the physical plausibility of intra- and intermolecular measurements such as the planarity of aromatic rings, standard bond lengths, and protein-ligand clashes."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B05",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:41322640",
+    "Year": 2025,
+    "Title": "Improving Stereochemical Limitations in Protein-Ligand Complex Structure Prediction.",
+    "First_Author": "Ishitani R",
+    "Venue": "ACS omega (DOI: 10.1021/acsomega.5c07675)",
+    "Quantitative_Key_Finding": "Documents pervasive ligand chirality, bond-length, and bond-angle errors in AlphaFold 3 and Boltz-1 predictions, and demonstrates restraint-guided reverse diffusion that perfectly reproduces input chirality while preserving binding pose accuracy.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly explains the chiral inversion failure mode observed in diffusion co-folding and provides the restraint-guided remediation recipe for Sprint v2 chiral KEAP1 ligands.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41322640/",
+    "provenance": {
+      "paper_id": "PMID:41322640",
+      "source_type": "abstract",
+      "verbatim_source_text": "In this study, our comprehensive evaluation of AlphaFold3 and its clone model, Boltz-1, demonstrated significant limitations in the ligand stereochemistry of their predicted structures, including chirality, bond lengths, and bond angles. To address this issue, we developed the restraint-guided inference method that applies stereochemical restraints during the reverse diffusion process. This approach perfectly reproduces the chirality specified in the input chemical structure and improves bond and angle geometries of ligands, while maintaining comparable performance in binding pose prediction."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B06",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2610.07037v1",
+    "Year": 2026,
+    "Title": "Inference-Time Projection for Physically Valid Biomolecular Diffusion Models",
+    "First_Author": "Qurat-ul-ain",
+    "Venue": "arXiv (cs.AI)",
+    "Quantitative_Key_Finding": "Introduces closed-form inference-time van der Waals and ligand distance-geometry projection operators for Boltz-2 and OpenFold-3, recovering perfect physical validity (bond lengths, angles, planarity, chirality) across 5 benchmarks (CASP15/16, PoseBusters, Boltz validity) with negligible overhead.",
+    "Relevance_to_NorthStar_Sprint_V2": "Provides a zero-retraining, model-agnostic inference projection mechanism directly applicable to Boltz-2 to eliminate stereocenter inversion and ring distortion.",
+    "URL": "https://arxiv.org/abs/2610.07037v1",
+    "provenance": {
+      "paper_id": "arXiv:2610.07037v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "Applied to two independently developed models, Boltz-2 and OpenFold-3, across five benchmarks (CASP15, CASP16, the PoseBusters monomer and complex sets, and the Boltz physical-validity test set), our method recovers perfect physical validity while preserving structural-accuracy and ligand-placement metrics."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-B07",
+    "Pillar": "Pillar B: All-Atom Co-Folding & Chiral Stereochemistry",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2610.23703v1",
+    "Year": 2026,
+    "Title": "Blitz: Accelerating the Diffusion Modules of AlphaFold3 and Boltz-2",
+    "First_Author": "Vinay Saji Mathew",
+    "Venue": "arXiv (cs.LG)",
+    "Quantitative_Key_Finding": "Blitz distills AlphaFold 3 and Boltz-2 diffusion modules from 200 denoising steps down to 8 steps (25x reduction) via geometric noise schedules, multistep consistency training, and physical steering while preserving teacher-level accuracy and stereochemical validity.",
+    "Relevance_to_NorthStar_Sprint_V2": "Maps the fast high-throughput co-folding frontier for scaling NorthStar's KEAP1 virtual screening on local workstation hardware.",
+    "URL": "https://arxiv.org/abs/2610.23703v1",
+    "provenance": {
+      "paper_id": "arXiv:2610.23703v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We apply Blitz to AlphaFold 3 and Boltz-2, reducing denoising from 200 steps to eight."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C01",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:43137369",
+    "Year": 2026,
+    "Title": "Fragment-Based Development of High-Affinity Macrocyclic Inhibitors of the Keap1-Nrf2 Protein-Protein Interaction.",
+    "First_Author": "Cadot MEH",
+    "Venue": "Journal of medicinal chemistry (DOI: 10.1021/acs.jmedchem.6c02167)",
+    "Quantitative_Key_Finding": "Fragment-based macrocyclization across 108 designed KEAP1 Kelch inhibitors engaging all sub-pockets yields X-ray-confirmed non-covalent macrocycles MC47 (Ki = 12 nM, 22 steps) and MC100 (Ki = 45 nM, 18 steps) with cellular NRF2 target-gene upregulation.",
+    "Relevance_to_NorthStar_Sprint_V2": "Newest Dec 2026 J. Med. Chem. non-covalent KEAP1 Kelch PPI benchmark confirming sub-pocket pharmacophore engagement and permeability-potency coupling.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/43137369/",
+    "provenance": {
+      "paper_id": "PMID:43137369",
+      "source_type": "abstract",
+      "verbatim_source_text": "Here, we applied a macrocyclization strategy starting from two fragment hits to design 108 macrocycles incorporating pharmacophoric features that engage all Keap1 sub-pockets."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C02",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:41242018",
+    "Year": 2025,
+    "Title": "Tetrazole-containing naphthalene bis-sulfonamide Keap1-Nrf2 interaction inhibitors with unexpected binding modes.",
+    "First_Author": "Georgakopoulos ND",
+    "Venue": "Redox biology (DOI: 10.1016/j.redox.2025.103924)",
+    "Quantitative_Key_Finding": "X-ray crystallography, NMR, and MD on tetrazole-containing naphthalene bis-sulfonamide KEAP1 Kelch inhibitors (compound 25, low-nM Kd) reveal dual cis/trans rotational binding modes—cis has lower interaction energy while trans is more stable in solution.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly illuminates the exact naphthalene bis-sulfonamide non-covalent KEAP1 Kelch scaffold class represented in NorthStar's ChEMBL/Boltz-2 series and warns of conformational SAR traps.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41242018/",
+    "provenance": {
+      "paper_id": "PMID:41242018",
+      "source_type": "abstract",
+      "verbatim_source_text": "In contrast to previous studies, we have shown that the compound can bind to Keap1 in both its 'cis' and 'trans' rotational states that are both occupied and interconvert in solution. Molecular dynamics simulations indicate that the cis-form has the lowest interaction energy, but the trans-form is more stable in solution."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C03",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:38485922",
+    "Year": 2024,
+    "Title": "Cyclic Peptide Keap1-Nrf2 Protein-Protein Interaction Inhibitors: Design, Synthesis, and In Vivo Treatment of Acute Lung Injury.",
+    "First_Author": "Zou J",
+    "Venue": "Journal of medicinal chemistry (DOI: 10.1021/acs.jmedchem.4c00065)",
+    "Quantitative_Key_Finding": "Structure-guided cyclization of NRF2 ETGE 9-mer Ac-LDEETGEFL-NH2 yields cyclic peptide ZC9 targeting KEAP1 Kelch with KD2 = 51 nM, water solubility > 38 mg/mL, serum t1/2 > 24 h, and in vivo efficacy in acute lung injury.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly links experimental KEAP1-ETGE peptide complex geometry (as in 2FLU.cif) to translatable macrocyclic/peptidic PPI inhibitor design.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/38485922/",
+    "provenance": {
+      "paper_id": "PMID:38485922",
+      "source_type": "abstract",
+      "verbatim_source_text": "Among them, cyclic 9-mer ZC9 targeting Keap1 showed a better affinity (KD2 = 51 nM). Specifically, it exhibited an acceptable water solubility (>38 mg/mL), better cell permeability, cell activity, and metabolic stability (serum t1/2 > 24 h)."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C04",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:41092551",
+    "Year": 2025,
+    "Title": "Bidirectional regulation of KEAP1 BTB domain-based sensor activity.",
+    "First_Author": "Suzuki T",
+    "Venue": "Redox biology (DOI: 10.1016/j.redox.2025.103885)",
+    "Quantitative_Key_Finding": "Co-crystal structural analyses of KEAP1 BTB homodimer with Cys151-targeting CDDO-derivatives vs Cys151-targeting NRF2 inhibitor show bidirectional allosteric rearrangement of CUL3-binding sites, toggling KEAP1-CUL3 affinity up or down.",
+    "Relevance_to_NorthStar_Sprint_V2": "Clarifies the KEAP1 BTB-CUL3 interface mechanism complementing NorthStar's Kelch-domain non-covalent PPI program and explaining full-length KEAP1 conformational coupling.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41092551/",
+    "provenance": {
+      "paper_id": "PMID:41092551",
+      "source_type": "abstract",
+      "verbatim_source_text": "Modification of Cys151 by NRF2 inducers changes the spatial configuration of the CUL3-binding sites in the BTB homodimer, reducing KEAP1-CUL3 complex affinity. In contrast, a Cys151-targeting NRF2 inhibitor induces an opposite rearrangement of the BTB homodimer."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C05",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:41417010",
+    "Year": 2026,
+    "Title": "A Covalent Allosteric Molecular Glue Suppresses NRF2-Dependent Cancer Growth.",
+    "First_Author": "Roy N",
+    "Venue": "Cancer discovery (DOI: 10.1158/2159-8290.CD-25-1187)",
+    "Quantitative_Key_Finding": "Characterizes clinical Phase I (NCT05954312) covalent allosteric molecular glue VVD-065 engaging KEAP1 Cys151 to enhance KEAP1-CUL3 complex formation and NRF2 degradation, suppressing NRF2-dependent solid tumors.",
+    "Relevance_to_NorthStar_Sprint_V2": "Demonstrates clinical translatability of precision KEAP1-CUL3-NRF2 interface modulation (opposite direction to Kelch PPI activation) and highlights Cys151 tunability.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/41417010/",
+    "provenance": {
+      "paper_id": "PMID:41417010",
+      "source_type": "abstract",
+      "verbatim_source_text": "VVD-065 specifically and covalently engages Cys151 on KEAP1, which in turn promotes KEAP1-CUL3 complex formation, leading to enhancement of NRF2 degradation."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C06",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:40259427",
+    "Year": 2025,
+    "Title": "Activity cliff-aware reinforcement learning for de novo drug design.",
+    "First_Author": "Hu X",
+    "Venue": "Journal of cheminformatics (DOI: 10.1186/s13321-025-01006-3)",
+    "Quantitative_Key_Finding": "Introduces Activity Cliff-Aware Reinforcement Learning (ACARL), defining a quantitative activity cliff index coupled to a contrastive RL loss to focus de novo generation on discontinuous high-impact SAR regions across multiple protein targets.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly supports NorthStar's KEAP1 QSAR/MMPA activity-cliff detection and stereochemical SAR optimization pipeline.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40259427/",
+    "provenance": {
+      "paper_id": "PMID:40259427",
+      "source_type": "abstract",
+      "verbatim_source_text": "ACARL leverages a novel activity cliff index to identify and amplify activity cliff compounds, uniquely incorporating them into the reinforcement learning (RL) process through a tailored contrastive loss."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-C07",
+    "Pillar": "Pillar C: KEAP1-NRF2-CUL3 PPI & Drug Discovery",
+    "Source_DB": "PubMed",
+    "Identifier": "PMID:40993695",
+    "Year": 2025,
+    "Title": "MaskMol: knowledge-guided molecular image pre-training framework for activity cliffs with pixel masking.",
+    "First_Author": "Cheng Z",
+    "Venue": "BMC biology (DOI: 10.1186/s12915-025-02389-3)",
+    "Quantitative_Key_Finding": "Shows graph-based molecular models suffer representation collapse on high-similarity activity cliffs; MaskMol molecular-image self-supervised pre-training outperforms 25 ML/DL baselines across 20 macromolecular targets on activity cliff estimation.",
+    "Relevance_to_NorthStar_Sprint_V2": "Explains why standard 2D graph QSAR misses steep chiral/substituent KEAP1 activity cliffs and motivates combining 3D topological/spectral descriptors with MMPA cliff audits.",
+    "URL": "https://pubmed.ncbi.nlm.nih.gov/40993695/",
+    "provenance": {
+      "paper_id": "PMID:40993695",
+      "source_type": "abstract",
+      "verbatim_source_text": "Experimental results demonstrate MaskMol's high accuracy and transferability in activity cliff estimation and compound potency prediction across 20 different macromolecular targets, outperforming 25 state-of-the-art deep learning and machine learning approaches."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D01",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2610.30394v1",
+    "Year": 2026,
+    "Title": "Escaping the Phylogenetic Trap: Persistent Homology Enables Cross-Species Ion Channel Classification via Multimodal Graph Neural Networks",
+    "First_Author": "Arezoo Bybordi",
+    "Venue": "arXiv (cs.LG)",
+    "Quantitative_Key_Finding": "Benchmarks 5 structural inductive biases on 1,373 predicted protein structures under leave-one-taxon-out shift: sequence baselines collapse to ~30% and geometric priors to 54-55%, whereas persistent-homology PH-GNN reaches 63.4% (+8 percentage points).",
+    "Relevance_to_NorthStar_Sprint_V2": "Quantifies the out-of-distribution robustness of persistent homology descriptors on 3D protein backbones, validating NorthStar's use of VR persistent homology across experimental and Boltz-2 KEAP1 structures.",
+    "URL": "https://arxiv.org/abs/2610.30394v1",
+    "provenance": {
+      "paper_id": "arXiv:2610.30394v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "Under taxonomic shift, this parity collapses: a sequence-only baseline drops to approximately 30%, the remaining geometric priors cluster at 54-55%, while our persistent-homology model (PH-GNN) achieves 63.4%, outperforming the next-best method by over 8 percentage points."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D02",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2604.15265v1",
+    "Year": 2026,
+    "Title": "Motif-based filtrations for persistent homology: A framework for graph isomorphism and property prediction",
+    "First_Author": "Meritxell Vila-Miñana",
+    "Venue": "arXiv (math.AT)",
+    "Quantitative_Key_Finding": "Motif-based persistent homology filtrations weighted by triangle, chordless-square, and chordless-pentagon densities distinguish non-isomorphic symmetric graphs across 4 families, outperforming curvature-based, degree-based, and standard VR filtrations.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly bridges persistent homology and symmetric graph isomorphism testing—matching NorthStar's cross-domain comparison of Conway 99-graph witnesses and 6-bladed KEAP1 beta-propeller contact graphs.",
+    "URL": "https://arxiv.org/abs/2604.15265v1",
+    "provenance": {
+      "paper_id": "arXiv:2604.15265v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "Specifically, we use edge-weighting schemes based on the densities of triangles, chordless squares, and chordless pentagons, which have been shown to be effective for detecting network dimensionality. Our cycle-density filtrations distinguish non-isomorphic graphs perfectly or nearly perfectly across four demanding graph families, many of which exhibit symmetries."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D03",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2504.16941v5",
+    "Year": 2025,
+    "Title": "Mathematical Insights into Protein Architecture: Persistent Homology and Machine Learning Applied to the Flagellar Motor",
+    "First_Author": "Zakaria Lamine",
+    "Venue": "arXiv (q-bio.BM)",
+    "Quantitative_Key_Finding": "Constructs filtered simplicial complexes over atomic coordinates of symmetric multi-subunit protein complexes (bacterial flagellar motors), using persistence diagrams and barcodes to classify rotated vs stalled functional states across species.",
+    "Relevance_to_NorthStar_Sprint_V2": "Demonstrates persistent homology detection of subtle conformational state shifts in rotationally symmetric protein architectures, paralleling our 6-bladed KEAP1 Kelch beta-propeller study.",
+    "URL": "https://arxiv.org/abs/2504.16941v5",
+    "provenance": {
+      "paper_id": "arXiv:2504.16941v5",
+      "source_type": "abstract",
+      "verbatim_source_text": "By embedding protein structural data into a topological framework, we extract multiscale features from filtered simplicial complexes constructed over atomic coordinates. These topological invariants, specifically persistence diagrams and barcodes, capture critical geometric and connectivity patterns that correlate with motor function."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D04",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2609.22862v1",
+    "Year": 2026,
+    "Title": "CurvFlow-DTA: dual-graph discrete Ricci curvature flow for drug--target affinity prediction",
+    "First_Author": "Jicheng Ma",
+    "Venue": "arXiv (cs.LG)",
+    "Quantitative_Key_Finding": "CurvFlow-DTA applies weighted Forman-Ricci curvature flow to BOTH small-molecule graphs and protein residue-residue contact graphs, cutting MSE by 19.9% (Davis) and 18.9% (KIBA) on warm splits and 14.3-27.4% across 6 cold-start settings.",
+    "Relevance_to_NorthStar_Sprint_V2": "Directly validates NorthStar's exact choice of discrete Forman-Ricci curvature on protein residue C-alpha contact graphs alongside discrete combinatorial graphs.",
+    "URL": "https://arxiv.org/abs/2609.22862v1",
+    "provenance": {
+      "paper_id": "arXiv:2609.22862v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "We present CurvFlow-DTA, which replaces a single static curvature representation with weighted Forman curvature flow on both molecular and protein residue--residue contact graphs."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D05",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "arXiv",
+    "Identifier": "arXiv:2611.21849v1",
+    "Year": 2026,
+    "Title": "When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction",
+    "First_Author": "Clara Joswig",
+    "Venue": "arXiv (cs.LG)",
+    "Quantitative_Key_Finding": "Edge-level audit across 4 real-world PPI datasets shows Ollivier-Ricci curvature weighting improves aggregate AUC/AUPR/F1 by sharpening intra-cluster separation on low-degree edges while degrading low-curvature bottleneck edges in 3/4 datasets.",
+    "Relevance_to_NorthStar_Sprint_V2": "Provides mechanistic interpretation for negative vs positive discrete Ricci curvature tails in our Conway 99 vs KEAP1 Kelch beta-propeller curvature comparison.",
+    "URL": "https://arxiv.org/abs/2611.21849v1",
+    "provenance": {
+      "paper_id": "arXiv:2611.21849v1",
+      "source_type": "abstract",
+      "verbatim_source_text": "While CGCN improves aggregate AUC, AUPR, and F1 across all four datasets, this gain is concentrated almost entirely on low-degree edges, while performance on low-curvature (bottleneck) edges systematically degrades in three of four datasets, the opposite of what the over-squashing motivation predicts."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D06",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "Europe PMC",
+    "Identifier": "PMC13625961 / PMID:42906032",
+    "Year": 2026,
+    "Title": "Persistent Local Laplacian Prediction of Protein-Ligand Binding Affinities.",
+    "First_Author": "Liu J",
+    "Venue": "Europe PMC OA (DOI: 10.1021/acs.jcim.6c02460)",
+    "Quantitative_Key_Finding": "Introduces Persistent Local Laplacian (PLL) descriptors unifying spectral graph Laplacians with localized persistent homology, outperforming prior baselines across PDBbind-v2007, PDBbind-v2013, and PDBbind-v2016 binding-affinity benchmarks.",
+    "Relevance_to_NorthStar_Sprint_V2": "Direct theoretical blueprint uniting spectral Laplacian eigenvalues and persistent homology (H0/H1/H2) for protein-ligand binding pockets in NorthStar's TDA/Spectral Bridge v2.",
+    "URL": "https://europepmc.org/article/PMC/PMC13625961",
+    "provenance": {
+      "paper_id": "PMC13625961",
+      "source_type": "abstract",
+      "verbatim_source_text": "In this work, we employ a novel mathematical theory, termed the persistent local Laplacian (PLL), to construct molecular descriptors that capture localized geometric and topological features of biomolecular structures."
+    }
+  },
+  {
+    "Record_ID": "NSP-V2-D07",
+    "Pillar": "Pillar D: TDA, Persistent Homology & Spectral Graph Theory Bridge",
+    "Source_DB": "Europe PMC",
+    "Identifier": "PMC13358065 / PMID:42091870",
+    "Year": 2026,
+    "Title": "Chordless cycle filtrations for dimensionality detection in complex networks via topological data analysis.",
+    "First_Author": "Ferrà Marcús A",
+    "Venue": "Europe PMC OA (DOI: 10.1038/s41467-026-72687-z)",
+    "Quantitative_Key_Finding": "Nature Communications 2026 study introduces chordless-cycle TDA graph filtrations that detect latent hyperbolic dimensionality of biological and complex networks without retraining when transferred from synthetic to real-world networks.",
+    "Relevance_to_NorthStar_Sprint_V2": "Connects cycle-based persistent homology to latent network geometry and hyperbolic curvature, directly informing our cross-domain phase space comparing Conway 99 witnesses and KEAP1 beta-propellers.",
+    "URL": "https://europepmc.org/article/PMC/PMC13358065",
+    "provenance": {
+      "paper_id": "PMC13358065",
+      "source_type": "abstract",
+      "verbatim_source_text": "We introduce a topological data analysis weighting scheme for graphs based on chordless cycles to estimate network dimensionality in a data-driven way."
+    }
+  }
+]

@@ -1,0 +1,1100 @@
+{
+  "metadata": {
+    "project": "NorthStar Math & Science Research Sprint v2",
+    "module": "Cross-Disciplinary TDA & Spectral Graph Bridge v2",
+    "generated_utc": "2026-12-20T03:31:26Z",
+    "compute_device": "CPU-only (numpy/scipy/ripser/persim)",
+    "runtime_seconds": 11.97,
+    "forman_ricci_definitions": {
+      "standard_1d": "F_std(u,v) = 4 - deg(u) - deg(v)",
+      "augmented_2d_triangle": "F_aug(u,v) = 4 - deg(u) - deg(v) + 3 * triangles(u,v)"
+    },
+    "von_neumann_entropy_definition": "S_VN = -sum_i (nu_i / Tr(L)) ln(nu_i / Tr(L)); normalized by ln(N - 1)"
+  },
+  "ideal_srg_99_14_1_2": {
+    "name": "Ideal_srg_99_14_1_2",
+    "n_vertices": 99,
+    "n_edges": 693,
+    "degree": 14,
+    "lambda_param": 1,
+    "mu_param": 2,
+    "lambda_max": 14.0,
+    "lambda_2": 3.0,
+    "lambda_min": -4.0,
+    "spectral_gap": 11.0,
+    "fiedler_mu2": 0.7857142857142857,
+    "laplacian_norm_max": 1.2857142857142858,
+    "von_neumann_entropy": 4.554866772609882,
+    "von_neumann_entropy_norm": 0.9934349139441622,
+    "forman_ricci_std_exact": -24.0,
+    "forman_ricci_aug_exact": -21.0
+  },
+  "conway99_witnesses": {
+    "Conway99_P9_Exact_BSE0": {
+      "source_file": "F:\\NORTHSTAR_OS\\Projects\\INNOVATIVE_MATH_PROOFS\\receipts\\conway99_phase9_exact_bse0_t2_0_z2_f1_forced_h1.npy",
+      "spectral_and_ricci": {
+        "n_vertices": 99,
+        "n_edges": 693,
+        "degree_mean": 14.0,
+        "degree_min": 14,
+        "degree_max": 14,
+        "total_triangles": 273,
+        "mean_triangles_per_edge": 1.1818181818181819,
+        "mean_clustering": 0.09090909090909091,
+        "lambda_max": 14.00000000000001,
+        "lambda_2": 5.381935238091206,
+        "lambda_min": -5.936207421705079,
+        "spectral_gap": 8.618064761908805,
+        "fiedler_mu2": 0.6155760544220565,
+        "laplacian_norm_max": 1.4240148158360764,
+        "von_neumann_entropy": 4.55456188131784,
+        "von_neumann_entropy_norm": 0.9933684159169764,
+        "forman_ricci_std": {
+          "mean": -24.0,
+          "std": 0.0,
+          "min": -24.0,
+          "median": -24.0,
+          "max": -24.0
+        },
+        "forman_ricci_aug": {
+          "mean": -20.454545454545453,
+          "std": 1.9708621262435273,
+          "min": -24.0,
+          "median": -21.0,
+          "max": -15.0
+        },
+        "l2_spec_dev_vs_ideal_srg99": 13.429423818879673,
+        "w1_spec_dev_vs_ideal_srg99": 0.9471703199229828,
+        "graph_diameter": 3.0
+      },
+      "persistent_homology_shortest_path": {
+        "H0": {
+          "count_finite": 98,
+          "total_persistence": 98.0,
+          "max_lifetime": 1.0,
+          "entropy": 4.5849674786705705,
+          "entropy_norm": 0.9999999999999997
+        },
+        "H1": {
+          "count_finite": 322,
+          "total_persistence": 322.0,
+          "max_lifetime": 1.0,
+          "entropy": 5.7745515455444085,
+          "entropy_norm": 1.0
+        },
+        "H2": {
+          "count_finite": 0,
+          "total_persistence": 0.0,
+          "max_lifetime": 0.0,
+          "entropy": 0.0,
+          "entropy_norm": 0.0
+        },
+        "combined_persistent_entropy": 6.040254711277413,
+        "combined_persistent_entropy_norm": 0.9999999999999999
+      }
+    },
+    "Conway99_P9_Elig_BSE16": {
+      "source_file": "F:\\NORTHSTAR_OS\\Projects\\INNOVATIVE_MATH_PROOFS\\receipts\\conway99_phase9_eligible_z2_min_bse16_forced_h1.npy",
+      "spectral_and_ricci": {
+        "n_vertices": 99,
+        "n_edges": 693,
+        "degree_mean": 14.0,
+        "degree_min": 14,
+        "degree_max": 14,
+        "total_triangles": 273,
+        "mean_triangles_per_edge": 1.1818181818181819,
+        "mean_clustering": 0.09090909090909091,
+        "lambda_max": 14.000000000000014,
+        "lambda_2": 5.382349177464508,
+        "lambda_min": -5.968022049849171,
+        "spectral_gap": 8.617650822535506,
+        "fiedler_mu2": 0.6155464873239637,
+        "laplacian_norm_max": 1.4262872892749412,
+        "von_neumann_entropy": 4.554565430962434,
+        "von_neumann_entropy_norm": 0.9933691901088568,
+        "forman_ricci_std": {
+          "mean": -24.0,
+          "std": 0.0,
+          "min": -24.0,
+          "median": -24.0,
+          "max": -24.0
+        },
+        "forman_ricci_aug": {
+          "mean": -20.454545454545453,
+          "std": 1.9708621262435273,
+          "min": -24.0,
+          "median": -21.0,
+          "max": -15.0
+        },
+        "l2_spec_dev_vs_ideal_srg99": 13.340547487621262,
+        "w1_spec_dev_vs_ideal_srg99": 0.9508054633245666,
+        "graph_diameter": 3.0
+      },
+      "persistent_homology_shortest_path": {
+        "H0": {
+          "count_finite": 98,
+          "total_persistence": 98.0,
+          "max_lifetime": 1.0,
+          "entropy": 4.5849674786705705,
+          "entropy_norm": 0.9999999999999997
+        },
+        "H1": {
+          "count_finite": 322,
+          "total_persistence": 322.0,
+          "max_lifetime": 1.0,
+          "entropy": 5.7745515455444085,
+          "entropy_norm": 1.0
+        },
+        "H2": {
+          "count_finite": 0,
+          "total_persistence": 0.0,
+          "max_lifetime": 0.0,
+          "entropy": 0.0,
+          "entropy_norm": 0.0
+        },
+        "combined_persistent_entropy": 6.040254711277413,
+        "combined_persistent_entropy_norm": 0.9999999999999999
+      }
+    },
+    "Conway99_P9_PM_CAISC3124": {
+      "source_file": "F:\\NORTHSTAR_OS\\Projects\\INNOVATIVE_MATH_PROOFS\\receipts\\conway99_phase9_pm_manifold_best_caisc3124_forced_h1.npy",
+      "spectral_and_ricci": {
+        "n_vertices": 99,
+        "n_edges": 693,
+        "degree_mean": 14.0,
+        "degree_min": 14,
+        "degree_max": 14,
+        "total_triangles": 287,
+        "mean_triangles_per_edge": 1.2424242424242424,
+        "mean_clustering": 0.09557109557109555,
+        "lambda_max": 14.000000000000004,
+        "lambda_2": 4.754610573237945,
+        "lambda_min": -5.403773049428292,
+        "spectral_gap": 9.24538942676206,
+        "fiedler_mu2": 0.6603849590544321,
+        "laplacian_norm_max": 1.3859837892448792,
+        "von_neumann_entropy": 4.554566300140746,
+        "von_neumann_entropy_norm": 0.9933693796801715,
+        "forman_ricci_std": {
+          "mean": -24.0,
+          "std": 0.0,
+          "min": -24.0,
+          "median": -24.0,
+          "max": -24.0
+        },
+        "forman_ricci_aug": {
+          "mean": -20.272727272727273,
+          "std": 2.0234749821882927,
+          "min": -24.0,
+          "median": -21.0,
+          "max": -15.0
+        },
+        "l2_spec_dev_vs_ideal_srg99": 11.594332035185626,
+        "w1_spec_dev_vs_ideal_srg99": 0.8904937443683462,
+        "graph_diameter": 3.0
+      },
+      "persistent_homology_shortest_path": {
+        "H0": {
+          "count_finite": 98,
+          "total_persistence": 98.0,
+          "max_lifetime": 1.0,
+          "entropy": 4.5849674786705705,
+          "entropy_norm": 0.9999999999999997
+        },
+        "H1": {
+          "count_finite": 308,
+          "total_persistence": 308.0,
+          "max_lifetime": 1.0,
+          "entropy": 5.730099782973575,
+          "entropy_norm": 1.0000000000000002
+        },
+        "H2": {
+          "count_finite": 0,
+          "total_persistence": 0.0,
+          "max_lifetime": 0.0,
+          "entropy": 0.0,
+          "entropy_norm": 0.0
+        },
+        "combined_persistent_entropy": 6.0063531596017325,
+        "combined_persistent_entropy_norm": 1.0
+      }
+    }
+  },
+  "conway99_pairwise_tda": {
+    "H1": {
+      "names": [
+        "Conway99_P9_Exact_BSE0",
+        "Conway99_P9_Elig_BSE16",
+        "Conway99_P9_PM_CAISC3124"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          0.0,
+          9.899495
+        ],
+        [
+          0.0,
+          0.0,
+          9.899495
+        ],
+        [
+          9.899495,
+          9.899495,
+          0.0
+        ]
+      ]
+    },
+    "H2": {
+      "names": [
+        "Conway99_P9_Exact_BSE0",
+        "Conway99_P9_Elig_BSE16",
+        "Conway99_P9_PM_CAISC3124"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "keap1_kelch_complexes": {
+    "8XGK_Crystal": {
+      "source_file": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\a8a9d7c4-c2e5-45a6-b614-0932b3716d72\\structures\\8XGK.cif",
+      "protein_chain": "A",
+      "n_ca_residues": 291,
+      "n_protein_heavy_atoms": 2240,
+      "n_binder_heavy_atoms": 32,
+      "n_pocket_heavy_atoms_5p5A": 154,
+      "ca_contact_cutoff_A": 8.0,
+      "spectral_and_ricci_ca_graph": {
+        "n_vertices": 291,
+        "n_edges": 1603,
+        "degree_mean": 11.017182130584192,
+        "degree_min": 3,
+        "degree_max": 19,
+        "total_triangles": 2857,
+        "mean_triangles_per_edge": 5.346849656893325,
+        "mean_clustering": 0.532030237047632,
+        "lambda_max": 14.049634289525983,
+        "lambda_2": 12.560324071036835,
+        "lambda_min": -4.595348778702449,
+        "spectral_gap": 1.4893102184891482,
+        "fiedler_mu2": 0.04410730053106105,
+        "laplacian_norm_max": 1.5155552805701893,
+        "von_neumann_entropy": 5.556999822415428,
+        "von_neumann_entropy_norm": 0.9800910985436088,
+        "forman_ricci_std": {
+          "mean": -20.457891453524642,
+          "std": 5.974676633012542,
+          "min": -34.0,
+          "median": -21.0,
+          "max": -3.0
+        },
+        "forman_ricci_aug": {
+          "mean": -4.417342482844666,
+          "std": 5.20723367246336,
+          "min": -21.0,
+          "median": -4.0,
+          "max": 13.0
+        }
+      },
+      "persistent_homology_ca_14A": {
+        "H0": {
+          "count_finite": 290,
+          "total_persistence": 1104.523817539215,
+          "max_lifetime": 3.8844282627105713,
+          "entropy": 5.669857237538286,
+          "entropy_norm": 0.9999958225855966
+        },
+        "H1": {
+          "count_finite": 198,
+          "total_persistence": 180.76769924163818,
+          "max_lifetime": 3.9926095008850098,
+          "entropy": 4.941511312362728,
+          "entropy_norm": 0.9344292343183234
+        },
+        "H2": {
+          "count_finite": 23,
+          "total_persistence": 10.204247951507568,
+          "max_lifetime": 1.3272085189819336,
+          "entropy": 2.758077373202725,
+          "entropy_norm": 0.8796308279539965
+        },
+        "combined_persistent_entropy": 5.994221686544254,
+        "combined_persistent_entropy_norm": 0.9611716560160539
+      },
+      "persistent_homology_pocket_7p5A": {
+        "H0": {
+          "count_finite": 153,
+          "total_persistence": 241.01736974716187,
+          "max_lifetime": 3.2698466777801514,
+          "entropy": 4.995484221802961,
+          "entropy_norm": 0.9930515593004676
+        },
+        "H1": {
+          "count_finite": 60,
+          "total_persistence": 28.10660147666931,
+          "max_lifetime": 1.6511883735656738,
+          "entropy": 3.700148194534596,
+          "entropy_norm": 0.9037217406359263
+        },
+        "H2": {
+          "count_finite": 18,
+          "total_persistence": 5.374553203582764,
+          "max_lifetime": 0.7934737205505371,
+          "entropy": 2.7101583895997505,
+          "entropy_norm": 0.937650453508587
+        },
+        "combined_persistent_entropy": 5.2426751977093575,
+        "combined_persistent_entropy_norm": 0.9632989374508548
+      }
+    },
+    "2FLU_Peptide": {
+      "source_file": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\a8a9d7c4-c2e5-45a6-b614-0932b3716d72\\structures\\2FLU.cif",
+      "protein_chain": "X",
+      "n_ca_residues": 285,
+      "n_protein_heavy_atoms": 2172,
+      "n_binder_heavy_atoms": 128,
+      "n_pocket_heavy_atoms_5p5A": 239,
+      "ca_contact_cutoff_A": 8.0,
+      "spectral_and_ricci_ca_graph": {
+        "n_vertices": 285,
+        "n_edges": 1584,
+        "degree_mean": 11.115789473684211,
+        "degree_min": 4,
+        "degree_max": 20,
+        "total_triangles": 2859,
+        "mean_triangles_per_edge": 5.4147727272727275,
+        "mean_clustering": 0.5336272012587802,
+        "lambda_max": 14.213350411864539,
+        "lambda_2": 12.595529232335725,
+        "lambda_min": -4.686314031167553,
+        "spectral_gap": 1.6178211795288142,
+        "fiedler_mu2": 0.04721158209250068,
+        "laplacian_norm_max": 1.4138480945554053,
+        "von_neumann_entropy": 5.537278189360027,
+        "von_neumann_entropy_norm": 0.980227198055423,
+        "forman_ricci_std": {
+          "mean": -20.67676767676768,
+          "std": 6.1502907590432985,
+          "min": -35.0,
+          "median": -21.0,
+          "max": -5.0
+        },
+        "forman_ricci_aug": {
+          "mean": -4.432449494949495,
+          "std": 5.256115491556531,
+          "min": -22.0,
+          "median": -4.0,
+          "max": 11.0
+        }
+      },
+      "persistent_homology_ca_14A": {
+        "H0": {
+          "count_finite": 284,
+          "total_persistence": 1080.2325756549835,
+          "max_lifetime": 3.8560540676116943,
+          "entropy": 5.648961023210079,
+          "entropy_norm": 0.9999976606458855
+        },
+        "H1": {
+          "count_finite": 187,
+          "total_persistence": 177.12074518203735,
+          "max_lifetime": 4.072646617889404,
+          "entropy": 4.960126751074176,
+          "entropy_norm": 0.9481980043566082
+        },
+        "H2": {
+          "count_finite": 19,
+          "total_persistence": 8.692155838012695,
+          "max_lifetime": 1.0786457061767578,
+          "entropy": 2.6949525905782483,
+          "entropy_norm": 0.9152686164143837
+        },
+        "combined_persistent_entropy": 5.977097422029166,
+        "combined_persistent_entropy_norm": 0.9649186717118053
+      },
+      "persistent_homology_pocket_7p5A": {
+        "H0": {
+          "count_finite": 238,
+          "total_persistence": 368.7622915506363,
+          "max_lifetime": 3.6542551517486572,
+          "entropy": 5.437559279339894,
+          "entropy_norm": 0.9936568571984958
+        },
+        "H1": {
+          "count_finite": 63,
+          "total_persistence": 35.001489996910095,
+          "max_lifetime": 2.781508207321167,
+          "entropy": 3.807671185904702,
+          "entropy_norm": 0.919031467079758
+        },
+        "H2": {
+          "count_finite": 23,
+          "total_persistence": 6.447756052017212,
+          "max_lifetime": 0.9174890518188477,
+          "entropy": 2.800772678214509,
+          "entropy_norm": 0.8932475984123441
+        },
+        "combined_persistent_entropy": 5.628086975052274,
+        "combined_persistent_entropy_norm": 0.9735922307704857
+      }
+    },
+    "Boltz2_CHEMBL4644995": {
+      "source_file": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\a8a9d7c4-c2e5-45a6-b614-0932b3716d72\\structures\\KEAP1_Kelch_CHEMBL4644995_boltz2_model_0.cif",
+      "protein_chain": "A",
+      "n_ca_residues": 289,
+      "n_protein_heavy_atoms": 2221,
+      "n_binder_heavy_atoms": 40,
+      "n_pocket_heavy_atoms_5p5A": 158,
+      "ca_contact_cutoff_A": 8.0,
+      "spectral_and_ricci_ca_graph": {
+        "n_vertices": 289,
+        "n_edges": 1598,
+        "degree_mean": 11.058823529411764,
+        "degree_min": 2,
+        "degree_max": 20,
+        "total_triangles": 2889,
+        "mean_triangles_per_edge": 5.423654568210263,
+        "mean_clustering": 0.5380396539100086,
+        "lambda_max": 14.31482557476808,
+        "lambda_2": 12.590727748285655,
+        "lambda_min": -4.573154476961335,
+        "spectral_gap": 1.7240978264824243,
+        "fiedler_mu2": 0.0455050960966356,
+        "laplacian_norm_max": 1.5332170356290549,
+        "von_neumann_entropy": 5.545791284792587,
+        "von_neumann_entropy_norm": 0.9793095509399448,
+        "forman_ricci_std": {
+          "mean": -20.734668335419276,
+          "std": 6.247076882098512,
+          "min": -34.0,
+          "median": -21.0,
+          "max": -1.0
+        },
+        "forman_ricci_aug": {
+          "mean": -4.463704630788485,
+          "std": 5.245260979808245,
+          "min": -21.0,
+          "median": -4.0,
+          "max": 11.0
+        }
+      },
+      "persistent_homology_ca_14A": {
+        "H0": {
+          "count_finite": 288,
+          "total_persistence": 1087.8609764575958,
+          "max_lifetime": 3.9661219120025635,
+          "entropy": 5.662867466139574,
+          "entropy_norm": 0.9999835750228705
+        },
+        "H1": {
+          "count_finite": 197,
+          "total_persistence": 173.1527750492096,
+          "max_lifetime": 3.9782159328460693,
+          "entropy": 4.980796293274206,
+          "entropy_norm": 0.942760595466187
+        },
+        "H2": {
+          "count_finite": 21,
+          "total_persistence": 8.522119522094727,
+          "max_lifetime": 1.1180248260498047,
+          "entropy": 2.8268208188857527,
+          "entropy_norm": 0.9284940008520813
+        },
+        "combined_persistent_entropy": 5.988449831578904,
+        "combined_persistent_entropy_norm": 0.9617625575252884
+      },
+      "persistent_homology_pocket_7p5A": {
+        "H0": {
+          "count_finite": 157,
+          "total_persistence": 247.0001381635666,
+          "max_lifetime": 3.4359090328216553,
+          "entropy": 5.017125498595129,
+          "entropy_norm": 0.992262973704364
+        },
+        "H1": {
+          "count_finite": 59,
+          "total_persistence": 27.42087185382843,
+          "max_lifetime": 1.394519329071045,
+          "entropy": 3.7478721026447848,
+          "entropy_norm": 0.9191508733405619
+        },
+        "H2": {
+          "count_finite": 22,
+          "total_persistence": 4.685094118118286,
+          "max_lifetime": 0.6277027130126953,
+          "entropy": 2.8790417366118,
+          "entropy_norm": 0.9314144920539075
+        },
+        "combined_persistent_entropy": 5.261248715805627,
+        "combined_persistent_entropy_norm": 0.9614379531916926
+      }
+    },
+    "Boltz2_CHEMBL3899754": {
+      "source_file": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\a8a9d7c4-c2e5-45a6-b614-0932b3716d72\\structures\\KEAP1_Kelch_CHEMBL3899754_boltz2_model_0.cif",
+      "protein_chain": "A",
+      "n_ca_residues": 289,
+      "n_protein_heavy_atoms": 2221,
+      "n_binder_heavy_atoms": 32,
+      "n_pocket_heavy_atoms_5p5A": 147,
+      "ca_contact_cutoff_A": 8.0,
+      "spectral_and_ricci_ca_graph": {
+        "n_vertices": 289,
+        "n_edges": 1606,
+        "degree_mean": 11.114186851211073,
+        "degree_min": 2,
+        "degree_max": 20,
+        "total_triangles": 2926,
+        "mean_triangles_per_edge": 5.465753424657534,
+        "mean_clustering": 0.5394326996547744,
+        "lambda_max": 14.338241088188777,
+        "lambda_2": 12.545164595735303,
+        "lambda_min": -4.631869576882283,
+        "spectral_gap": 1.7930764924534746,
+        "fiedler_mu2": 0.04593426655916112,
+        "laplacian_norm_max": 1.5178636744899872,
+        "von_neumann_entropy": 5.546528529751328,
+        "von_neumann_entropy_norm": 0.9794397381382002,
+        "forman_ricci_std": {
+          "mean": -20.835616438356166,
+          "std": 6.234450282391802,
+          "min": -35.0,
+          "median": -21.0,
+          "max": -1.0
+        },
+        "forman_ricci_aug": {
+          "mean": -4.438356164383562,
+          "std": 5.263386376858615,
+          "min": -22.0,
+          "median": -4.0,
+          "max": 11.0
+        }
+      },
+      "persistent_homology_ca_14A": {
+        "H0": {
+          "count_finite": 288,
+          "total_persistence": 1085.648099899292,
+          "max_lifetime": 3.9561166763305664,
+          "entropy": 5.662861233454983,
+          "entropy_norm": 0.9999824744175222
+        },
+        "H1": {
+          "count_finite": 200,
+          "total_persistence": 173.65857458114624,
+          "max_lifetime": 4.234184980392456,
+          "entropy": 4.967504918797937,
+          "entropy_norm": 0.9375627345695167
+        },
+        "H2": {
+          "count_finite": 21,
+          "total_persistence": 8.272014141082764,
+          "max_lifetime": 1.2033634185791016,
+          "entropy": 2.7423641394974947,
+          "entropy_norm": 0.9007534664609433
+        },
+        "combined_persistent_entropy": 5.986396512744819,
+        "combined_persistent_entropy_norm": 0.9605208895200885
+      },
+      "persistent_homology_pocket_7p5A": {
+        "H0": {
+          "count_finite": 146,
+          "total_persistence": 228.91988468170166,
+          "max_lifetime": 3.857015371322632,
+          "entropy": 4.945869825041687,
+          "entropy_norm": 0.992427813924504
+        },
+        "H1": {
+          "count_finite": 52,
+          "total_persistence": 24.954646348953247,
+          "max_lifetime": 1.717703104019165,
+          "entropy": 3.56670096160832,
+          "entropy_norm": 0.902678046619922
+        },
+        "H2": {
+          "count_finite": 16,
+          "total_persistence": 3.574674129486084,
+          "max_lifetime": 0.5270309448242188,
+          "entropy": 2.5754121699790913,
+          "entropy_norm": 0.9288835914684798
+        },
+        "combined_persistent_entropy": 5.1693055392749345,
+        "combined_persistent_entropy_norm": 0.9633486107287202
+      }
+    },
+    "Boltz2_CHEMBL4634531": {
+      "source_file": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\a8a9d7c4-c2e5-45a6-b614-0932b3716d72\\structures\\KEAP1_Kelch_CHEMBL4634531_boltz2_model_0.cif",
+      "protein_chain": "A",
+      "n_ca_residues": 289,
+      "n_protein_heavy_atoms": 2221,
+      "n_binder_heavy_atoms": 40,
+      "n_pocket_heavy_atoms_5p5A": 158,
+      "ca_contact_cutoff_A": 8.0,
+      "spectral_and_ricci_ca_graph": {
+        "n_vertices": 289,
+        "n_edges": 1585,
+        "degree_mean": 10.96885813148789,
+        "degree_min": 2,
+        "degree_max": 20,
+        "total_triangles": 2839,
+        "mean_triangles_per_edge": 5.373501577287066,
+        "mean_clustering": 0.5377927319947418,
+        "lambda_max": 14.186730687003926,
+        "lambda_2": 12.470383790483918,
+        "lambda_min": -4.506333433170574,
+        "spectral_gap": 1.7163468965200082,
+        "fiedler_mu2": 0.043480713792114614,
+        "laplacian_norm_max": 1.5333760332751194,
+        "von_neumann_entropy": 5.5459823522816905,
+        "von_neumann_entropy_norm": 0.979343290799118,
+        "forman_ricci_std": {
+          "mean": -20.505993690851735,
+          "std": 6.168311870454548,
+          "min": -34.0,
+          "median": -20.0,
+          "max": -1.0
+        },
+        "forman_ricci_aug": {
+          "mean": -4.385488958990536,
+          "std": 5.221374793038072,
+          "min": -23.0,
+          "median": -4.0,
+          "max": 12.0
+        }
+      },
+      "persistent_homology_ca_14A": {
+        "H0": {
+          "count_finite": 288,
+          "total_persistence": 1091.0951516628265,
+          "max_lifetime": 3.9778218269348145,
+          "entropy": 5.662861155695173,
+          "entropy_norm": 0.999982460686222
+        },
+        "H1": {
+          "count_finite": 197,
+          "total_persistence": 172.58199834823608,
+          "max_lifetime": 3.953664541244507,
+          "entropy": 4.97383380550881,
+          "entropy_norm": 0.9414427421099889
+        },
+        "H2": {
+          "count_finite": 24,
+          "total_persistence": 9.18305778503418,
+          "max_lifetime": 1.1272096633911133,
+          "entropy": 2.8755082600714226,
+          "entropy_norm": 0.9048016218644732
+        },
+        "combined_persistent_entropy": 5.987911095145943,
+        "combined_persistent_entropy_norm": 0.9607639051693329
+      },
+      "persistent_homology_pocket_7p5A": {
+        "H0": {
+          "count_finite": 157,
+          "total_persistence": 248.78928804397583,
+          "max_lifetime": 3.454195976257324,
+          "entropy": 5.016405064584804,
+          "entropy_norm": 0.9921204897275046
+        },
+        "H1": {
+          "count_finite": 60,
+          "total_persistence": 27.507147431373596,
+          "max_lifetime": 1.5811481475830078,
+          "entropy": 3.752912897464082,
+          "entropy_norm": 0.9166089566793286
+        },
+        "H2": {
+          "count_finite": 21,
+          "total_persistence": 4.3103697299957275,
+          "max_lifetime": 0.46022510528564453,
+          "entropy": 2.8791929494929622,
+          "entropy_norm": 0.9456960848171354
+        },
+        "combined_persistent_entropy": 5.258236235440272,
+        "combined_persistent_entropy_norm": 0.9608874540396953
+      }
+    }
+  },
+  "keap1_pairwise_tda_ca": {
+    "H1": {
+      "names": [
+        "8XGK_Crystal",
+        "2FLU_Peptide",
+        "Boltz2_CHEMBL4644995",
+        "Boltz2_CHEMBL3899754",
+        "Boltz2_CHEMBL4634531"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          0.903729,
+          1.10176,
+          1.009528,
+          1.048028
+        ],
+        [
+          0.903729,
+          0.0,
+          0.31462,
+          0.42098,
+          0.358385
+        ],
+        [
+          1.10176,
+          0.31462,
+          0.0,
+          0.292754,
+          0.168026
+        ],
+        [
+          1.009528,
+          0.42098,
+          0.292754,
+          0.0,
+          0.368565
+        ],
+        [
+          1.048028,
+          0.358385,
+          0.168026,
+          0.368565,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          17.41469,
+          20.576162,
+          21.174547,
+          20.89041
+        ],
+        [
+          17.41469,
+          0.0,
+          18.162954,
+          18.415762,
+          18.251342
+        ],
+        [
+          20.576162,
+          18.162954,
+          0.0,
+          13.486567,
+          11.004057
+        ],
+        [
+          21.174547,
+          18.415762,
+          13.486567,
+          0.0,
+          14.613414
+        ],
+        [
+          20.89041,
+          18.251342,
+          11.004057,
+          14.613414,
+          0.0
+        ]
+      ]
+    },
+    "H2": {
+      "names": [
+        "8XGK_Crystal",
+        "2FLU_Peptide",
+        "Boltz2_CHEMBL4644995",
+        "Boltz2_CHEMBL3899754",
+        "Boltz2_CHEMBL4634531"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          0.423517,
+          0.394989,
+          0.405413,
+          0.372272
+        ],
+        [
+          0.423517,
+          0.0,
+          0.26092,
+          0.279242,
+          0.252283
+        ],
+        [
+          0.394989,
+          0.26092,
+          0.0,
+          0.207502,
+          0.168179
+        ],
+        [
+          0.405413,
+          0.279242,
+          0.207502,
+          0.0,
+          0.247945
+        ],
+        [
+          0.372272,
+          0.252283,
+          0.168179,
+          0.247945,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          4.112762,
+          3.81297,
+          3.622997,
+          4.117904
+        ],
+        [
+          4.112762,
+          0.0,
+          3.426373,
+          3.586082,
+          3.31232
+        ],
+        [
+          3.81297,
+          3.426373,
+          0.0,
+          2.115196,
+          1.532893
+        ],
+        [
+          3.622997,
+          3.586082,
+          2.115196,
+          0.0,
+          2.242472
+        ],
+        [
+          4.117904,
+          3.31232,
+          1.532893,
+          2.242472,
+          0.0
+        ]
+      ]
+    }
+  },
+  "keap1_pairwise_tda_pocket": {
+    "H1": {
+      "names": [
+        "8XGK_Crystal",
+        "2FLU_Peptide",
+        "Boltz2_CHEMBL4644995",
+        "Boltz2_CHEMBL3899754",
+        "Boltz2_CHEMBL4634531"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          1.390754,
+          0.453416,
+          0.433145,
+          0.463354
+        ],
+        [
+          1.390754,
+          0.0,
+          1.390754,
+          1.386363,
+          1.390754
+        ],
+        [
+          0.453416,
+          1.390754,
+          0.0,
+          0.507766,
+          0.343538
+        ],
+        [
+          0.433145,
+          1.386363,
+          0.507766,
+          0.0,
+          0.463354
+        ],
+        [
+          0.463354,
+          1.390754,
+          0.343538,
+          0.463354,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          8.862094,
+          7.770716,
+          6.838784,
+          7.701791
+        ],
+        [
+          8.862094,
+          0.0,
+          12.202031,
+          10.468039,
+          12.479558
+        ],
+        [
+          7.770716,
+          12.202031,
+          0.0,
+          8.801734,
+          4.299305
+        ],
+        [
+          6.838784,
+          10.468039,
+          8.801734,
+          0.0,
+          8.76771
+        ],
+        [
+          7.701791,
+          12.479558,
+          4.299305,
+          8.76771,
+          0.0
+        ]
+      ]
+    },
+    "H2": {
+      "names": [
+        "8XGK_Crystal",
+        "2FLU_Peptide",
+        "Boltz2_CHEMBL4644995",
+        "Boltz2_CHEMBL3899754",
+        "Boltz2_CHEMBL4634531"
+      ],
+      "bottleneck": [
+        [
+          0.0,
+          0.24085,
+          0.224154,
+          0.389133,
+          0.21666
+        ],
+        [
+          0.24085,
+          0.0,
+          0.24842,
+          0.412811,
+          0.288329
+        ],
+        [
+          0.224154,
+          0.24842,
+          0.0,
+          0.217761,
+          0.246374
+        ],
+        [
+          0.389133,
+          0.412811,
+          0.217761,
+          0.0,
+          0.215806
+        ],
+        [
+          0.21666,
+          0.288329,
+          0.246374,
+          0.215806,
+          0.0
+        ]
+      ],
+      "wasserstein": [
+        [
+          0.0,
+          2.233738,
+          2.139905,
+          2.760694,
+          2.426619
+        ],
+        [
+          2.233738,
+          0.0,
+          3.125387,
+          3.138078,
+          3.133356
+        ],
+        [
+          2.139905,
+          3.125387,
+          0.0,
+          2.468527,
+          1.655598
+        ],
+        [
+          2.760694,
+          3.138078,
+          2.468527,
+          0.0,
+          2.264134
+        ],
+        [
+          2.426619,
+          3.133356,
+          1.655598,
+          2.264134,
+          0.0
+        ]
+      ]
+    }
+  }
+}

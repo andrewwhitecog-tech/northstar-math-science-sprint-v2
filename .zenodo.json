@@ -1,0 +1,12 @@
+{
+  "title": "NorthStar Math & Science Research Sprint v2 (2026-12-19)",
+  "upload_type": "dataset",
+  "description": "Zero-fabrication formal math proofs (Lean 4 v4.37.1, 115 theorems, 0 sorryAx; Frankl n=7 127/127 exhaustive; Erdos-Straus Mod-360,360 + 10^8 scan), 437-compound KEAP1 QSAR/MMPA & CUL3-KEAP1-NRF2 structural/clinical study, 28 live-curated 2024-2026 papers, and Conway 99 vs KEAP1 Kelch TDA/spectral bridge.",
+  "creators": [
+    {
+      "name": "NorthStar Prime Research Team"
+    }
+  ],
+  "license": "MIT",
+  "version": "2.0.0"
+}

@@ -1,0 +1,1862 @@
+{
+  "study_title": "NorthStar Math & Science Research Sprint v2 \u2014 Human KEAP1-CUL3-NRF2 QSAR, MMPA, Prospective Analog Design & Clinical/Structural Axis",
+  "generated_utc": "2026-12-20T03:38:00Z",
+  "compute_mode": "CPU-only (zero GPU usage)",
+  "dataset_provenance": {
+    "source_sprint_v1_raw_dir": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_20261129\\chemistry_drug_discovery\\raw_data",
+    "source_sprint_v1_top25_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_20261129\\chemistry_drug_discovery\\keap1_descriptors.csv",
+    "curation_note": "Sprint v1 keap1_descriptors.csv contained the top-25 non-covalent small-molecule subset; 100% of the 437 unique exact-'=' nanomolar CHEMBL2069156 compounds from Sprint v1 raw_data/chembl2069156_*.json were curated with zero downsampling into data/keap1_437_curated.csv.",
+    "n_total_compounds": 437,
+    "n_small_molecule_mw_le_900": 330,
+    "n_peptide_like_mw_gt_900": 107,
+    "pActivity_min": 0.4437,
+    "pActivity_max": 10.1549,
+    "pActivity_mean": 5.8253,
+    "pActivity_std": 1.6347,
+    "primary_endpoint_counts": {
+      "IC50": 250,
+      "Kd": 172,
+      "Ki": 15
+    },
+    "document_year_range": [
+      2013,
+      2025
+    ]
+  },
+  "scaffold_split": {
+    "method": "Bemis-Murcko balanced scaffold split (zero scaffold overlap)",
+    "train_n": 350,
+    "test_n": 87,
+    "train_unique_scaffolds": 161,
+    "test_unique_scaffolds": 41
+  },
+  "qsar_benchmark": {
+    "best_train_cv_model": "Morgan Circular FP__SVR (RBF)",
+    "best_train_cv_r2": 0.668,
+    "best_train_cv_rmse": 0.945,
+    "best_holdout_test_model": "2D Descriptors__SVR (RBF)",
+    "best_holdout_test_r2": 0.605,
+    "best_holdout_test_rmse": 0.959,
+    "best_holdout_test_pearson_r": 0.791,
+    "highest_test_pearson_r_model": "2D Descriptors__Gradient Boosting (r=0.821, R2=0.552, rho=0.688)",
+    "highest_test_spearman_model": "Morgan Circular FP__Random Forest (rho=0.706, R2=0.400)",
+    "tukey_hsd_alpha": 0.05,
+    "tukey_hsd_tier_a_models": [
+      "Morgan Circular FP__SVR (RBF)",
+      "2D Descriptors__SVR (RBF)",
+      "Morgan Circular FP__RidgeCV",
+      "Morgan Circular FP__ElasticNetCV"
+    ],
+    "full_benchmark_table": [
+      {
+        "Target": "pActivity",
+        "Feature_Set": "Morgan Circular FP",
+        "Model": "SVR (RBF)",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 640,
+        "Train_CV_R2": 0.668,
+        "Train_CV_RMSE": 0.945,
+        "Train_CV_r": 0.82,
+        "Test_R2": 0.457,
+        "Test_RMSE": 1.124,
+        "Test_MAE": 0.902,
+        "Test_Pearson_r": 0.76,
+        "Test_Spearman_rho": 0.613
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "Morgan Circular FP",
+        "Model": "RidgeCV",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 640,
+        "Train_CV_R2": 0.659,
+        "Train_CV_RMSE": 0.957,
+        "Train_CV_r": 0.813,
+        "Test_R2": 0.438,
+        "Test_RMSE": 1.144,
+        "Test_MAE": 0.881,
+        "Test_Pearson_r": 0.734,
+        "Test_Spearman_rho": 0.627
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "Morgan Circular FP",
+        "Model": "ElasticNetCV",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 640,
+        "Train_CV_R2": 0.652,
+        "Train_CV_RMSE": 0.968,
+        "Train_CV_r": 0.81,
+        "Test_R2": 0.43,
+        "Test_RMSE": 1.152,
+        "Test_MAE": 0.882,
+        "Test_Pearson_r": 0.724,
+        "Test_Spearman_rho": 0.626
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "2D Descriptors",
+        "Model": "SVR (RBF)",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 11,
+        "Train_CV_R2": 0.577,
+        "Train_CV_RMSE": 1.066,
+        "Train_CV_r": 0.761,
+        "Test_R2": 0.605,
+        "Test_RMSE": 0.959,
+        "Test_MAE": 0.783,
+        "Test_Pearson_r": 0.791,
+        "Test_Spearman_rho": 0.579
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "2D Descriptors",
+        "Model": "Random Forest",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 11,
+        "Train_CV_R2": 0.547,
+        "Train_CV_RMSE": 1.103,
+        "Train_CV_r": 0.74,
+        "Test_R2": 0.539,
+        "Test_RMSE": 1.036,
+        "Test_MAE": 0.822,
+        "Test_Pearson_r": 0.787,
+        "Test_Spearman_rho": 0.555
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "2D Descriptors",
+        "Model": "Gradient Boosting",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 11,
+        "Train_CV_R2": 0.529,
+        "Train_CV_RMSE": 1.124,
+        "Train_CV_r": 0.742,
+        "Test_R2": 0.552,
+        "Test_RMSE": 1.021,
+        "Test_MAE": 0.83,
+        "Test_Pearson_r": 0.821,
+        "Test_Spearman_rho": 0.688
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "Morgan Circular FP",
+        "Model": "Gradient Boosting",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 640,
+        "Train_CV_R2": 0.468,
+        "Train_CV_RMSE": 1.195,
+        "Train_CV_r": 0.758,
+        "Test_R2": 0.389,
+        "Test_RMSE": 1.192,
+        "Test_MAE": 0.992,
+        "Test_Pearson_r": 0.749,
+        "Test_Spearman_rho": 0.659
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "2D Descriptors",
+        "Model": "RidgeCV",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 11,
+        "Train_CV_R2": 0.463,
+        "Train_CV_RMSE": 1.201,
+        "Train_CV_r": 0.681,
+        "Test_R2": 0.529,
+        "Test_RMSE": 1.047,
+        "Test_MAE": 0.807,
+        "Test_Pearson_r": 0.749,
+        "Test_Spearman_rho": 0.627
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "2D Descriptors",
+        "Model": "ElasticNetCV",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 11,
+        "Train_CV_R2": 0.457,
+        "Train_CV_RMSE": 1.208,
+        "Train_CV_r": 0.676,
+        "Test_R2": 0.538,
+        "Test_RMSE": 1.037,
+        "Test_MAE": 0.801,
+        "Test_Pearson_r": 0.75,
+        "Test_Spearman_rho": 0.62
+      },
+      {
+        "Target": "pActivity",
+        "Feature_Set": "Morgan Circular FP",
+        "Model": "Random Forest",
+        "Validation_Protocol": "Holdout_Split",
+        "N_Train": 350,
+        "N_Test": 87,
+        "N_Features": 640,
+        "Train_CV_R2": 0.425,
+        "Train_CV_RMSE": 1.243,
+        "Train_CV_r": 0.68,
+        "Test_R2": 0.4,
+        "Test_RMSE": 1.182,
+        "Test_MAE": 0.987,
+        "Test_Pearson_r": 0.753,
+        "Test_Spearman_rho": 0.706
+      }
+    ],
+    "tukey_hsd_table": [
+      {
+        "Target": "pActivity",
+        "Model_Key": "Morgan Circular FP__SVR (RBF)",
+        "Mean_Abs_Error": 0.7556,
+        "Tier": "Tier A",
+        "p_vs_Best": null,
+        "Distinguishable_From_Best": null
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "2D Descriptors__SVR (RBF)",
+        "Mean_Abs_Error": 0.7719,
+        "Tier": "Tier A",
+        "p_vs_Best": 0.9999,
+        "Distinguishable_From_Best": false
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "Morgan Circular FP__RidgeCV",
+        "Mean_Abs_Error": 0.7725,
+        "Tier": "Tier A",
+        "p_vs_Best": 0.9999,
+        "Distinguishable_From_Best": false
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "Morgan Circular FP__ElasticNetCV",
+        "Mean_Abs_Error": 0.7804,
+        "Tier": "Tier A",
+        "p_vs_Best": 0.9977,
+        "Distinguishable_From_Best": false
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "2D Descriptors__Random Forest",
+        "Mean_Abs_Error": 0.8522,
+        "Tier": "Tier B",
+        "p_vs_Best": 0.0308,
+        "Distinguishable_From_Best": true
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "2D Descriptors__Gradient Boosting",
+        "Mean_Abs_Error": 0.8862,
+        "Tier": "Tier B",
+        "p_vs_Best": 0.0003,
+        "Distinguishable_From_Best": true
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "2D Descriptors__RidgeCV",
+        "Mean_Abs_Error": 0.9186,
+        "Tier": "Tier B",
+        "p_vs_Best": 0.0,
+        "Distinguishable_From_Best": true
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "2D Descriptors__ElasticNetCV",
+        "Mean_Abs_Error": 0.9279,
+        "Tier": "Tier B",
+        "p_vs_Best": 0.0,
+        "Distinguishable_From_Best": true
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "Morgan Circular FP__Gradient Boosting",
+        "Mean_Abs_Error": 0.9766,
+        "Tier": "Tier C",
+        "p_vs_Best": 0.0,
+        "Distinguishable_From_Best": true
+      },
+      {
+        "Target": "pActivity",
+        "Model_Key": "Morgan Circular FP__Random Forest",
+        "Mean_Abs_Error": 1.0051,
+        "Tier": "Tier C",
+        "p_vs_Best": 0.0,
+        "Distinguishable_From_Best": true
+      }
+    ],
+    "standardized_2d_beta_coefficients": [
+      {
+        "Rank": 1,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "TPSA",
+        "Standardized_Beta": 10.63965,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 2,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Heavy_Atoms",
+        "Standardized_Beta": -3.99655,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 3,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBD",
+        "Standardized_Beta": -3.65223,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 4,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "MW",
+        "Standardized_Beta": 2.60288,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 5,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "RotB",
+        "Standardized_Beta": -2.26626,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 6,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "cLogP",
+        "Standardized_Beta": 1.7659,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 7,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBA",
+        "Standardized_Beta": -1.7578,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 8,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Fsp3",
+        "Standardized_Beta": 1.13614,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 9,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Arom_Rings",
+        "Standardized_Beta": 0.89269,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 10,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Max_Ring_Size",
+        "Standardized_Beta": -0.26937,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 11,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Rings",
+        "Standardized_Beta": -0.19136,
+        "Direction": "Decreases Potency (-)"
+      }
+    ]
+  },
+  "mmpa_and_sali": {
+    "total_hussain_rea_pairs": 1030,
+    "total_topological_pairs": 2354,
+    "total_sali_cliffs_min_sim_0_60": 3040,
+    "max_sali_score": 144.56,
+    "top_15_recurring_potency_boosting_transforms": [
+      {
+        "Transformation": "O=S(=O)(C[*:1])[*:2] >> O=C(O)CN(S(=O)(=O)[*:2])[*:1]",
+        "n_pairs": 2,
+        "mean_delta": 1.856,
+        "median_delta": 1.856,
+        "std_delta": 0.5939696962,
+        "max_delta": 2.276,
+        "min_delta": 1.436,
+        "example_pair": "CHEMBL4634673",
+        "example_pair_2": "CHEMBL3237245",
+        "std_score": 3.1247385378
+      },
+      {
+        "Transformation": "FC(F)(F)[*:1] >> COc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.498,
+        "median_delta": 1.498,
+        "std_delta": 1.89363196,
+        "max_delta": 2.837,
+        "min_delta": 0.159,
+        "example_pair": "CHEMBL4755721",
+        "example_pair_2": "CHEMBL4739983",
+        "std_score": 0.7910724109
+      },
+      {
+        "Transformation": "FC(F)(F)[*:1] >> c1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.401,
+        "median_delta": 1.401,
+        "std_delta": 1.3746155826,
+        "max_delta": 2.373,
+        "min_delta": 0.429,
+        "example_pair": "CHEMBL4755721",
+        "example_pair_2": "CHEMBL4750621",
+        "std_score": 1.0191940334
+      },
+      {
+        "Transformation": "CC(C)[*:1] >> O=C(O)C[*:1]",
+        "n_pairs": 2,
+        "mean_delta": 1.384,
+        "median_delta": 1.384,
+        "std_delta": 0.5741707063,
+        "max_delta": 1.79,
+        "min_delta": 0.978,
+        "example_pair": "CHEMBL4573058",
+        "example_pair_2": "CHEMBL4438752",
+        "std_score": 2.4104329684
+      },
+      {
+        "Transformation": "FC(F)(F)[*:1] >> Cc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.323,
+        "median_delta": 1.323,
+        "std_delta": 1.098843938,
+        "max_delta": 2.1,
+        "min_delta": 0.546,
+        "example_pair": "CHEMBL4755721",
+        "example_pair_2": "CHEMBL4762197",
+        "std_score": 1.2039926274
+      },
+      {
+        "Transformation": "c1csc([*:1])c1 >> COc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.2765,
+        "median_delta": 1.2765,
+        "std_delta": 1.5464425305,
+        "max_delta": 2.37,
+        "min_delta": 0.183,
+        "example_pair": "CHEMBL4761524",
+        "example_pair_2": "CHEMBL4739983",
+        "std_score": 0.8254428955
+      },
+      {
+        "Transformation": "O=S(=O)(N[*:1])[*:2] >> O=C(O)CN(S(=O)(=O)[*:2])[*:1]",
+        "n_pairs": 11,
+        "mean_delta": 1.1815454545,
+        "median_delta": 1.351,
+        "std_delta": 0.7582063523,
+        "max_delta": 2.81,
+        "min_delta": 0.081,
+        "example_pair": "CHEMBL4461055",
+        "example_pair_2": "CHEMBL4588743",
+        "std_score": 1.5583428586
+      },
+      {
+        "Transformation": "c1csc([*:1])c1 >> c1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.1795,
+        "median_delta": 1.1795,
+        "std_delta": 1.0274261531,
+        "max_delta": 1.906,
+        "min_delta": 0.453,
+        "example_pair": "CHEMBL4761524",
+        "example_pair_2": "CHEMBL4750621",
+        "std_score": 1.1480143818
+      },
+      {
+        "Transformation": "NC(=O)[C@H]1CC[C@H]1[*:1] >> O=C(O)[C@H]1CCCC[C@H]1[*:1]",
+        "n_pairs": 2,
+        "mean_delta": 1.172,
+        "median_delta": 1.172,
+        "std_delta": 0.0410121933,
+        "max_delta": 1.201,
+        "min_delta": 1.143,
+        "example_pair": "CHEMBL4645109",
+        "example_pair_2": "CHEMBL4639381",
+        "std_score": 28.5768671569
+      },
+      {
+        "Transformation": "FC(F)(F)[*:1] >> Fc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.149,
+        "median_delta": 1.149,
+        "std_delta": 1.2954196231,
+        "max_delta": 2.065,
+        "min_delta": 0.233,
+        "example_pair": "CHEMBL4755721",
+        "example_pair_2": "CHEMBL4763416",
+        "std_score": 0.886971279
+      },
+      {
+        "Transformation": "O=C(O)[C@H]1CC[C@H]1[*:1] >> O=C(O)[C@H]1CCCC[C@H]1[*:1]",
+        "n_pairs": 3,
+        "mean_delta": 1.1093333333,
+        "median_delta": 1.155,
+        "std_delta": 0.1478862175,
+        "max_delta": 1.229,
+        "min_delta": 0.944,
+        "example_pair": "CHEMBL4649380",
+        "example_pair_2": "CHEMBL4636738",
+        "std_score": 7.50126247
+      },
+      {
+        "Transformation": "c1csc([*:1])c1 >> Cc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.102,
+        "median_delta": 1.102,
+        "std_delta": 0.7509474016,
+        "max_delta": 1.633,
+        "min_delta": 0.571,
+        "example_pair": "CHEMBL4761524",
+        "example_pair_2": "CHEMBL4762197",
+        "std_score": 1.4674796099
+      },
+      {
+        "Transformation": "c1cncc([*:1])c1 >> COc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 1.0155,
+        "median_delta": 1.0155,
+        "std_delta": 0.7474118677,
+        "max_delta": 1.544,
+        "min_delta": 0.487,
+        "example_pair": "CHEMBL4780799",
+        "example_pair_2": "CHEMBL4739983",
+        "std_score": 1.3586886212
+      },
+      {
+        "Transformation": "c1csc([*:1])c1 >> Fc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 0.928,
+        "median_delta": 0.928,
+        "std_delta": 0.9489373004,
+        "max_delta": 1.599,
+        "min_delta": 0.257,
+        "example_pair": "CHEMBL4761524",
+        "example_pair_2": "CHEMBL4763416",
+        "std_score": 0.9779360551
+      },
+      {
+        "Transformation": "C[*:1] >> Cc1ccc([*:1])cc1",
+        "n_pairs": 2,
+        "mean_delta": 0.8875,
+        "median_delta": 0.8875,
+        "std_delta": 0.3867874093,
+        "max_delta": 1.161,
+        "min_delta": 0.614,
+        "example_pair": "CHEMBL4789377",
+        "example_pair_2": "CHEMBL4762197",
+        "std_score": 2.2945421145
+      }
+    ],
+    "top_10_sali_cliffs": [
+      {
+        "Compound_1": "CHEMBL4534676",
+        "Compound_2": "CHEMBL3967367",
+        "Activity_1": 7.6383,
+        "Activity_2": 5.2684,
+        "Delta_Activity": 2.37,
+        "Similarity": 0.984,
+        "SALI": 144.56
+      },
+      {
+        "Compound_1": "CHEMBL3899754",
+        "Compound_2": "CHEMBL3827019",
+        "Activity_1": 9.8539,
+        "Activity_2": 6.699,
+        "Delta_Activity": 3.15,
+        "Similarity": 0.962,
+        "SALI": 82.03
+      },
+      {
+        "Compound_1": "CHEMBL3899754",
+        "Compound_2": "CHEMBL3827626",
+        "Activity_1": 9.8539,
+        "Activity_2": 7.0,
+        "Delta_Activity": 2.85,
+        "Similarity": 0.962,
+        "SALI": 74.2
+      },
+      {
+        "Compound_1": "CHEMBL3134422",
+        "Compound_2": "CHEMBL4757885",
+        "Activity_1": 7.6696,
+        "Activity_2": 4.6642,
+        "Delta_Activity": 3.01,
+        "Similarity": 0.955,
+        "SALI": 66.12
+      },
+      {
+        "Compound_1": "CHEMBL4739983",
+        "Compound_2": "CHEMBL4762197",
+        "Activity_1": 7.6576,
+        "Activity_2": 6.9208,
+        "Delta_Activity": 0.74,
+        "Similarity": 0.987,
+        "SALI": 58.21
+      },
+      {
+        "Compound_1": "CHEMBL3134422",
+        "Compound_2": "CHEMBL4754410",
+        "Activity_1": 7.6696,
+        "Activity_2": 4.5617,
+        "Delta_Activity": 3.11,
+        "Similarity": 0.94,
+        "SALI": 52.06
+      },
+      {
+        "Compound_1": "CHEMBL3134422",
+        "Compound_2": "CHEMBL4758792",
+        "Activity_1": 7.6696,
+        "Activity_2": 4.301,
+        "Delta_Activity": 3.37,
+        "Similarity": 0.926,
+        "SALI": 45.81
+      },
+      {
+        "Compound_1": "CHEMBL3134422",
+        "Compound_2": "CHEMBL4790743",
+        "Activity_1": 7.6696,
+        "Activity_2": 4.4286,
+        "Delta_Activity": 3.24,
+        "Similarity": 0.926,
+        "SALI": 44.08
+      },
+      {
+        "Compound_1": "CHEMBL4754176",
+        "Compound_2": "CHEMBL4786176",
+        "Activity_1": 7.8861,
+        "Activity_2": 4.8018,
+        "Delta_Activity": 3.08,
+        "Similarity": 0.918,
+        "SALI": 37.45
+      },
+      {
+        "Compound_1": "CHEMBL3134422",
+        "Compound_2": "CHEMBL4794840",
+        "Activity_1": 7.6696,
+        "Activity_2": 4.7373,
+        "Delta_Activity": 2.93,
+        "Similarity": 0.913,
+        "SALI": 33.72
+      }
+    ],
+    "top_15_stereoisomer_epimer_cliffs": [
+      {
+        "Compound_1": "CHEMBL3899754",
+        "Compound_2": "CHEMBL3827019",
+        "pAct_1": 9.854,
+        "pAct_2": 6.699,
+        "Delta_pActivity": 3.155,
+        "Fold_Change": 1428.6,
+        "Tanimoto_Chiral": 0.962,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 82.03,
+        "MW": 452.6
+      },
+      {
+        "Compound_1": "CHEMBL2381968",
+        "Compound_2": "CHEMBL2381970",
+        "pAct_1": 6.252,
+        "pAct_2": 3.155,
+        "Delta_pActivity": 3.097,
+        "Fold_Change": 1250.0,
+        "Tanimoto_Chiral": 0.607,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 7.87,
+        "MW": 446.5
+      },
+      {
+        "Compound_1": "CHEMBL3899754",
+        "Compound_2": "CHEMBL3827626",
+        "pAct_1": 9.854,
+        "pAct_2": 7.0,
+        "Delta_pActivity": 2.854,
+        "Fold_Change": 714.3,
+        "Tanimoto_Chiral": 0.962,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 74.2,
+        "MW": 452.6
+      },
+      {
+        "Compound_1": "CHEMBL4588743",
+        "Compound_2": "CHEMBL4518400",
+        "pAct_1": 7.545,
+        "pAct_2": 4.83,
+        "Delta_pActivity": 2.715,
+        "Fold_Change": 519.0,
+        "Tanimoto_Chiral": 0.839,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 16.83,
+        "MW": 484.5
+      },
+      {
+        "Compound_1": "CHEMBL1460757",
+        "Compound_2": "CHEMBL2381970",
+        "pAct_1": 5.721,
+        "pAct_2": 3.155,
+        "Delta_pActivity": 2.566,
+        "Fold_Change": 368.4,
+        "Tanimoto_Chiral": 0.75,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 10.27,
+        "MW": 446.5
+      },
+      {
+        "Compound_1": "CHEMBL2381968",
+        "Compound_2": "CHEMBL2381969",
+        "pAct_1": 6.252,
+        "pAct_2": 4.0,
+        "Delta_pActivity": 2.252,
+        "Fold_Change": 178.6,
+        "Tanimoto_Chiral": 0.695,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 7.38,
+        "MW": 446.5
+      },
+      {
+        "Compound_1": "CHEMBL5561577",
+        "Compound_2": "CHEMBL5559056",
+        "pAct_1": 7.292,
+        "pAct_2": 5.152,
+        "Delta_pActivity": 2.141,
+        "Fold_Change": 138.3,
+        "Tanimoto_Chiral": 0.9,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 21.41,
+        "MW": 1030.1
+      },
+      {
+        "Compound_1": "CHEMBL5561577",
+        "Compound_2": "CHEMBL5557216",
+        "pAct_1": 7.292,
+        "pAct_2": 5.316,
+        "Delta_pActivity": 1.977,
+        "Fold_Change": 94.8,
+        "Tanimoto_Chiral": 0.929,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 27.67,
+        "MW": 1030.1
+      },
+      {
+        "Compound_1": "CHEMBL5561577",
+        "Compound_2": "CHEMBL5558340",
+        "pAct_1": 7.292,
+        "pAct_2": 5.441,
+        "Delta_pActivity": 1.851,
+        "Fold_Change": 70.9,
+        "Tanimoto_Chiral": 0.847,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 12.11,
+        "MW": 1030.1
+      },
+      {
+        "Compound_1": "CHEMBL1460757",
+        "Compound_2": "CHEMBL2381969",
+        "pAct_1": 5.721,
+        "pAct_2": 4.0,
+        "Delta_pActivity": 1.721,
+        "Fold_Change": 52.6,
+        "Tanimoto_Chiral": 0.818,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 9.47,
+        "MW": 446.5
+      },
+      {
+        "Compound_1": "CHEMBL5561577",
+        "Compound_2": "CHEMBL5557796",
+        "pAct_1": 7.292,
+        "pAct_2": 5.617,
+        "Delta_pActivity": 1.675,
+        "Fold_Change": 47.3,
+        "Tanimoto_Chiral": 0.9,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 16.75,
+        "MW": 1030.1
+      },
+      {
+        "Compound_1": "CHEMBL3819587",
+        "Compound_2": "CHEMBL4457466",
+        "pAct_1": 9.0,
+        "pAct_2": 7.377,
+        "Delta_pActivity": 1.623,
+        "Fold_Change": 42.0,
+        "Tanimoto_Chiral": 0.896,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 15.62,
+        "MW": 550.6
+      },
+      {
+        "Compound_1": "CHEMBL4644995",
+        "Compound_2": "CHEMBL4634531",
+        "pAct_1": 10.155,
+        "pAct_2": 8.719,
+        "Delta_pActivity": 1.436,
+        "Fold_Change": 27.3,
+        "Tanimoto_Chiral": 0.884,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 12.38,
+        "MW": 538.7
+      },
+      {
+        "Compound_1": "CHEMBL3819587",
+        "Compound_2": "CHEMBL4578025",
+        "pAct_1": 9.0,
+        "pAct_2": 7.62,
+        "Delta_pActivity": 1.38,
+        "Fold_Change": 24.0,
+        "Tanimoto_Chiral": 1.0,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": null,
+        "MW": 550.6
+      },
+      {
+        "Compound_1": "CHEMBL3819587",
+        "Compound_2": "CHEMBL4447060",
+        "pAct_1": 9.0,
+        "pAct_2": 7.699,
+        "Delta_pActivity": 1.301,
+        "Fold_Change": 20.0,
+        "Tanimoto_Chiral": 0.896,
+        "Tanimoto_Achiral": 1.0,
+        "SALI_Chiral": 12.52,
+        "MW": 550.6
+      }
+    ]
+  },
+  "prospective_analogs": {
+    "count": 8,
+    "all_novel_vs_437": true,
+    "all_pains_brenk_nih_clean": true,
+    "all_in_applicability_domain": true,
+    "scoring_model_bundle": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\models\\pActivity_maxdata_model.joblib",
+    "analogs": [
+      {
+        "compound_id": "NSP-KEAP-02",
+        "parent_id": "CHEMBL4644995",
+        "smiles": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)cc(OC)cc3C)CC4)[C@H](C)C(=O)O)ccc21",
+        "inchikey": "BHJDWCWJZVTJCV-LGGPFLRQSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "9:S,32:S",
+        "MW": 540.66,
+        "cLogP": 5.44,
+        "TPSA": 97.55,
+        "HBD": 1,
+        "HBA": 5,
+        "RotB": 7,
+        "Fsp3": 0.375,
+        "QED": 0.3355,
+        "SA_Score": 3.78,
+        "CNS_MPO": 2.58,
+        "Ro5_Violations": 2,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(2S,3S) core + N-Et benzotriazole + 4-OMe-2,6-diMe-benzoyl (C>>OMe MMPA)",
+        "Predicted_pActivity": 7.925,
+        "Max_Tanimoto_Similarity": 0.824,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 7.823,
+        "Pred_Kd_nM": 11.9,
+        "Pred_LipE": 2.48,
+        "LE": 0.272,
+        "LipE": 2.489,
+        "MPO_Desirability": 0.3578
+      },
+      {
+        "compound_id": "NSP-KEAP-01",
+        "parent_id": "CHEMBL4644995",
+        "smiles": "COc1cc(C)c(C(=O)N2CCc3ccc([C@@H](c4ccc5c(nnn5C)c4C)[C@H](C)C(=O)O)cc3C2)c(C)c1",
+        "inchikey": "HAWZJBIHEBHJPW-MMTVBGGISA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "8:S,31:S",
+        "MW": 526.64,
+        "cLogP": 4.95,
+        "TPSA": 97.55,
+        "HBD": 1,
+        "HBA": 5,
+        "RotB": 6,
+        "Fsp3": 0.355,
+        "QED": 0.3817,
+        "SA_Score": 3.79,
+        "CNS_MPO": 2.61,
+        "Ro5_Violations": 1,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(2S,3S) core + N-Me benzotriazole + 4-OMe-2,6-diMe-benzoyl (C>>OMe MMPA + LipE)",
+        "Predicted_pActivity": 7.19,
+        "Max_Tanimoto_Similarity": 0.671,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.97,
+        "Pred_Kd_nM": 64.6,
+        "Pred_LipE": 2.24,
+        "LE": 0.253,
+        "LipE": 2.237,
+        "MPO_Desirability": 0.3594
+      },
+      {
+        "compound_id": "NSP-KEAP-03",
+        "parent_id": "CHEMBL4644995",
+        "smiles": "Cc1cc(F)cc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+        "inchikey": "MWLXCTXQXRSJCL-PPHZAIPVSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "8:S,30:S",
+        "MW": 514.6,
+        "cLogP": 5.08,
+        "TPSA": 88.32,
+        "HBD": 1,
+        "HBA": 4,
+        "RotB": 5,
+        "Fsp3": 0.333,
+        "QED": 0.4012,
+        "SA_Score": 3.8,
+        "CNS_MPO": 2.83,
+        "Ro5_Violations": 2,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(2S,3S) core + N-Me benzotriazole + 4-F-2,6-diMe-benzoyl (metabolic para-block)",
+        "Predicted_pActivity": 7.071,
+        "Max_Tanimoto_Similarity": 0.688,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.882,
+        "Pred_Kd_nM": 84.9,
+        "Pred_LipE": 1.99,
+        "LE": 0.255,
+        "LipE": 1.987,
+        "MPO_Desirability": 0.355
+      },
+      {
+        "compound_id": "NSP-KEAP-04",
+        "parent_id": "CHEMBL4644995",
+        "smiles": "Cc1noc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+        "inchikey": "GAIURUPMOGWXIB-WNSKOXEYSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "8:S,28:S",
+        "MW": 487.56,
+        "cLogP": 3.93,
+        "TPSA": 114.35,
+        "HBD": 1,
+        "HBA": 6,
+        "RotB": 5,
+        "Fsp3": 0.37,
+        "QED": 0.4535,
+        "SA_Score": 3.84,
+        "CNS_MPO": 2.68,
+        "Ro5_Violations": 0,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(2S,3S) core + N-Me benzotriazole + 3,5-diMe-isoxazole-4-carbonyl (0 Ro5, +TPSA)",
+        "Predicted_pActivity": 7.053,
+        "Max_Tanimoto_Similarity": 0.65,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.854,
+        "Pred_Kd_nM": 88.5,
+        "Pred_LipE": 3.12,
+        "LE": 0.269,
+        "LipE": 3.12,
+        "MPO_Desirability": 0.4354
+      },
+      {
+        "compound_id": "NSP-KEAP-06",
+        "parent_id": "CHEMBL3899754",
+        "smiles": "Cc1cc(C)c(C)c(S(=O)(=O)N(CC(=O)O)c2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c1C",
+        "inchikey": "YEWKDZPSIPNRNI-FQEVSTJZSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "23:S",
+        "MW": 510.61,
+        "cLogP": 4.26,
+        "TPSA": 115.22,
+        "HBD": 2,
+        "HBA": 5,
+        "RotB": 7,
+        "Fsp3": 0.333,
+        "QED": 0.4879,
+        "SA_Score": 3.09,
+        "CNS_MPO": 2.03,
+        "Ro5_Violations": 1,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(3S)-pyrrolidine-3-COOH + N-CH2COOH sulfonamide (#1 MMPA N=11 +1.182)",
+        "Predicted_pActivity": 6.793,
+        "Max_Tanimoto_Similarity": 0.621,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.767,
+        "Pred_Kd_nM": 161.1,
+        "Pred_LipE": 2.53,
+        "LE": 0.259,
+        "LipE": 2.529,
+        "MPO_Desirability": 0.342
+      },
+      {
+        "compound_id": "NSP-KEAP-07",
+        "parent_id": "CHEMBL3899754",
+        "smiles": "COc1cc(C)c(S(=O)(=O)N(CC(=O)O)c2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1",
+        "inchikey": "VOFZGVVQGNOLTM-SFHVURJKSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "22:S",
+        "MW": 512.58,
+        "cLogP": 3.66,
+        "TPSA": 124.45,
+        "HBD": 2,
+        "HBA": 6,
+        "RotB": 8,
+        "Fsp3": 0.308,
+        "QED": 0.4687,
+        "SA_Score": 3.02,
+        "CNS_MPO": 2.34,
+        "Ro5_Violations": 1,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(3S)-pyrrolidine-3-COOH + N-CH2COOH + 4-OMe-2,6-diMe (dual MMPA #1 + C>>OMe)",
+        "Predicted_pActivity": 6.216,
+        "Max_Tanimoto_Similarity": 0.589,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.333,
+        "Pred_Kd_nM": 608.1,
+        "Pred_LipE": 2.56,
+        "LE": 0.237,
+        "LipE": 2.56,
+        "MPO_Desirability": 0.4165
+      },
+      {
+        "compound_id": "NSP-KEAP-05",
+        "parent_id": "CHEMBL3899754",
+        "smiles": "COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1",
+        "inchikey": "QBZHMDNJSUSBSC-KRWDZBQOSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "18:S",
+        "MW": 454.55,
+        "cLogP": 4.18,
+        "TPSA": 95.94,
+        "HBD": 2,
+        "HBA": 5,
+        "RotB": 6,
+        "Fsp3": 0.292,
+        "QED": 0.5802,
+        "SA_Score": 2.77,
+        "CNS_MPO": 3.04,
+        "Ro5_Violations": 0,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(3S)-pyrrolidine-3-COOH + 4-OMe-2,6-diMe-benzenesulfonamide (C>>OMe MMPA, 0 Ro5)",
+        "Predicted_pActivity": 6.01,
+        "Max_Tanimoto_Similarity": 0.767,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 6.125,
+        "Pred_Kd_nM": 977.2,
+        "Pred_LipE": 1.83,
+        "LE": 0.258,
+        "LipE": 1.833,
+        "MPO_Desirability": 0.4282
+      },
+      {
+        "compound_id": "NSP-KEAP-08",
+        "parent_id": "CHEMBL3899754",
+        "smiles": "COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CCC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1",
+        "inchikey": "IOMPYPZAZQHMQW-SFHVURJKSA-N",
+        "is_novel_exact": true,
+        "is_novel_2d_graph": true,
+        "chiral_centers": "19:S",
+        "MW": 468.58,
+        "cLogP": 4.57,
+        "TPSA": 95.94,
+        "HBD": 2,
+        "HBA": 5,
+        "RotB": 6,
+        "Fsp3": 0.32,
+        "QED": 0.5503,
+        "SA_Score": 2.8,
+        "CNS_MPO": 2.74,
+        "Ro5_Violations": 0,
+        "PAINS": "Clean",
+        "Brenk": "Clean",
+        "NIH": "Clean",
+        "design_rationale": "(3S)-piperidine-3-COOH ring expansion (#2 MMPA) + 4-OMe-2,6-diMe (0 Ro5)",
+        "Predicted_pActivity": 5.841,
+        "Max_Tanimoto_Similarity": 0.688,
+        "In_Applicability_Domain": true,
+        "Confidence_Tier": "IN_DOMAIN",
+        "Predicted_pActivity_CVBundle": 5.891,
+        "Pred_Kd_nM": 1442.1,
+        "Pred_LipE": 1.27,
+        "LE": 0.243,
+        "LipE": 1.274,
+        "MPO_Desirability": 0.27
+      }
+    ]
+  },
+  "clinical_trials_gov": {
+    "source": "ClinicalTrials.gov REST API v2 (https://clinicaltrials.gov/)",
+    "keap1_total_trials": 36,
+    "keap1_status_breakdown": {
+      "TERMINATED": 6,
+      "UNKNOWN": 6,
+      "COMPLETED": 6,
+      "NOT_YET_RECRUITING": 2,
+      "ACTIVE_NOT_RECRUITING": 5,
+      "RECRUITING": 10,
+      "WITHDRAWN": 1
+    },
+    "keap1_phase_breakdown": {
+      "PHASE2": 18,
+      "NA": 12,
+      "PHASE1": 10,
+      "PHASE3": 2
+    },
+    "nrf2_nfe2l2_total_trials": 165,
+    "nrf2_nfe2l2_returned_top100_status": {
+      "TERMINATED": 8,
+      "RECRUITING": 11,
+      "WITHDRAWN": 5,
+      "COMPLETED": 37,
+      "NOT_YET_RECRUITING": 12,
+      "UNKNOWN": 19,
+      "ACTIVE_NOT_RECRUITING": 6,
+      "ENROLLING_BY_INVITATION": 2
+    },
+    "deduplicated_returned_union_count": 125,
+    "representative_keap1_trials": [
+      {
+        "nct_id": "NCT03126539",
+        "status": "TERMINATED",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "Effect of Topical Sulforaphane on Skin Fragility Seen in Skin Aging and With Ultraviolet Exposure",
+        "sponsor": "Johns Hopkins University",
+        "conditions": [
+          "Aging"
+        ],
+        "interventions": [
+          "Sulforaphane",
+          "Narrow-band Ultraviolet B exposure",
+          "4 mm skin punch biopsy"
+        ]
+      },
+      {
+        "nct_id": "NCT04246905",
+        "status": "UNKNOWN",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "A 12-weeks Study to Evaluate Sulforaphane in the Treatment of Depression",
+        "sponsor": "Central South University",
+        "conditions": [
+          "Depressive Disorder"
+        ],
+        "interventions": [
+          "sulforaphane",
+          "placedo",
+          "selective 5 - HT reuptake inhibitors (SSRI)"
+        ]
+      },
+      {
+        "nct_id": "NCT06141005",
+        "status": "COMPLETED",
+        "phases": [
+          "NA"
+        ],
+        "title": "Feasibility of Bronchial Washing Fluid for Molecular Testing With Next Generation Sequencing in Lung Cancer",
+        "sponsor": "Pusan National University Hospital",
+        "conditions": [
+          "Lung Cancer"
+        ],
+        "interventions": [
+          "Ultrathin bronchoscopy with intratumoral washing"
+        ]
+      },
+      {
+        "nct_id": "NCT05996263",
+        "status": "UNKNOWN",
+        "phases": [],
+        "title": "Prognostic Value of Combined Approach Based on KEAP1/NFE2L2 Mutations and Pre-therapeutic FDG-PET/CT Radiomic Analysis in Advanced Non-small-cell Lung Cancer PDL1 \u2265 50% Treated With Pembrolizumab (PEMBROMIC)",
+        "sponsor": "University Hospital, Brest",
+        "conditions": [
+          "Lung Cancer Stage III",
+          "Lung Cancer Stage IV"
+        ],
+        "interventions": []
+      },
+      {
+        "nct_id": "NCT07855198",
+        "status": "NOT_YET_RECRUITING",
+        "phases": [
+          "NA"
+        ],
+        "title": "The Improving Effects of French Maritime Pine Bark Extract on Antioxidation and Anti-inflammation a in Post-menopausal Women Based on Nutrigenomic Approach",
+        "sponsor": "Taipei Medical University",
+        "conditions": [
+          "Gene Expression",
+          "Nutrigenomics"
+        ],
+        "interventions": [
+          "French maritime pine bark extract",
+          "Placebo"
+        ]
+      },
+      {
+        "nct_id": "NCT07710599",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [],
+        "title": "LKB1 Expression and Clinical Outcomes in Non-Small Cell Lung Cancer: A Retrospective Cohort Study",
+        "sponsor": "Ling Zhiqiang",
+        "conditions": [
+          "Non-small Cell Lung Cancer"
+        ],
+        "interventions": []
+      },
+      {
+        "nct_id": "NCT06128551",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "title": "Study of Elironrasib and Daraxonrasib as Monotherapies and Combination Therapy in Participants With Advanced KRAS G12C Mutant Solid Tumors",
+        "sponsor": "Revolution Medicines, Inc.",
+        "conditions": [
+          "Non-Small Cell Lung Cancer (NSCLC)",
+          "Colorectal Cancer",
+          "Pancreatic Ductal Adenocarcinoma"
+        ],
+        "interventions": [
+          "Elironrasib",
+          "Daraxonrasib"
+        ]
+      },
+      {
+        "nct_id": "NCT05180799",
+        "status": "UNKNOWN",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "title": "A Phase 1/2 Study of BA3071 in Patients With Solid Tumors",
+        "sponsor": "BioAtla, Inc.",
+        "conditions": [
+          "NSCLC",
+          "Melanoma"
+        ],
+        "interventions": [
+          "BA3071",
+          "Nivolumab",
+          "Pembrolizumab",
+          "Pemetrexed (Alimta)"
+        ]
+      },
+      {
+        "nct_id": "NCT03872427",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "Testing Whether Cancers With Specific Mutations Respond Better to Glutaminase Inhibitor, Telaglenastat Hydrochloride, Anti-Cancer Treatment, BeGIN Study",
+        "sponsor": "National Cancer Institute (NCI)",
+        "conditions": [
+          "Advanced Malignant Solid Neoplasm",
+          "Metastatic Malignant Solid Neoplasm",
+          "NF1 Mutation Positive Malignant Peripheral Nerve Sheath Tumor"
+        ],
+        "interventions": [
+          "Biospecimen Collection",
+          "Computed Tomography",
+          "Magnetic Resonance Imaging",
+          "Pharmacodynamic Study"
+        ]
+      },
+      {
+        "nct_id": "NCT02417701",
+        "status": "COMPLETED",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "Sapanisertib in Treating Patients With Stage IV or Recurrent Lung Cancer",
+        "sponsor": "National Cancer Institute (NCI)",
+        "conditions": [
+          "Recurrent Lung Squamous Cell Carcinoma",
+          "Stage IV Lung Squamous Cell Carcinoma AJCC v7"
+        ],
+        "interventions": [
+          "Laboratory Biomarker Analysis",
+          "Pharmacological Study",
+          "Sapanisertib"
+        ]
+      },
+      {
+        "nct_id": "NCT05568212",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "Randomized Trial Comparing Standard of Care Versus Immune- Based Combination in Relapsed Stage III Non-small-cell Lung Cancer (NSCLC) Pretreated With Chemoradiotherapy and Durvalumab",
+        "sponsor": "Fondazione Ricerca Traslazionale",
+        "conditions": [
+          "Non-small-cell Lung Cancer Patients"
+        ],
+        "interventions": [
+          "Durvalumab",
+          "Olaparib tablet",
+          "Single-agent chemotherapy",
+          "Platinum doublet chemotherapy"
+        ]
+      },
+      {
+        "nct_id": "NCT05768321",
+        "status": "UNKNOWN",
+        "phases": [
+          "PHASE1"
+        ],
+        "title": "Study of GEC255 in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation",
+        "sponsor": "GenEros Biopharma Hangzhou Ltd",
+        "conditions": [
+          "Advanced Solid Tumors"
+        ],
+        "interventions": [
+          "GEC255 tablets"
+        ]
+      },
+      {
+        "nct_id": "NCT04471415",
+        "status": "TERMINATED",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "title": "Study to Investigate DRP-104 in Adults With Advanced Solid Tumors",
+        "sponsor": "Dracen Pharmaceuticals, Inc.",
+        "conditions": [
+          "Advanced Solid Tumor",
+          "Non Small Cell Lung Cancer Metastatic"
+        ],
+        "interventions": [
+          "DRP-104",
+          "atezolizumab"
+        ]
+      },
+      {
+        "nct_id": "NCT07687043",
+        "status": "COMPLETED",
+        "phases": [
+          "NA"
+        ],
+        "title": "Buyang Huanwu Decoction With Wuling Powder for Acute Ischemic Stroke",
+        "sponsor": "Liaoning University of Traditional Chinese Medicine",
+        "conditions": [
+          "Acute Ischemic Stroke"
+        ],
+        "interventions": [
+          "Standard Western Medical Treatment",
+          "Serum Sample Collection for Metabolomics Only",
+          "Buyang Huanwu Decoction Combined With Wuling Powder",
+          "Standard Western Medical Treatment"
+        ]
+      },
+      {
+        "nct_id": "NCT04267913",
+        "status": "WITHDRAWN",
+        "phases": [
+          "PHASE2"
+        ],
+        "title": "Testing of TAK228 (MLN0128, Sapanisertib) Plus Docetaxel to the Usual Standard of Care for Advanced Squamous Cell Lung Cancer (A Lung-MAP Treatment Trial)",
+        "sponsor": "SWOG Cancer Research Network",
+        "conditions": [
+          "Lung Squamous Cell Carcinoma",
+          "Recurrent Lung Carcinoma",
+          "Stage IV Lung Cancer AJCC v8"
+        ],
+        "interventions": [
+          "Dexamethasone",
+          "Docetaxel",
+          "Ramucirumab",
+          "Sapanisertib"
+        ]
+      }
+    ]
+  },
+  "open_targets_platform": {
+    "KEAP1": {
+      "ensembl_id": "ENSG00000079999",
+      "approved_name": "kelch like ECH associated protein 1",
+      "small_molecule_tractability_positive": [
+        "Approved Drug",
+        "Structure with Ligand",
+        "High-Quality Ligand",
+        "High-Quality Pocket",
+        "Druggable Family"
+      ],
+      "protac_tractability_positive": [
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Half-life Data",
+        "Small Molecule Binder"
+      ],
+      "safety_liabilities_count": 0,
+      "associated_diseases_total_count": 975,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0005061",
+          "name": "lung adenocarcinoma",
+          "datasource_scores": {
+            "intogen": 0.8436,
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.9623
+          }
+        },
+        {
+          "id": "MONDO_0005233",
+          "name": "non-small cell lung carcinoma",
+          "datasource_scores": {
+            "intogen": 0.7303,
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.9624
+          }
+        },
+        {
+          "id": "MONDO_0005097",
+          "name": "squamous cell lung carcinoma",
+          "datasource_scores": {
+            "intogen": 0.6904,
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.1883
+          }
+        },
+        {
+          "id": "MONDO_0005083",
+          "name": "psoriasis",
+          "datasource_scores": {
+            "clinical_precedence": 0.7692,
+            "europepmc": 0.2661
+          }
+        },
+        {
+          "id": "MONDO_0007256",
+          "name": "hepatocellular carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079,
+            "intogen": 0.5739,
+            "europepmc": 0.8795
+          }
+        },
+        {
+          "id": "MONDO_0005046",
+          "name": "immune system disorder",
+          "datasource_scores": {
+            "clinical_precedence": 0.7599,
+            "europepmc": 0.0152
+          }
+        },
+        {
+          "id": "MONDO_0005559",
+          "name": "neurodegenerative disease",
+          "datasource_scores": {
+            "crispr_screen": 0.7247,
+            "europepmc": 0.1469
+          }
+        },
+        {
+          "id": "MONDO_0005138",
+          "name": "lung carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.9298
+          }
+        },
+        {
+          "id": "EFO_1000016",
+          "name": "anaplastic lung carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.0122
+          }
+        },
+        {
+          "id": "MONDO_0003960",
+          "name": "pulmonary large cell neuroendocrine carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079
+          }
+        }
+      ],
+      "known_drugs_count": 4,
+      "known_drugs": [
+        {
+          "chembl_id": "CHEMBL2107333",
+          "name": "DIMETHYL FUMARATE",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "APPROVAL",
+          "mechanisms": [
+            "Kelch-like ECH-associated protein 1 inhibitor"
+          ]
+        },
+        {
+          "chembl_id": "CHEMBL3989944",
+          "name": "DIROXIMEL FUMARATE",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "APPROVAL",
+          "mechanisms": [
+            "Kelch-like ECH-associated protein 1 inhibitor"
+          ]
+        },
+        {
+          "chembl_id": "CHEMBL589586",
+          "name": "MONOMETHYL FUMARATE",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "APPROVAL",
+          "mechanisms": [
+            "Kelch-like ECH-associated protein 1 inhibitor"
+          ]
+        },
+        {
+          "chembl_id": "CHEMBL1762621",
+          "name": "BARDOXOLONE METHYL",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "PHASE_3",
+          "mechanisms": [
+            "Peroxisome proliferator-activated receptor gamma antagonist",
+            "Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor",
+            "Keap1/Nrf2 inhibitor"
+          ]
+        }
+      ]
+    },
+    "NFE2L2": {
+      "ensembl_id": "ENSG00000116044",
+      "approved_name": "NFE2 like bZIP transcription factor 2",
+      "small_molecule_tractability_positive": [
+        "Approved Drug",
+        "High-Quality Ligand"
+      ],
+      "protac_tractability_positive": [
+        "UniProt Ubiquitination",
+        "Database Ubiquitination",
+        "Small Molecule Binder"
+      ],
+      "safety_liabilities_count": 2,
+      "associated_diseases_total_count": 2262,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0060591",
+          "name": "immunodeficiency, developmental delay, and hypohomocysteinemia",
+          "datasource_scores": {
+            "uniprot_variants": 0.8898,
+            "genomics_england": 0.8655,
+            "eva": 0.8183,
+            "gene2phenotype": 0.6079,
+            "uniprot_literature": 0.6079,
+            "clingen": 0.0061
+          }
+        },
+        {
+          "id": "MONDO_0007256",
+          "name": "hepatocellular carcinoma",
+          "datasource_scores": {
+            "intogen": 0.8541,
+            "cancer_gene_census": 0.4559,
+            "europepmc": 0.9824
+          }
+        },
+        {
+          "id": "MONDO_0005097",
+          "name": "squamous cell lung carcinoma",
+          "datasource_scores": {
+            "intogen": 0.8084,
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.2418,
+            "eva": 0
+          }
+        },
+        {
+          "id": "MONDO_0100339",
+          "name": "Friedreich ataxia",
+          "datasource_scores": {
+            "clinical_precedence": 0.8609,
+            "europepmc": 0.7924
+          }
+        },
+        {
+          "id": "MONDO_0010150",
+          "name": "head and neck squamous cell carcinoma",
+          "datasource_scores": {
+            "intogen": 0.6687,
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.919
+          }
+        },
+        {
+          "id": "HP_0000924",
+          "name": "Abnormality of the skeletal system",
+          "datasource_scores": {
+            "gwas_credible_sets": 0.7624
+          }
+        },
+        {
+          "id": "MONDO_0001187",
+          "name": "urinary bladder cancer",
+          "datasource_scores": {
+            "intogen": 0.7202,
+            "europepmc": 0.6638,
+            "eva": 0
+          }
+        },
+        {
+          "id": "MONDO_0005138",
+          "name": "lung carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.957
+          }
+        },
+        {
+          "id": "MONDO_0005580",
+          "name": "esophageal squamous cell carcinoma",
+          "datasource_scores": {
+            "cancer_gene_census": 0.6079,
+            "europepmc": 0.9536
+          }
+        },
+        {
+          "id": "MONDO_0011962",
+          "name": "endometrial cancer",
+          "datasource_scores": {
+            "intogen": 0.6079,
+            "europepmc": 0.6022
+          }
+        }
+      ],
+      "known_drugs_count": 2,
+      "known_drugs": [
+        {
+          "chembl_id": "CHEMBL1762621",
+          "name": "BARDOXOLONE METHYL",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "PHASE_3",
+          "mechanisms": [
+            "Peroxisome proliferator-activated receptor gamma antagonist",
+            "Inhibitor of nuclear factor kappa B kinase beta subunit inhibitor",
+            "Keap1/Nrf2 inhibitor"
+          ]
+        },
+        {
+          "chembl_id": "CHEMBL4303525",
+          "name": "OMAVELOXOLONE",
+          "drug_type": "Small molecule",
+          "max_clinical_stage": "APPROVAL",
+          "mechanisms": [
+            "Nuclear factor erythroid 2-related factor 2 activator"
+          ]
+        }
+      ]
+    }
+  },
+  "structural_biology_5nlb": {
+    "pdb_id": "5NLB",
+    "title": "Crystal structure of human CUL3 N-terminal domain bound to KEAP1 BTB and 3-box",
+    "method": "X-RAY DIFFRACTION",
+    "resolution_A": 3.45,
+    "citation": {
+      "title": "Structural and biochemical characterization establishes a detailed understanding of KEAP1-CUL3 complex assembly.",
+      "rcsb_journal_abbrev": "Free Radic Biol Med",
+      "year": 2023,
+      "pdbx_database_id_DOI": "10.1016/j.freeradbiomed.2023.04.021",
+      "pdbx_database_id_PubMed": 37156295
+    },
+    "chains": {
+      "A": {
+        "protein": "Human KEAP1 (BTB + 3-box domain)",
+        "uniprot": "Q14145",
+        "resolved_residues_count": 154,
+        "auth_seq_min": 51,
+        "auth_seq_max": 204,
+        "heavy_atoms": 1039
+      },
+      "B": {
+        "protein": "Human CUL3 (N-terminal domain)",
+        "uniprot": "Q13618",
+        "resolved_residues_count": 348,
+        "auth_seq_min": 26,
+        "auth_seq_max": 381,
+        "heavy_atoms": 2843
+      }
+    },
+    "interface_cutoff_A": 4.5,
+    "total_heavy_atom_contacts": 211,
+    "keap1_interface_residues_count": 22,
+    "cul3_interface_residues_count": 18,
+    "keap1_interface_residues": [
+      "PRO105",
+      "VAL106",
+      "ALA109",
+      "MET110",
+      "THR112",
+      "GLY114",
+      "LEU115",
+      "ARG116",
+      "GLU117",
+      "SER124",
+      "ILE125",
+      "GLU126",
+      "ASN157",
+      "VAL160",
+      "MET161",
+      "TYR162",
+      "GLN163",
+      "GLU192",
+      "GLN193",
+      "ILE194",
+      "GLY195",
+      "CYS196"
+    ],
+    "cul3_interface_residues": [
+      "ASN49",
+      "GLY51",
+      "LEU52",
+      "SER53",
+      "PHE54",
+      "GLU55",
+      "LEU57",
+      "TYR58",
+      "ARG59",
+      "TYR62",
+      "LEU66",
+      "LYS68",
+      "MET118",
+      "ASP121",
+      "ILE122",
+      "MET124",
+      "TYR125",
+      "VAL129"
+    ],
+    "closest_10_contacts": [
+      {
+        "dist_A": 2.56,
+        "keap1_atom": "A:ILE194.O",
+        "cul3_atom": "B:TYR125.OH"
+      },
+      {
+        "dist_A": 2.78,
+        "keap1_atom": "A:ARG116.N",
+        "cul3_atom": "B:LEU52.O"
+      },
+      {
+        "dist_A": 2.81,
+        "keap1_atom": "A:GLU117.OE1",
+        "cul3_atom": "B:PHE54.N"
+      },
+      {
+        "dist_A": 2.88,
+        "keap1_atom": "A:MET161.O",
+        "cul3_atom": "B:TYR58.OH"
+      },
+      {
+        "dist_A": 2.91,
+        "keap1_atom": "A:LEU115.CB",
+        "cul3_atom": "B:LEU52.O"
+      },
+      {
+        "dist_A": 3.04,
+        "keap1_atom": "A:GLU126.N",
+        "cul3_atom": "B:GLU55.OE2"
+      },
+      {
+        "dist_A": 3.11,
+        "keap1_atom": "A:GLY195.O",
+        "cul3_atom": "B:VAL129.CG1"
+      },
+      {
+        "dist_A": 3.11,
+        "keap1_atom": "A:ASN157.OD1",
+        "cul3_atom": "B:TYR62.OH"
+      },
+      {
+        "dist_A": 3.23,
+        "keap1_atom": "A:ARG116.CB",
+        "cul3_atom": "B:LEU52.O"
+      },
+      {
+        "dist_A": 3.26,
+        "keap1_atom": "A:ALA109.CB",
+        "cul3_atom": "B:ASP121.OD2"
+      }
+    ],
+    "keap1_cys151_sensor": {
+      "present_in_structure": true,
+      "min_dist_to_cul3_A": 12.74,
+      "nearest_cul3_atom": "B:TYR62.OH"
+    }
+  },
+  "deliverable_paths": {
+    "report_md": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\BIOCHEM_QSAR_MMPA_REPORT_V2.md",
+    "summary_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\keap1_qsar_mmpa_summary.json",
+    "clinical_trials_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\keap1_nrf2_clinical_trials.json",
+    "opentargets_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\opentargets_keap1_nfe2l2.json",
+    "pdb_5nlb_cif": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\structures\\5NLB.cif",
+    "pdb_5nlb_interface_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\structures\\5NLB_interface_analysis.json",
+    "dataset_437_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_curated.csv",
+    "scaffold_split_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_scaffold_split.csv",
+    "ml_benchmark_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_ml_benchmark.csv",
+    "ml_metrics_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_ml_metrics.json",
+    "tukey_hsd_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_tukey_hsd.csv",
+    "mmpa_pairs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_mmpa_pairs.csv",
+    "sali_cliffs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_sali_cliffs.csv",
+    "stereoisomer_cliffs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_437_stereoisomer_cliffs.csv",
+    "prospective_analogs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\data\\keap1_prospective_analogs_full.csv",
+    "model_maxdata_joblib": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\models\\pActivity_maxdata_model.joblib",
+    "model_best_cv_joblib": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\models\\pActivity_best_cv_model.joblib",
+    "plot_qsar_parity_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_437_qsar_parity.png",
+    "plot_standardized_coefficients_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_437_standardized_coefficients.png",
+    "plot_mmpa_sali_landscape_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_437_mmpa_sali_landscape.png",
+    "plot_prospective_analogs_grid_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_prospective_analogs_grid.png",
+    "plot_mpo_pareto_vs_parents_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_prospective_mpo_pareto_radar.png",
+    "plot_mpo_pareto_prospective_only_png": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\biochem_qsar_mmpa\\plots\\keap1_prospective_only_mpo_radar.png"
+  }
+}

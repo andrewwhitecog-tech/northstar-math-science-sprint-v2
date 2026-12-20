@@ -1,0 +1,7 @@
+{
+  "status": "error",
+  "http_code": 404,
+  "message": "HTTP Error 404 while fetching https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL3562184.json",
+  "detail": "",
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

@@ -1,0 +1,11 @@
+Target,Feature_Set,Model,Validation_Protocol,N_Train,N_Test,N_Features,Train_CV_R2,Train_CV_RMSE,Train_CV_r,Test_R2,Test_RMSE,Test_MAE,Test_Pearson_r,Test_Spearman_rho
+pActivity,Morgan Circular FP,RidgeCV,Holdout_Split,949,237,659,0.632,0.808,0.795,0.545,0.752,0.589,0.753,0.725
+pActivity,Morgan Circular FP,SVR (RBF),Holdout_Split,949,237,659,0.631,0.809,0.795,0.469,0.813,0.626,0.697,0.614
+pActivity,Morgan Circular FP,ElasticNetCV,Holdout_Split,949,237,659,0.619,0.822,0.788,0.542,0.754,0.596,0.755,0.738
+pActivity,2D Descriptors,SVR (RBF),Holdout_Split,949,237,11,0.521,0.922,0.722,0.359,0.893,0.684,0.674,0.671
+pActivity,Morgan Circular FP,Random Forest,Holdout_Split,949,237,659,0.444,0.993,0.67,0.228,0.98,0.784,0.609,0.578
+pActivity,Morgan Circular FP,Gradient Boosting,Holdout_Split,949,237,659,0.433,1.002,0.691,0.205,0.994,0.835,0.626,0.614
+pActivity,2D Descriptors,Random Forest,Holdout_Split,949,237,11,0.419,1.015,0.65,0.273,0.951,0.749,0.648,0.635
+pActivity,2D Descriptors,Gradient Boosting,Holdout_Split,949,237,11,0.4,1.031,0.651,0.243,0.971,0.773,0.631,0.632
+pActivity,2D Descriptors,RidgeCV,Holdout_Split,949,237,11,0.295,1.118,0.543,-0.081,1.159,0.945,0.505,0.517
+pActivity,2D Descriptors,ElasticNetCV,Holdout_Split,949,237,11,0.258,1.147,0.512,-0.202,1.223,1.023,0.391,0.458

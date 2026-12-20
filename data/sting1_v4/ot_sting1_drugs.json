@@ -1,0 +1,48 @@
+{
+  "target": {
+    "id": "ENSG00000184584",
+    "approvedSymbol": "STING1",
+    "approvedName": "stimulator of interferon response cGAMP interactor 1",
+    "biotype": "protein_coding",
+    "drugAndClinicalCandidates": {
+      "count": 1,
+      "rows": [
+        {
+          "maxClinicalStage": "PHASE_2",
+          "drug": {
+            "id": "CHEMBL4297688",
+            "name": "ADU-S100",
+            "drugType": "Unknown",
+            "maximumClinicalStage": "PHASE_2"
+          },
+          "diseases": [
+            {
+              "disease": {
+                "id": "MONDO_0005627",
+                "name": "head and neck cancer"
+              }
+            },
+            {
+              "disease": {
+                "id": "MONDO_0010150",
+                "name": "head and neck squamous cell carcinoma"
+              }
+            },
+            {
+              "disease": null
+            },
+            {
+              "disease": null
+            },
+            {
+              "disease": {
+                "id": "MONDO_0005062",
+                "name": "lymphoma"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

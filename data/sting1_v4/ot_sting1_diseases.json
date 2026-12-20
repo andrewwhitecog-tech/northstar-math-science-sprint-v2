@@ -1,0 +1,403 @@
+{
+  "target": {
+    "id": "ENSG00000184584",
+    "approvedSymbol": "STING1",
+    "associatedDiseases": {
+      "count": 1263,
+      "rows": [
+        {
+          "disease": {
+            "id": "MONDO_0014405",
+            "name": "STING-associated vasculopathy with onset in infancy"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.90235571417556
+            },
+            {
+              "id": "uniprot_variants",
+              "score": 0.8274613634158176
+            },
+            {
+              "id": "uniprot_literature",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "europepmc",
+              "score": 0.6995065048223555
+            },
+            {
+              "id": "impc",
+              "score": 0.32171697809606986
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0100096",
+            "name": "COVID-19"
+          },
+          "datasourceScores": [
+            {
+              "id": "reactome",
+              "score": 0.7599134970145264
+            },
+            {
+              "id": "europepmc",
+              "score": 0.7459116031380383
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005502",
+            "name": "dengue disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "reactome",
+              "score": 0.7599134970145264
+            },
+            {
+              "id": "europepmc",
+              "score": 0.587929950233825
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005420",
+            "name": "hypothyroidism"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.7750299029258265
+            },
+            {
+              "id": "europepmc",
+              "score": 0.03647584785669726
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005091",
+            "name": "severe acute respiratory syndrome"
+          },
+          "datasourceScores": [
+            {
+              "id": "reactome",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "impc",
+              "score": 0.30037860709990194
+            },
+            {
+              "id": "europepmc",
+              "score": 0.026407838369584807
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0018827",
+            "name": "familial chilblain lupus"
+          },
+          "datasourceScores": [
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "europepmc",
+              "score": 0.06627718834189206
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "EFO_1001898",
+            "name": "mucositis"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.5461873911531999
+            },
+            {
+              "id": "europepmc",
+              "score": 0.015198269940290528
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "GO_0009314",
+            "name": "response to radiation"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.5461873911531999
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0003847",
+            "name": "hereditary disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.31610619272104573
+            },
+            {
+              "id": "europepmc",
+              "score": 0.04168857040174864
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0019751",
+            "name": "autoinflammatory syndrome"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.31284103010063574
+            },
+            {
+              "id": "europepmc",
+              "score": 0.10180207361959571
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0002898",
+            "name": "skin cancer"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.2593446932029089
+            },
+            {
+              "id": "europepmc",
+              "score": 0.34062587840867714
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005012",
+            "name": "cutaneous melanoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.2597587600901606
+            },
+            {
+              "id": "europepmc",
+              "score": 0.11519687231950064
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005580",
+            "name": "esophageal squamous cell carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.19943442637071265
+            },
+            {
+              "id": "europepmc",
+              "score": 0.8485220055300231
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005096",
+            "name": "squamous cell carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.18961804731683304
+            },
+            {
+              "id": "europepmc",
+              "score": 0.6266553316853289
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0010150",
+            "name": "head and neck squamous cell carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9341297912090518
+            },
+            {
+              "id": "clinical_precedence",
+              "score": 0.06079307976116211
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005070",
+            "name": "neoplasm"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9982225292449662
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0002531",
+            "name": "skin neoplasm"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.18230984309358936
+            },
+            {
+              "id": "europepmc",
+              "score": 0.3428051113405117
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004992",
+            "name": "cancer"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9899216221805048
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0015796",
+            "name": "acute lung injury"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.8998804585508254
+            },
+            {
+              "id": "impc",
+              "score": 0.3407452120613136
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "EFO_0000544",
+            "name": "infection"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9740965758382857
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005138",
+            "name": "lung carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.1569966960214452
+            },
+            {
+              "id": "europepmc",
+              "score": 0.7430848259063596
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0007256",
+            "name": "hepatocellular carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9592073922593917
+            },
+            {
+              "id": "eva",
+              "score": 0
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0007915",
+            "name": "systemic lupus erythematosus"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9588016007919782
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0024331",
+            "name": "colorectal carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.953560168150529
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005292",
+            "name": "colitis"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9456687258000486
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

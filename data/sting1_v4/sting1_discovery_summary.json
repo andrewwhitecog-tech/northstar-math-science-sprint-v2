@@ -1,0 +1,758 @@
+{
+  "schema_version": "northstar_sting1_discovery_v4",
+  "generated_utc": "2026-12-20T13:20:09Z",
+  "target": {
+    "gene_symbol": "STING1",
+    "legacy_symbol": "TMEM173",
+    "protein_name": "Stimulator of interferon genes protein",
+    "uniprot": "Q86WV6",
+    "ensembl_id": "ENSG00000184584",
+    "verified_chembl_target_id": "CHEMBL4523377",
+    "target_id_verification_note": "Prompt placeholder CHEMBL3562184 returned HTTP 404 in live ChEMBL_37; verified exact human Q86WV6 SINGLE PROTEIN target via target_components__accession=Q86WV6 is CHEMBL4523377 (7,489 total activities).",
+    "chembl_release": "ChEMBL_37 (2026-05-01)"
+  },
+  "curation": {
+    "raw_exact_records_fetched": 2422,
+    "curated_unique_compounds": 1186,
+    "unique_murcko_scaffolds": 385,
+    "standard_type_counts": {
+      "EC50": 646,
+      "IC50": 465,
+      "Kd": 75
+    },
+    "action_role_counts": {
+      "Agonist": 540,
+      "Binder": 424,
+      "Antagonist/Inhibitor": 222
+    },
+    "pActivity_min": 2.7126,
+    "pActivity_median": 5.8141,
+    "pActivity_max": 11.3949,
+    "pains_clean_count": 1166,
+    "brenk_clean_count": 358,
+    "nih_clean_count": 648,
+    "all_three_filters_clean_count": 338,
+    "pareto_front_count": 54,
+    "potency_apex_compound": {
+      "compound_id": "CHEMBL5187131",
+      "pActivity": 11.3949,
+      "activity_nM": 0.004,
+      "QED": 0.0533,
+      "MW": 916.02,
+      "action_role": "Agonist"
+    },
+    "featured_pareto_leads": [
+      {
+        "compound_id": "CHEMBL189963",
+        "chemotype_label": "Palbociclib (Repurposed Binder)",
+        "standard_type": "Kd",
+        "action_role": "Binder",
+        "pActivity": 8.2211,
+        "activity_nM": 6.01,
+        "QED": 0.5754,
+        "SA_Score": 2.87,
+        "cLogP": 2.966,
+        "MW": 447.54,
+        "TPSA": 105.04,
+        "CNS_MPO": 3.62,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "Pareto_Optimal": true,
+        "canonical_smiles": "CC(=O)c1c(C)c2cnc(Nc3ccc(N4CCNCC4)cn3)nc2n(C2CCCC2)c1=O"
+      },
+      {
+        "compound_id": "CHEMBL5402080",
+        "chemotype_label": "Indolyl-Urea Antagonist",
+        "standard_type": "IC50",
+        "action_role": "Antagonist/Inhibitor",
+        "pActivity": 7.9393,
+        "activity_nM": 11.5,
+        "QED": 0.6268,
+        "SA_Score": 1.915,
+        "cLogP": 4.774,
+        "MW": 299.76,
+        "TPSA": 56.92,
+        "CNS_MPO": 3.28,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "Pareto_Optimal": true,
+        "canonical_smiles": "Cc1ccc(NC(=O)Nc2c[nH]c3ccccc23)cc1Cl"
+      },
+      {
+        "compound_id": "CHEMBL6199528",
+        "chemotype_label": "Oral Anthranilic Agonist",
+        "standard_type": "EC50",
+        "action_role": "Agonist",
+        "pActivity": 6.4685,
+        "activity_nM": 340.0,
+        "QED": 0.7132,
+        "SA_Score": 3.036,
+        "cLogP": 2.534,
+        "MW": 371.3,
+        "TPSA": 110.0,
+        "CNS_MPO": 4.49,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "Pareto_Optimal": true,
+        "canonical_smiles": "C=Cc1cc(NC(=O)c2ccc(-n3cnc(F)c3)nn2)c(C(=O)O)cc1F"
+      },
+      {
+        "compound_id": "CHEMBL5995763",
+        "chemotype_label": "Cyclopropyl MSA-2 Agonist",
+        "standard_type": "EC50",
+        "action_role": "Agonist",
+        "pActivity": 6.153,
+        "activity_nM": 703.0,
+        "QED": 0.852,
+        "SA_Score": 3.367,
+        "cLogP": 3.576,
+        "MW": 355.21,
+        "TPSA": 63.6,
+        "CNS_MPO": 4.76,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "Pareto_Optimal": true,
+        "canonical_smiles": "COc1cc2sc(C(=O)[C@H]3C[C@H]3C(=O)O)cc2cc1Br"
+      }
+    ]
+  },
+  "qsar_ml": {
+    "split_method": "Bemis-Murcko balanced scaffold split (0% scaffold overlap)",
+    "n_train": 949,
+    "n_train_scaffolds": 307,
+    "n_test": 237,
+    "n_test_scaffolds": 78,
+    "winning_model": "Morgan Circular FP + RidgeCV",
+    "train_cv_r2": 0.632,
+    "train_cv_rmse": 0.808,
+    "train_cv_pearson_r": 0.7947,
+    "test_r2": 0.545,
+    "test_rmse": 0.752,
+    "test_pearson_r": 0.753,
+    "test_spearman_rho": 0.725,
+    "tukey_hsd_alpha": 0.05,
+    "tukey_tier_a_models": [
+      "Morgan Circular FP__RidgeCV",
+      "Morgan Circular FP__SVR (RBF)",
+      "Morgan Circular FP__ElasticNetCV"
+    ],
+    "full_benchmark": [
+      {
+        "feature_set": "Morgan Circular FP",
+        "model": "RidgeCV",
+        "train_cv_r2": 0.632,
+        "train_cv_rmse": 0.808,
+        "test_r2": 0.545,
+        "test_rmse": 0.752,
+        "test_spearman_rho": 0.725
+      },
+      {
+        "feature_set": "Morgan Circular FP",
+        "model": "SVR (RBF)",
+        "train_cv_r2": 0.631,
+        "train_cv_rmse": 0.809,
+        "test_r2": 0.469,
+        "test_rmse": 0.813,
+        "test_spearman_rho": 0.614
+      },
+      {
+        "feature_set": "Morgan Circular FP",
+        "model": "ElasticNetCV",
+        "train_cv_r2": 0.619,
+        "train_cv_rmse": 0.822,
+        "test_r2": 0.542,
+        "test_rmse": 0.754,
+        "test_spearman_rho": 0.738
+      },
+      {
+        "feature_set": "2D Descriptors",
+        "model": "SVR (RBF)",
+        "train_cv_r2": 0.521,
+        "train_cv_rmse": 0.922,
+        "test_r2": 0.359,
+        "test_rmse": 0.893,
+        "test_spearman_rho": 0.671
+      },
+      {
+        "feature_set": "Morgan Circular FP",
+        "model": "Random Forest",
+        "train_cv_r2": 0.444,
+        "train_cv_rmse": 0.993,
+        "test_r2": 0.228,
+        "test_rmse": 0.98,
+        "test_spearman_rho": 0.578
+      },
+      {
+        "feature_set": "Morgan Circular FP",
+        "model": "Gradient Boosting",
+        "train_cv_r2": 0.433,
+        "train_cv_rmse": 1.002,
+        "test_r2": 0.205,
+        "test_rmse": 0.994,
+        "test_spearman_rho": 0.614
+      },
+      {
+        "feature_set": "2D Descriptors",
+        "model": "Random Forest",
+        "train_cv_r2": 0.419,
+        "train_cv_rmse": 1.015,
+        "test_r2": 0.273,
+        "test_rmse": 0.951,
+        "test_spearman_rho": 0.635
+      },
+      {
+        "feature_set": "2D Descriptors",
+        "model": "Gradient Boosting",
+        "train_cv_r2": 0.4,
+        "train_cv_rmse": 1.031,
+        "test_r2": 0.243,
+        "test_rmse": 0.971,
+        "test_spearman_rho": 0.632
+      },
+      {
+        "feature_set": "2D Descriptors",
+        "model": "RidgeCV",
+        "train_cv_r2": 0.295,
+        "train_cv_rmse": 1.118,
+        "test_r2": -0.081,
+        "test_rmse": 1.159,
+        "test_spearman_rho": 0.517
+      },
+      {
+        "feature_set": "2D Descriptors",
+        "model": "ElasticNetCV",
+        "train_cv_r2": 0.258,
+        "train_cv_rmse": 1.147,
+        "test_r2": -0.202,
+        "test_rmse": 1.223,
+        "test_spearman_rho": 0.458
+      }
+    ],
+    "continuous_2d_standardized_beta": [
+      {
+        "feature": "cLogP",
+        "standardized_beta": 0.5062
+      },
+      {
+        "feature": "TPSA",
+        "standardized_beta": 0.4964
+      },
+      {
+        "feature": "HBD",
+        "standardized_beta": 0.4943
+      },
+      {
+        "feature": "Max_Ring_Size",
+        "standardized_beta": -0.4931
+      },
+      {
+        "feature": "Num_Rings",
+        "standardized_beta": 0.4384
+      },
+      {
+        "feature": "Num_Heavy_Atoms",
+        "standardized_beta": -0.3433
+      },
+      {
+        "feature": "HBA",
+        "standardized_beta": 0.2881
+      },
+      {
+        "feature": "MW",
+        "standardized_beta": 0.1805
+      },
+      {
+        "feature": "Num_Arom_Rings",
+        "standardized_beta": -0.1191
+      },
+      {
+        "feature": "Fsp3",
+        "standardized_beta": 0.0767
+      },
+      {
+        "feature": "RotB",
+        "standardized_beta": -0.0499
+      }
+    ]
+  },
+  "mmpa_and_sali": {
+    "hussain_rea_mmpa_pairs": 4235,
+    "sali_cliffs_count": 24131,
+    "max_sali": 167.72,
+    "max_delta_pActivity": 7.07,
+    "landmark_cliffs": [
+      {
+        "pair": "CHEMBL5783617 vs CHEMBL5751579",
+        "description": "Sulfamate-Phosphorothioate CDN backbone inversion + 2'-F epimer",
+        "tanimoto": 0.986,
+        "delta_pActivity": 2.3,
+        "fold_change": 199.5,
+        "sali": 167.72
+      },
+      {
+        "pair": "CHEMBL5817942 vs CHEMBL4543093",
+        "description": "2',3'-cGAMP vs 3',3'-cGAMP phosphorothioate linkage isomerism",
+        "tanimoto": 0.938,
+        "delta_pActivity": 4.29,
+        "fold_change": 19498.4,
+        "sali": 68.62
+      },
+      {
+        "pair": "CHEMBL5911979 vs CHEMBL6035148",
+        "description": "2'-Fluoro ribose epimer flip (arabino vs ribo CDN agonist)",
+        "tanimoto": 0.973,
+        "delta_pActivity": 1.74,
+        "fold_change": 55.0,
+        "sali": 64.31
+      },
+      {
+        "pair": "CHEMBL5187131 vs CHEMBL5412376",
+        "description": "Monomer to linked bivalent diABZI dimerization cliff",
+        "tanimoto": 0.731,
+        "delta_pActivity": 7.07,
+        "fold_change": 11748975.5,
+        "sali": 26.25
+      }
+    ],
+    "top_recurring_mmpa_transforms": [
+      {
+        "label": "4-Fluoroimidazole -> 3-Cyanopyrrole",
+        "n_pairs": 10,
+        "mean_delta_pActivity": -0.9816,
+        "std_delta_pActivity": 0.6212
+      },
+      {
+        "label": "Fluoro -> Ethynyl",
+        "n_pairs": 5,
+        "mean_delta_pActivity": 0.9422,
+        "std_delta_pActivity": 0.7672
+      },
+      {
+        "label": "2'-Amino -> 2'-Hydroxyl",
+        "n_pairs": 9,
+        "mean_delta_pActivity": -0.9248,
+        "std_delta_pActivity": 1.3434
+      },
+      {
+        "label": "Adenine -> Hypoxanthine Nucleobase",
+        "n_pairs": 24,
+        "mean_delta_pActivity": 0.7093,
+        "std_delta_pActivity": 1.2649
+      },
+      {
+        "label": "2'-Fluoro -> 2'-Hydroxyl",
+        "n_pairs": 47,
+        "mean_delta_pActivity": -0.601,
+        "std_delta_pActivity": 0.9974
+      },
+      {
+        "label": "Bis-2'-Fluoro -> Bis-2'-Hydroxyl",
+        "n_pairs": 7,
+        "mean_delta_pActivity": -0.4209,
+        "std_delta_pActivity": 0.5489
+      },
+      {
+        "label": "Hydroxyl -> Methoxy",
+        "n_pairs": 6,
+        "mean_delta_pActivity": 0.3718,
+        "std_delta_pActivity": 1.1231
+      },
+      {
+        "label": "Aryl Bromo -> Ethyl",
+        "n_pairs": 5,
+        "mean_delta_pActivity": -0.3558,
+        "std_delta_pActivity": 0.7068
+      },
+      {
+        "label": "Fluoro -> Cyano",
+        "n_pairs": 5,
+        "mean_delta_pActivity": -0.3436,
+        "std_delta_pActivity": 0.2175
+      },
+      {
+        "label": "Aryl Bromo -> Vinyl",
+        "n_pairs": 5,
+        "mean_delta_pActivity": -0.338,
+        "std_delta_pActivity": 0.5578
+      }
+    ]
+  },
+  "clinical_trials": {
+    "verified_sting1_trials": 32,
+    "excluded_false_positives": 197,
+    "highest_phase_breakdown": {
+      "PHASE1": 20,
+      "PHASE2": 8,
+      "PHASE3": 1,
+      "NA": 2,
+      "EARLY_PHASE1": 1
+    },
+    "status_breakdown": {
+      "TERMINATED": 13,
+      "COMPLETED": 13,
+      "WITHDRAWN": 2,
+      "UNKNOWN": 2,
+      "RECRUITING": 2
+    },
+    "top_sponsors": [
+      [
+        "ImmuneSensor Therapeutics Inc.",
+        4
+      ],
+      [
+        "Merck Sharp & Dohme LLC",
+        3
+      ],
+      [
+        "Chinook Therapeutics, Inc. (formerly Aduro)",
+        2
+      ],
+      [
+        "GlaxoSmithKline",
+        2
+      ],
+      [
+        "Eisai Inc.",
+        2
+      ],
+      [
+        "Takeda",
+        2
+      ],
+      [
+        "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd.",
+        2
+      ],
+      [
+        "Novartis Pharmaceuticals",
+        1
+      ]
+    ]
+  },
+  "opentargets": {
+    "ensembl_id": "ENSG00000184584",
+    "associated_diseases_total_count": 1263,
+    "top_associated_diseases": [
+      {
+        "disease_id": "MONDO_0014405",
+        "disease_name": "STING-associated vasculopathy with onset in infancy",
+        "overall_score": 0.743
+      },
+      {
+        "disease_id": "MONDO_0100096",
+        "disease_name": "COVID-19",
+        "overall_score": 0.4846
+      },
+      {
+        "disease_id": "MONDO_0005502",
+        "disease_name": "dengue disease",
+        "overall_score": 0.4798
+      },
+      {
+        "disease_id": "MONDO_0005420",
+        "disease_name": "hypothyroidism",
+        "overall_score": 0.4723
+      },
+      {
+        "disease_id": "MONDO_0005091",
+        "disease_name": "severe acute respiratory syndrome",
+        "overall_score": 0.3791
+      },
+      {
+        "disease_id": "MONDO_0018827",
+        "disease_name": "familial chilblain lupus",
+        "overall_score": 0.3716
+      },
+      {
+        "disease_id": "EFO_1001898",
+        "disease_name": "mucositis",
+        "overall_score": 0.3325
+      },
+      {
+        "disease_id": "GO_0009314",
+        "disease_name": "response to radiation",
+        "overall_score": 0.332
+      },
+      {
+        "disease_id": "MONDO_0003847",
+        "disease_name": "hereditary disease",
+        "overall_score": 0.1934
+      },
+      {
+        "disease_id": "MONDO_0019751",
+        "disease_name": "autoinflammatory syndrome",
+        "overall_score": 0.1933
+      }
+    ],
+    "small_molecule_positive_buckets": [
+      "Structure with Ligand",
+      "High-Quality Ligand"
+    ],
+    "protac_positive_buckets": [
+      "UniProt Ubiquitination",
+      "Database Ubiquitination",
+      "Small Molecule Binder"
+    ],
+    "other_clinical_positive_buckets": [
+      "Advanced Clinical"
+    ],
+    "safety_liabilities_count": 0,
+    "clinical_drugs_count": 1,
+    "clinical_drugs": [
+      "ADU-S100"
+    ]
+  },
+  "structural_biology": {
+    "primary_dimer_crystal": {
+      "pdb_id": "6DXL",
+      "resolution_A": 2.45,
+      "ligand": "HG4 (diABZI linked amidobenzimidazole agonist)",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "citation": "Ramanjulu et al., Nature 2018 (PMID 30405246)",
+      "conformation": "Open-lid active homodimer (Arg232/Arg238 lid loop disordered)",
+      "contacts_le_4A": 16,
+      "canonical_seven_pocket_profile": {
+        "162": {
+          "A": {
+            "present": true,
+            "residue": "SER162",
+            "min_heavy_dist_A": 2.922,
+            "closest_pair": "OG-N09",
+            "min_polar_dist_A": 2.922,
+            "closest_polar_pair": "OG-N09",
+            "direct_contact_le_4A": true
+          },
+          "B": {
+            "present": true,
+            "residue": "SER162",
+            "min_heavy_dist_A": 2.707,
+            "closest_pair": "OG-N60",
+            "min_polar_dist_A": 2.707,
+            "closest_polar_pair": "OG-N60",
+            "direct_contact_le_4A": true
+          }
+        },
+        "167": {
+          "A": {
+            "present": true,
+            "residue": "TYR167",
+            "min_heavy_dist_A": 3.506,
+            "closest_pair": "OH-N85",
+            "min_polar_dist_A": 3.506,
+            "closest_polar_pair": "OH-N85",
+            "direct_contact_le_4A": true
+          },
+          "B": {
+            "present": true,
+            "residue": "TYR167",
+            "min_heavy_dist_A": 3.486,
+            "closest_pair": "OH-N80",
+            "min_polar_dist_A": 3.486,
+            "closest_polar_pair": "OH-N80",
+            "direct_contact_le_4A": true
+          }
+        },
+        "232": {
+          "A": {
+            "present": false,
+            "note": "Unresolved/disordered in crystal"
+          },
+          "B": {
+            "present": false,
+            "note": "Unresolved/disordered in crystal"
+          }
+        },
+        "238": {
+          "A": {
+            "present": false,
+            "note": "Unresolved/disordered in crystal"
+          },
+          "B": {
+            "present": false,
+            "note": "Unresolved/disordered in crystal"
+          }
+        },
+        "260": {
+          "A": {
+            "present": true,
+            "residue": "GLU260",
+            "min_heavy_dist_A": 4.938,
+            "closest_pair": "OE2-N85",
+            "min_polar_dist_A": 4.938,
+            "closest_polar_pair": "OE2-N85",
+            "direct_contact_le_4A": false
+          },
+          "B": {
+            "present": true,
+            "residue": "GLU260",
+            "min_heavy_dist_A": 4.835,
+            "closest_pair": "OE1-N80",
+            "min_polar_dist_A": 4.835,
+            "closest_polar_pair": "OE1-N80",
+            "direct_contact_le_4A": false
+          }
+        },
+        "263": {
+          "A": {
+            "present": true,
+            "residue": "THR263",
+            "min_heavy_dist_A": 2.982,
+            "closest_pair": "OG1-O19",
+            "min_polar_dist_A": 2.982,
+            "closest_polar_pair": "OG1-O19",
+            "direct_contact_le_4A": true
+          },
+          "B": {
+            "present": true,
+            "residue": "THR263",
+            "min_heavy_dist_A": 3.277,
+            "closest_pair": "CB-O51",
+            "min_polar_dist_A": 4.686,
+            "closest_polar_pair": "N-O51",
+            "direct_contact_le_4A": true
+          }
+        },
+        "267": {
+          "A": {
+            "present": true,
+            "residue": "THR267",
+            "min_heavy_dist_A": 5.447,
+            "closest_pair": "OG1-C11",
+            "min_polar_dist_A": 6.323,
+            "closest_polar_pair": "OG1-N60",
+            "direct_contact_le_4A": false
+          },
+          "B": {
+            "present": true,
+            "residue": "THR267",
+            "min_heavy_dist_A": 4.747,
+            "closest_pair": "OG1-C01",
+            "min_polar_dist_A": 6.385,
+            "closest_polar_pair": "OG1-N09",
+            "direct_contact_le_4A": false
+          }
+        }
+      }
+    },
+    "oral_agonist_comparison_crystal": {
+      "pdb_id": "6UKM",
+      "resolution_A": 1.74,
+      "ligand": "QAD (MSA-2 oral benzothiophene agonist)",
+      "chains": [
+        "A"
+      ],
+      "citation": "Pan et al., Science 2020 (PMID 32820094)",
+      "conformation": "Closed-lid active dimer (direct Arg238 2.98 A salt bridge)",
+      "contacts_le_4A": 8,
+      "canonical_seven_pocket_profile": {
+        "162": {
+          "A": {
+            "present": true,
+            "residue": "SER162",
+            "min_heavy_dist_A": 2.998,
+            "closest_pair": "OG-C12",
+            "min_polar_dist_A": 3.017,
+            "closest_polar_pair": "OG-O3",
+            "direct_contact_le_4A": true
+          }
+        },
+        "167": {
+          "A": {
+            "present": true,
+            "residue": "TYR167",
+            "min_heavy_dist_A": 3.398,
+            "closest_pair": "CD1-C8",
+            "min_polar_dist_A": 4.925,
+            "closest_polar_pair": "OH-O",
+            "direct_contact_le_4A": true
+          }
+        },
+        "232": {
+          "A": {
+            "present": true,
+            "residue": "ARG232",
+            "min_heavy_dist_A": 5.046,
+            "closest_pair": "NH2-C13",
+            "min_polar_dist_A": 6.214,
+            "closest_polar_pair": "NH2-O4",
+            "direct_contact_le_4A": false
+          }
+        },
+        "238": {
+          "A": {
+            "present": true,
+            "residue": "ARG238",
+            "min_heavy_dist_A": 2.98,
+            "closest_pair": "NH2-O",
+            "min_polar_dist_A": 2.98,
+            "closest_polar_pair": "NH2-O",
+            "direct_contact_le_4A": true
+          }
+        },
+        "260": {
+          "A": {
+            "present": true,
+            "residue": "GLU260",
+            "min_heavy_dist_A": 4.745,
+            "closest_pair": "OE1-C9",
+            "min_polar_dist_A": 6.366,
+            "closest_polar_pair": "OE1-O",
+            "direct_contact_le_4A": false
+          }
+        },
+        "263": {
+          "A": {
+            "present": true,
+            "residue": "THR263",
+            "min_heavy_dist_A": 2.707,
+            "closest_pair": "OG1-O1",
+            "min_polar_dist_A": 2.707,
+            "closest_polar_pair": "OG1-O1",
+            "direct_contact_le_4A": true
+          }
+        },
+        "267": {
+          "A": {
+            "present": true,
+            "residue": "THR267",
+            "min_heavy_dist_A": 6.397,
+            "closest_pair": "OG1-C12",
+            "min_polar_dist_A": 7.439,
+            "closest_polar_pair": "OG1-O3",
+            "direct_contact_le_4A": false
+          }
+        }
+      }
+    }
+  },
+  "deliverables": {
+    "curated_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\data\\sting1_curated.csv",
+    "scaffold_split_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\ml\\sting1_scaffold_split.csv",
+    "qsar_benchmark_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\ml\\sting1_qsar_benchmark.csv",
+    "tukey_hsd_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\ml\\sting1_tukey_hsd.csv",
+    "mmpa_pairs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\ml\\sting1_mmpa_pairs.csv",
+    "sali_cliffs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\ml\\sting1_sali_cliffs.csv",
+    "clinical_trials_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\data\\sting1_clinical_trials.json",
+    "opentargets_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\data\\opentargets_sting1.json",
+    "crystal_analysis_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\structures\\sting1_crystal_analysis.json",
+    "copied_cifs": [
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\6DXL.cif",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\6UKM.cif"
+    ],
+    "editorial_plate_paths": [
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\figures\\sting1_discovery_sar_v4.png",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\sting1_discovery_sar_v4.png",
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\SHARE_PACK_V2\\figures\\sting1_discovery_sar_v4.png"
+    ],
+    "report_md": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\STING1_DISCOVERY_REPORT_V4.md",
+    "summary_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sting1_discovery\\sting1_discovery_summary.json"
+  },
+  "visual_qc_status": "PASSED_RULE_65_STRANGER_TEST (3600x2200 px Playwright 2x Retina; v2 fix resolved Panel A Q2/Tier-A badge collision & Max_Ring_Size negative bar label overlap; verified zero overlaps and zero raw SMARTS)"
+}

@@ -1,0 +1,12 @@
+Rank,Target,Linear_Model,Feature,Standardized_Beta,Direction
+1,pActivity,2D Descriptors__RidgeCV,cLogP,0.50621,Increases Potency (+)
+2,pActivity,2D Descriptors__RidgeCV,TPSA,0.49644,Increases Potency (+)
+3,pActivity,2D Descriptors__RidgeCV,HBD,0.49431,Increases Potency (+)
+4,pActivity,2D Descriptors__RidgeCV,Max_Ring_Size,-0.49312,Decreases Potency (-)
+5,pActivity,2D Descriptors__RidgeCV,Num_Rings,0.43836,Increases Potency (+)
+6,pActivity,2D Descriptors__RidgeCV,Num_Heavy_Atoms,-0.34328,Decreases Potency (-)
+7,pActivity,2D Descriptors__RidgeCV,HBA,0.28813,Increases Potency (+)
+8,pActivity,2D Descriptors__RidgeCV,MW,0.18048,Increases Potency (+)
+9,pActivity,2D Descriptors__RidgeCV,Num_Arom_Rings,-0.11908,Decreases Potency (-)
+10,pActivity,2D Descriptors__RidgeCV,Fsp3,0.0767,Increases Potency (+)
+11,pActivity,2D Descriptors__RidgeCV,RotB,-0.04994,Decreases Potency (-)

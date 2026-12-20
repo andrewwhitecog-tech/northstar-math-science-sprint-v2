@@ -1,0 +1,231 @@
+{
+  "split_strategy": "custom",
+  "test_r2": 0.545,
+  "held_out_test_r2": 0.545,
+  "r2_test": 0.545,
+  "held_out_test": {
+    "best_model": "Morgan Circular FP__RidgeCV",
+    "r2": 0.545,
+    "test_r2": 0.545,
+    "rmse": 0.752,
+    "mae": 0.589,
+    "spearman_rho": 0.725,
+    "spearman": 0.725,
+    "n_test": 237,
+    "dof": 235
+  },
+  "models": {
+    "Morgan Circular FP__RidgeCV": {
+      "feature_set": "Morgan Circular FP",
+      "model": "RidgeCV",
+      "train_cv_r2": 0.632,
+      "train_cv_rmse": 0.808,
+      "test_r2": 0.545,
+      "r2": 0.545,
+      "rmse": 0.752,
+      "mae": 0.589,
+      "spearman": 0.725,
+      "spearman_rho": 0.725
+    },
+    "Morgan Circular FP__SVR (RBF)": {
+      "feature_set": "Morgan Circular FP",
+      "model": "SVR (RBF)",
+      "train_cv_r2": 0.631,
+      "train_cv_rmse": 0.809,
+      "test_r2": 0.469,
+      "r2": 0.469,
+      "rmse": 0.813,
+      "mae": 0.626,
+      "spearman": 0.614,
+      "spearman_rho": 0.614
+    },
+    "Morgan Circular FP__ElasticNetCV": {
+      "feature_set": "Morgan Circular FP",
+      "model": "ElasticNetCV",
+      "train_cv_r2": 0.619,
+      "train_cv_rmse": 0.822,
+      "test_r2": 0.542,
+      "r2": 0.542,
+      "rmse": 0.754,
+      "mae": 0.596,
+      "spearman": 0.738,
+      "spearman_rho": 0.738
+    },
+    "2D Descriptors__SVR (RBF)": {
+      "feature_set": "2D Descriptors",
+      "model": "SVR (RBF)",
+      "train_cv_r2": 0.521,
+      "train_cv_rmse": 0.922,
+      "test_r2": 0.359,
+      "r2": 0.359,
+      "rmse": 0.893,
+      "mae": 0.684,
+      "spearman": 0.671,
+      "spearman_rho": 0.671
+    },
+    "Morgan Circular FP__Random Forest": {
+      "feature_set": "Morgan Circular FP",
+      "model": "Random Forest",
+      "train_cv_r2": 0.444,
+      "train_cv_rmse": 0.993,
+      "test_r2": 0.228,
+      "r2": 0.228,
+      "rmse": 0.98,
+      "mae": 0.784,
+      "spearman": 0.578,
+      "spearman_rho": 0.578
+    },
+    "Morgan Circular FP__Gradient Boosting": {
+      "feature_set": "Morgan Circular FP",
+      "model": "Gradient Boosting",
+      "train_cv_r2": 0.433,
+      "train_cv_rmse": 1.002,
+      "test_r2": 0.205,
+      "r2": 0.205,
+      "rmse": 0.994,
+      "mae": 0.835,
+      "spearman": 0.614,
+      "spearman_rho": 0.614
+    },
+    "2D Descriptors__Random Forest": {
+      "feature_set": "2D Descriptors",
+      "model": "Random Forest",
+      "train_cv_r2": 0.419,
+      "train_cv_rmse": 1.015,
+      "test_r2": 0.273,
+      "r2": 0.273,
+      "rmse": 0.951,
+      "mae": 0.749,
+      "spearman": 0.635,
+      "spearman_rho": 0.635
+    },
+    "2D Descriptors__Gradient Boosting": {
+      "feature_set": "2D Descriptors",
+      "model": "Gradient Boosting",
+      "train_cv_r2": 0.4,
+      "train_cv_rmse": 1.031,
+      "test_r2": 0.243,
+      "r2": 0.243,
+      "rmse": 0.971,
+      "mae": 0.773,
+      "spearman": 0.632,
+      "spearman_rho": 0.632
+    },
+    "2D Descriptors__RidgeCV": {
+      "feature_set": "2D Descriptors",
+      "model": "RidgeCV",
+      "train_cv_r2": 0.295,
+      "train_cv_rmse": 1.118,
+      "test_r2": -0.081,
+      "r2": -0.081,
+      "rmse": 1.159,
+      "mae": 0.945,
+      "spearman": 0.517,
+      "spearman_rho": 0.517
+    },
+    "2D Descriptors__ElasticNetCV": {
+      "feature_set": "2D Descriptors",
+      "model": "ElasticNetCV",
+      "train_cv_r2": 0.258,
+      "train_cv_rmse": 1.147,
+      "test_r2": -0.202,
+      "r2": -0.202,
+      "rmse": 1.223,
+      "mae": 1.023,
+      "spearman": 0.458,
+      "spearman_rho": 0.458
+    }
+  },
+  "standardized_feature_coefficients": {
+    "pActivity": [
+      {
+        "Rank": 1,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "cLogP",
+        "Standardized_Beta": 0.50621,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 2,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "TPSA",
+        "Standardized_Beta": 0.49644,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 3,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBD",
+        "Standardized_Beta": 0.49431,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 4,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Max_Ring_Size",
+        "Standardized_Beta": -0.49312,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 5,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Rings",
+        "Standardized_Beta": 0.43836,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 6,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Heavy_Atoms",
+        "Standardized_Beta": -0.34328,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 7,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBA",
+        "Standardized_Beta": 0.28813,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 8,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "MW",
+        "Standardized_Beta": 0.18048,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 9,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Arom_Rings",
+        "Standardized_Beta": -0.11908,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 10,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Fsp3",
+        "Standardized_Beta": 0.0767,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 11,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "RotB",
+        "Standardized_Beta": -0.04994,
+        "Direction": "Decreases Potency (-)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "source": "Open Targets Platform v4 GraphQL API (https://api.platform.opentargets.org/api/v4/graphql)",
+  "ensembl_id": "ENSG00000184584",
+  "approved_symbol": "STING1",
+  "approved_name": "stimulator of interferon response cGAMP interactor 1",
+  "biotype": "protein_coding",
+  "associated_diseases_total_count": 1263,
+  "top_associated_diseases": [
+    {
+      "disease_id": "MONDO_0014405",
+      "disease_name": "STING-associated vasculopathy with onset in infancy",
+      "overall_score": 0.743
+    },
+    {
+      "disease_id": "MONDO_0100096",
+      "disease_name": "COVID-19",
+      "overall_score": 0.4846
+    },
+    {
+      "disease_id": "MONDO_0005502",
+      "disease_name": "dengue disease",
+      "overall_score": 0.4798
+    },
+    {
+      "disease_id": "MONDO_0005420",
+      "disease_name": "hypothyroidism",
+      "overall_score": 0.4723
+    },
+    {
+      "disease_id": "MONDO_0005091",
+      "disease_name": "severe acute respiratory syndrome",
+      "overall_score": 0.3791
+    },
+    {
+      "disease_id": "MONDO_0018827",
+      "disease_name": "familial chilblain lupus",
+      "overall_score": 0.3716
+    },
+    {
+      "disease_id": "EFO_1001898",
+      "disease_name": "mucositis",
+      "overall_score": 0.3325
+    },
+    {
+      "disease_id": "GO_0009314",
+      "disease_name": "response to radiation",
+      "overall_score": 0.332
+    },
+    {
+      "disease_id": "MONDO_0003847",
+      "disease_name": "hereditary disease",
+      "overall_score": 0.1934
+    },
+    {
+      "disease_id": "MONDO_0019751",
+      "disease_name": "autoinflammatory syndrome",
+      "overall_score": 0.1933
+    },
+    {
+      "disease_id": "MONDO_0002898",
+      "disease_name": "skin cancer",
+      "overall_score": 0.168
+    },
+    {
+      "disease_id": "MONDO_0005012",
+      "disease_name": "cutaneous melanoma",
+      "overall_score": 0.1614
+    },
+    {
+      "disease_id": "MONDO_0005580",
+      "disease_name": "esophageal squamous cell carcinoma",
+      "overall_score": 0.147
+    },
+    {
+      "disease_id": "MONDO_0005096",
+      "disease_name": "squamous cell carcinoma",
+      "overall_score": 0.1343
+    },
+    {
+      "disease_id": "MONDO_0010150",
+      "disease_name": "head and neck squamous cell carcinoma",
+      "overall_score": 0.1228
+    },
+    {
+      "disease_id": "MONDO_0005070",
+      "disease_name": "neoplasm",
+      "overall_score": 0.1214
+    },
+    {
+      "disease_id": "MONDO_0002531",
+      "disease_name": "skin neoplasm",
+      "overall_score": 0.1213
+    },
+    {
+      "disease_id": "MONDO_0004992",
+      "disease_name": "cancer",
+      "overall_score": 0.1204
+    },
+    {
+      "disease_id": "MONDO_0015796",
+      "disease_name": "acute lung injury",
+      "overall_score": 0.1198
+    },
+    {
+      "disease_id": "EFO_0000544",
+      "disease_name": "infection",
+      "overall_score": 0.1184
+    },
+    {
+      "disease_id": "MONDO_0005138",
+      "disease_name": "lung carcinoma",
+      "overall_score": 0.118
+    },
+    {
+      "disease_id": "MONDO_0007256",
+      "disease_name": "hepatocellular carcinoma",
+      "overall_score": 0.1166
+    },
+    {
+      "disease_id": "MONDO_0007915",
+      "disease_name": "systemic lupus erythematosus",
+      "overall_score": 0.1166
+    },
+    {
+      "disease_id": "MONDO_0024331",
+      "disease_name": "colorectal carcinoma",
+      "overall_score": 0.1159
+    },
+    {
+      "disease_id": "MONDO_0005292",
+      "disease_name": "colitis",
+      "overall_score": 0.115
+    }
+  ],
+  "tractability_by_modality": {
+    "SM": {
+      "Approved Drug": false,
+      "Advanced Clinical": false,
+      "Phase 1 Clinical": false,
+      "Structure with Ligand": true,
+      "High-Quality Ligand": true,
+      "High-Quality Pocket": false,
+      "Med-Quality Pocket": false,
+      "Druggable Family": false
+    },
+    "AB": {
+      "Approved Drug": false,
+      "Advanced Clinical": false,
+      "Phase 1 Clinical": false,
+      "UniProt loc high conf": false,
+      "GO CC high conf": true,
+      "UniProt loc med conf": true,
+      "UniProt SigP or TMHMM": true,
+      "GO CC med conf": false,
+      "Human Protein Atlas loc": false
+    },
+    "PR": {
+      "Approved Drug": false,
+      "Advanced Clinical": false,
+      "Phase 1 Clinical": false,
+      "Literature": false,
+      "UniProt Ubiquitination": true,
+      "Database Ubiquitination": true,
+      "Half-life Data": false,
+      "Small Molecule Binder": true
+    },
+    "OC": {
+      "Approved Drug": false,
+      "Advanced Clinical": true,
+      "Phase 1 Clinical": false
+    }
+  },
+  "small_molecule_positive_buckets": [
+    "Structure with Ligand",
+    "High-Quality Ligand"
+  ],
+  "protac_positive_buckets": [
+    "UniProt Ubiquitination",
+    "Database Ubiquitination",
+    "Small Molecule Binder"
+  ],
+  "other_clinical_positive_buckets": [
+    "Advanced Clinical"
+  ],
+  "safety_liabilities_count": 0,
+  "safety_liabilities": [],
+  "genetic_constraint": [
+    {
+      "constraintType": "syn",
+      "exp": 208.57000732421875,
+      "obs": 200,
+      "score": 0.3540799915790558,
+      "oe": 0.9589099884033203
+    },
+    {
+      "constraintType": "mis",
+      "exp": 483.70001220703125,
+      "obs": 371,
+      "score": 2.1854000091552734,
+      "oe": 0.767009973526001
+    },
+    {
+      "constraintType": "lof",
+      "exp": 31.63599967956543,
+      "obs": 19,
+      "score": 0.000275419995887205,
+      "oe": 0.6005899906158447
+    }
+  ],
+  "clinical_drugs_count": 1,
+  "clinical_drugs": [
+    {
+      "maxClinicalStage": "PHASE_2",
+      "drug": {
+        "id": "CHEMBL4297688",
+        "name": "ADU-S100",
+        "drugType": "Unknown",
+        "maximumClinicalStage": "PHASE_2"
+      },
+      "diseases": [
+        {
+          "disease": {
+            "id": "MONDO_0005627",
+            "name": "head and neck cancer"
+          }
+        },
+        {
+          "disease": {
+            "id": "MONDO_0010150",
+            "name": "head and neck squamous cell carcinoma"
+          }
+        },
+        {
+          "disease": null
+        },
+        {
+          "disease": null
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005062",
+            "name": "lymphoma"
+          }
+        }
+      ]
+    }
+  ]
+}

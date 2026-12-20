@@ -1,0 +1,735 @@
+{
+  "primary_dimer_crystal": {
+    "pdb_id": "6DXL",
+    "title": "Linked amidobenzimidazole STING agonist",
+    "method": "X-RAY DIFFRACTION",
+    "resolution_A": 2.45,
+    "citation": {
+      "title": "Design of amidobenzimidazole STING receptor agonists with systemic activity.",
+      "rcsb_journal_abbrev": "Nature",
+      "year": 2018,
+      "pdbx_database_id_PubMed": 30405246
+    },
+    "space_group": "P 1 21 1",
+    "unit_cell": {
+      "angle_alpha": 90.0,
+      "angle_beta": 96.08,
+      "angle_gamma": 90.0,
+      "length_a": 60.14,
+      "length_b": 73.034,
+      "length_c": 60.275
+    },
+    "deposited_chains": [
+      "A",
+      "B"
+    ],
+    "chain_ranges": {
+      "A": {
+        "min_res": 153,
+        "max_res": 343,
+        "n_residues": 177
+      },
+      "B": {
+        "min_res": 153,
+        "max_res": 343,
+        "n_residues": 179
+      }
+    },
+    "ligand_comp_id": "HG4",
+    "ligand_heavy_atoms": 50,
+    "ligand_chain_instances": [
+      [
+        "A",
+        "401"
+      ]
+    ],
+    "n_contacts_le_4_0A": 16,
+    "n_contacts_le_4_5A": 18,
+    "ligand_polar_waters_le_3_5A": 0,
+    "key_canonical_pocket_contacts": [
+      {
+        "chain": "A",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.922,
+        "closest_pair": "OG-N09",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 2.922,
+        "closest_polar_pair": "OG-N09",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.506,
+        "closest_pair": "OH-N85",
+        "n_heavy_contacts_le_4A": 4,
+        "min_polar_dist_A": 3.506,
+        "closest_polar_pair": "OH-N85",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR240",
+        "res_num": 240,
+        "min_heavy_dist_A": 3.842,
+        "closest_pair": "CA-N85",
+        "n_heavy_contacts_le_4A": 4,
+        "min_polar_dist_A": 4.786,
+        "closest_polar_pair": "N-O88",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 2.982,
+        "closest_pair": "OG1-O19",
+        "n_heavy_contacts_le_4A": 3,
+        "min_polar_dist_A": 2.982,
+        "closest_polar_pair": "OG1-O19",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "PRO264",
+        "res_num": 264,
+        "min_heavy_dist_A": 3.652,
+        "closest_pair": "CG-C15",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 5.547,
+        "closest_polar_pair": "N-O19",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "B",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.707,
+        "closest_pair": "OG-N60",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 2.707,
+        "closest_polar_pair": "OG-N60",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "B",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.486,
+        "closest_pair": "OH-N80",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 3.486,
+        "closest_polar_pair": "OH-N80",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "B",
+        "residue": "TYR240",
+        "res_num": 240,
+        "min_heavy_dist_A": 3.539,
+        "closest_pair": "CD1-C74",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 5.392,
+        "closest_polar_pair": "N-O83",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "B",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 3.277,
+        "closest_pair": "CB-O51",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 4.686,
+        "closest_polar_pair": "N-O51",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "B",
+        "residue": "PRO264",
+        "res_num": 264,
+        "min_heavy_dist_A": 4.011,
+        "closest_pair": "CG-C53",
+        "n_heavy_contacts_le_4A": 0,
+        "min_polar_dist_A": 5.263,
+        "closest_polar_pair": "N-O51",
+        "interaction_type": "Hydrophobic / vdW"
+      }
+    ],
+    "all_contacts_le_4_0A": [
+      {
+        "chain": "B",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.707,
+        "closest_pair": "OG-N60",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 2.707,
+        "closest_polar_pair": "OG-N60",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "SER241",
+        "res_num": 241,
+        "min_heavy_dist_A": 2.906,
+        "closest_pair": "O-N85",
+        "n_heavy_contacts_le_4A": 9,
+        "min_polar_dist_A": 2.906,
+        "closest_polar_pair": "O-N85",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.922,
+        "closest_pair": "OG-N09",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 2.922,
+        "closest_polar_pair": "OG-N09",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 2.982,
+        "closest_pair": "OG1-O19",
+        "n_heavy_contacts_le_4A": 3,
+        "min_polar_dist_A": 2.982,
+        "closest_polar_pair": "OG1-O19",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "B",
+        "residue": "SER241",
+        "res_num": 241,
+        "min_heavy_dist_A": 3.049,
+        "closest_pair": "O-N80",
+        "n_heavy_contacts_le_4A": 6,
+        "min_polar_dist_A": 3.049,
+        "closest_polar_pair": "O-N80",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "B",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 3.277,
+        "closest_pair": "CB-O51",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 4.686,
+        "closest_polar_pair": "N-O51",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "B",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.486,
+        "closest_pair": "OH-N80",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 3.486,
+        "closest_polar_pair": "OH-N80",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.506,
+        "closest_pair": "OH-N85",
+        "n_heavy_contacts_le_4A": 4,
+        "min_polar_dist_A": 3.506,
+        "closest_polar_pair": "OH-N85",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "B",
+        "residue": "TYR240",
+        "res_num": 240,
+        "min_heavy_dist_A": 3.539,
+        "closest_pair": "CD1-C74",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 5.392,
+        "closest_polar_pair": "N-O83",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR163",
+        "res_num": 163,
+        "min_heavy_dist_A": 3.649,
+        "closest_pair": "CE1-O19",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 4.036,
+        "closest_polar_pair": "N-N09",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "B",
+        "residue": "TYR163",
+        "res_num": 163,
+        "min_heavy_dist_A": 3.65,
+        "closest_pair": "CD1-O51",
+        "n_heavy_contacts_le_4A": 3,
+        "min_polar_dist_A": 3.777,
+        "closest_polar_pair": "N-N60",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "PRO264",
+        "res_num": 264,
+        "min_heavy_dist_A": 3.652,
+        "closest_pair": "CG-C15",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 5.547,
+        "closest_polar_pair": "N-O19",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "B",
+        "residue": "LEU159",
+        "res_num": 159,
+        "min_heavy_dist_A": 3.715,
+        "closest_pair": "CD2-C56",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 4.892,
+        "closest_polar_pair": "O-N60",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "A",
+        "residue": "LEU159",
+        "res_num": 159,
+        "min_heavy_dist_A": 3.81,
+        "closest_pair": "CD2-C11",
+        "n_heavy_contacts_le_4A": 2,
+        "min_polar_dist_A": 5.193,
+        "closest_polar_pair": "O-N09",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR240",
+        "res_num": 240,
+        "min_heavy_dist_A": 3.842,
+        "closest_pair": "CA-N85",
+        "n_heavy_contacts_le_4A": 4,
+        "min_polar_dist_A": 4.786,
+        "closest_polar_pair": "N-O88",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "GLY166",
+        "res_num": 166,
+        "min_heavy_dist_A": 3.856,
+        "closest_pair": "CA-C01",
+        "n_heavy_contacts_le_4A": 1,
+        "min_polar_dist_A": 5.533,
+        "closest_polar_pair": "O-N08",
+        "interaction_type": "Hydrophobic / vdW"
+      }
+    ],
+    "canonical_seven_pocket_profile": {
+      "162": {
+        "A": {
+          "present": true,
+          "residue": "SER162",
+          "min_heavy_dist_A": 2.922,
+          "closest_pair": "OG-N09",
+          "min_polar_dist_A": 2.922,
+          "closest_polar_pair": "OG-N09",
+          "direct_contact_le_4A": true
+        },
+        "B": {
+          "present": true,
+          "residue": "SER162",
+          "min_heavy_dist_A": 2.707,
+          "closest_pair": "OG-N60",
+          "min_polar_dist_A": 2.707,
+          "closest_polar_pair": "OG-N60",
+          "direct_contact_le_4A": true
+        }
+      },
+      "167": {
+        "A": {
+          "present": true,
+          "residue": "TYR167",
+          "min_heavy_dist_A": 3.506,
+          "closest_pair": "OH-N85",
+          "min_polar_dist_A": 3.506,
+          "closest_polar_pair": "OH-N85",
+          "direct_contact_le_4A": true
+        },
+        "B": {
+          "present": true,
+          "residue": "TYR167",
+          "min_heavy_dist_A": 3.486,
+          "closest_pair": "OH-N80",
+          "min_polar_dist_A": 3.486,
+          "closest_polar_pair": "OH-N80",
+          "direct_contact_le_4A": true
+        }
+      },
+      "232": {
+        "A": {
+          "present": false,
+          "note": "Unresolved/disordered in crystal"
+        },
+        "B": {
+          "present": false,
+          "note": "Unresolved/disordered in crystal"
+        }
+      },
+      "238": {
+        "A": {
+          "present": false,
+          "note": "Unresolved/disordered in crystal"
+        },
+        "B": {
+          "present": false,
+          "note": "Unresolved/disordered in crystal"
+        }
+      },
+      "260": {
+        "A": {
+          "present": true,
+          "residue": "GLU260",
+          "min_heavy_dist_A": 4.938,
+          "closest_pair": "OE2-N85",
+          "min_polar_dist_A": 4.938,
+          "closest_polar_pair": "OE2-N85",
+          "direct_contact_le_4A": false
+        },
+        "B": {
+          "present": true,
+          "residue": "GLU260",
+          "min_heavy_dist_A": 4.835,
+          "closest_pair": "OE1-N80",
+          "min_polar_dist_A": 4.835,
+          "closest_polar_pair": "OE1-N80",
+          "direct_contact_le_4A": false
+        }
+      },
+      "263": {
+        "A": {
+          "present": true,
+          "residue": "THR263",
+          "min_heavy_dist_A": 2.982,
+          "closest_pair": "OG1-O19",
+          "min_polar_dist_A": 2.982,
+          "closest_polar_pair": "OG1-O19",
+          "direct_contact_le_4A": true
+        },
+        "B": {
+          "present": true,
+          "residue": "THR263",
+          "min_heavy_dist_A": 3.277,
+          "closest_pair": "CB-O51",
+          "min_polar_dist_A": 4.686,
+          "closest_polar_pair": "N-O51",
+          "direct_contact_le_4A": true
+        }
+      },
+      "267": {
+        "A": {
+          "present": true,
+          "residue": "THR267",
+          "min_heavy_dist_A": 5.447,
+          "closest_pair": "OG1-C11",
+          "min_polar_dist_A": 6.323,
+          "closest_polar_pair": "OG1-N60",
+          "direct_contact_le_4A": false
+        },
+        "B": {
+          "present": true,
+          "residue": "THR267",
+          "min_heavy_dist_A": 4.747,
+          "closest_pair": "OG1-C01",
+          "min_polar_dist_A": 6.385,
+          "closest_polar_pair": "OG1-N09",
+          "direct_contact_le_4A": false
+        }
+      }
+    }
+  },
+  "oral_agonist_comparison_crystal": {
+    "pdb_id": "6UKM",
+    "title": "STING C-terminal Domain Complexed with Non-cyclic Dinucleotide Compound MSA-2",
+    "method": "X-RAY DIFFRACTION",
+    "resolution_A": 1.74,
+    "citation": {
+      "title": "An orally available non-nucleotide STING agonist with antitumor activity.",
+      "rcsb_journal_abbrev": "Science",
+      "year": 2020,
+      "pdbx_database_id_PubMed": 32820094
+    },
+    "space_group": "C 1 2 1",
+    "unit_cell": {
+      "angle_alpha": 90.0,
+      "angle_beta": 103.73,
+      "angle_gamma": 90.0,
+      "length_a": 98.61,
+      "length_b": 61.15,
+      "length_c": 36.2
+    },
+    "deposited_chains": [
+      "A"
+    ],
+    "chain_ranges": {
+      "A": {
+        "min_res": 154,
+        "max_res": 336,
+        "n_residues": 176
+      }
+    },
+    "ligand_comp_id": "QAD",
+    "ligand_heavy_atoms": 20,
+    "ligand_chain_instances": [
+      [
+        "A",
+        "401"
+      ]
+    ],
+    "n_contacts_le_4_0A": 8,
+    "n_contacts_le_4_5A": 8,
+    "ligand_polar_waters_le_3_5A": 3,
+    "key_canonical_pocket_contacts": [
+      {
+        "chain": "A",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.998,
+        "closest_pair": "OG-C12",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 3.017,
+        "closest_polar_pair": "OG-O3",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.398,
+        "closest_pair": "CD1-C8",
+        "n_heavy_contacts_le_4A": 17,
+        "min_polar_dist_A": 4.925,
+        "closest_polar_pair": "OH-O",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "ARG238",
+        "res_num": 238,
+        "min_heavy_dist_A": 2.98,
+        "closest_pair": "NH2-O",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 2.98,
+        "closest_polar_pair": "NH2-O",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 2.707,
+        "closest_pair": "OG1-O1",
+        "n_heavy_contacts_le_4A": 6,
+        "min_polar_dist_A": 2.707,
+        "closest_polar_pair": "OG1-O1",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "PRO264",
+        "res_num": 264,
+        "min_heavy_dist_A": 3.682,
+        "closest_pair": "CG-C12",
+        "n_heavy_contacts_le_4A": 1,
+        "min_polar_dist_A": 6.024,
+        "closest_polar_pair": "N-O1",
+        "interaction_type": "Hydrophobic / vdW"
+      }
+    ],
+    "all_contacts_le_4_0A": [
+      {
+        "chain": "A",
+        "residue": "THR263",
+        "res_num": 263,
+        "min_heavy_dist_A": 2.707,
+        "closest_pair": "OG1-O1",
+        "n_heavy_contacts_le_4A": 6,
+        "min_polar_dist_A": 2.707,
+        "closest_polar_pair": "OG1-O1",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "ARG238",
+        "res_num": 238,
+        "min_heavy_dist_A": 2.98,
+        "closest_pair": "NH2-O",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 2.98,
+        "closest_polar_pair": "NH2-O",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "SER162",
+        "res_num": 162,
+        "min_heavy_dist_A": 2.998,
+        "closest_pair": "OG-C12",
+        "n_heavy_contacts_le_4A": 12,
+        "min_polar_dist_A": 3.017,
+        "closest_polar_pair": "OG-O3",
+        "interaction_type": "H-bond / Salt Bridge"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR167",
+        "res_num": 167,
+        "min_heavy_dist_A": 3.398,
+        "closest_pair": "CD1-C8",
+        "n_heavy_contacts_le_4A": 17,
+        "min_polar_dist_A": 4.925,
+        "closest_polar_pair": "OH-O",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "TYR163",
+        "res_num": 163,
+        "min_heavy_dist_A": 3.624,
+        "closest_pair": "N-O3",
+        "n_heavy_contacts_le_4A": 5,
+        "min_polar_dist_A": 3.624,
+        "closest_polar_pair": "N-O3",
+        "interaction_type": "Pi-Stacking / Aromatic"
+      },
+      {
+        "chain": "A",
+        "residue": "PRO264",
+        "res_num": 264,
+        "min_heavy_dist_A": 3.682,
+        "closest_pair": "CG-C12",
+        "n_heavy_contacts_le_4A": 1,
+        "min_polar_dist_A": 6.024,
+        "closest_polar_pair": "N-O1",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "A",
+        "residue": "LEU159",
+        "res_num": 159,
+        "min_heavy_dist_A": 3.693,
+        "closest_pair": "O-C12",
+        "n_heavy_contacts_le_4A": 1,
+        "min_polar_dist_A": 4.481,
+        "closest_polar_pair": "O-O3",
+        "interaction_type": "Hydrophobic / vdW"
+      },
+      {
+        "chain": "A",
+        "residue": "GLY166",
+        "res_num": 166,
+        "min_heavy_dist_A": 3.765,
+        "closest_pair": "O-C5",
+        "n_heavy_contacts_le_4A": 4,
+        "min_polar_dist_A": 3.819,
+        "closest_polar_pair": "O-S",
+        "interaction_type": "Hydrophobic / vdW"
+      }
+    ],
+    "canonical_seven_pocket_profile": {
+      "162": {
+        "A": {
+          "present": true,
+          "residue": "SER162",
+          "min_heavy_dist_A": 2.998,
+          "closest_pair": "OG-C12",
+          "min_polar_dist_A": 3.017,
+          "closest_polar_pair": "OG-O3",
+          "direct_contact_le_4A": true
+        }
+      },
+      "167": {
+        "A": {
+          "present": true,
+          "residue": "TYR167",
+          "min_heavy_dist_A": 3.398,
+          "closest_pair": "CD1-C8",
+          "min_polar_dist_A": 4.925,
+          "closest_polar_pair": "OH-O",
+          "direct_contact_le_4A": true
+        }
+      },
+      "232": {
+        "A": {
+          "present": true,
+          "residue": "ARG232",
+          "min_heavy_dist_A": 5.046,
+          "closest_pair": "NH2-C13",
+          "min_polar_dist_A": 6.214,
+          "closest_polar_pair": "NH2-O4",
+          "direct_contact_le_4A": false
+        }
+      },
+      "238": {
+        "A": {
+          "present": true,
+          "residue": "ARG238",
+          "min_heavy_dist_A": 2.98,
+          "closest_pair": "NH2-O",
+          "min_polar_dist_A": 2.98,
+          "closest_polar_pair": "NH2-O",
+          "direct_contact_le_4A": true
+        }
+      },
+      "260": {
+        "A": {
+          "present": true,
+          "residue": "GLU260",
+          "min_heavy_dist_A": 4.745,
+          "closest_pair": "OE1-C9",
+          "min_polar_dist_A": 6.366,
+          "closest_polar_pair": "OE1-O",
+          "direct_contact_le_4A": false
+        }
+      },
+      "263": {
+        "A": {
+          "present": true,
+          "residue": "THR263",
+          "min_heavy_dist_A": 2.707,
+          "closest_pair": "OG1-O1",
+          "min_polar_dist_A": 2.707,
+          "closest_polar_pair": "OG1-O1",
+          "direct_contact_le_4A": true
+        }
+      },
+      "267": {
+        "A": {
+          "present": true,
+          "residue": "THR267",
+          "min_heavy_dist_A": 6.397,
+          "closest_pair": "OG1-C12",
+          "min_polar_dist_A": 7.439,
+          "closest_polar_pair": "OG1-O3",
+          "direct_contact_le_4A": false
+        }
+      }
+    }
+  },
+  "copied_to_artifact_structures": [
+    "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\6DXL.cif",
+    "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\6UKM.cif"
+  ],
+  "conformational_comparison_note": "6DXL (2.45 A, diABZI HG4, Nature 2018) captures the complete deposited homodimer (Chains A+B) in the OPEN-LID active conformation where diABZI bridges both monomers via symmetric Ser162 (2.92/2.71 A), Thr263 (2.98/3.28 A), and Tyr167 (3.51/3.49 A) contacts without lid closure over Arg238/Arg232. By contrast, 6UKM (1.74 A, oral MSA-2 QAD, Science 2020) binds as a non-covalent dimer in the CLOSED-LID conformation directly engaging Arg238 (2.98 A salt bridge), Thr263 (2.71 A), Ser162 (3.00 A), and Tyr167 (3.40 A pi-stack)."
+}

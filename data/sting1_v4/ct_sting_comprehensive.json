@@ -1,0 +1,3168 @@
+{
+  "totalCount": 35,
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05846659",
+          "briefTitle": "Study of PULSAR-ICI +/- IMSA101 in Patients With Oligoprogressive Solid Tumor Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2023-07-07"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "ImmuneSensor Therapeutics Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Oligoprogressive"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Experimental Arm",
+              "type": "EXPERIMENTAL",
+              "description": "PULSAR-ICI + IMSA101",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immune checkpoint inhibitor",
+                "Radiation: PULSAR"
+              ]
+            },
+            {
+              "label": "Control Arm",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "PULSAR-ICI",
+              "interventionNames": [
+                "Drug: Immune checkpoint inhibitor",
+                "Radiation: PULSAR"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMSA101",
+              "description": "Intra-tumoral administration once weekly for the first three weeks of Cycle 1 (Days 1, 8 and 15) and then on Day 1 of Cycles 2 and 3.",
+              "armGroupLabels": [
+                "Experimental Arm"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Immune checkpoint inhibitor",
+              "description": "1st infusion on Cycle 1 Day 2, and then thereafter as per product label.",
+              "armGroupLabels": [
+                "Control Arm",
+                "Experimental Arm"
+              ],
+              "otherNames": [
+                "pembrolizumab",
+                "nivolumab"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "PULSAR",
+              "description": "1st day of Cycles 1, 2 and 3.",
+              "armGroupLabels": [
+                "Control Arm",
+                "Experimental Arm"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06022029",
+          "briefTitle": "A Dose Escalation and Dose Expansion Study of Intratumoral ONM-501 Alone and in Combination With Cemiplimab in Patients With Advanced Solid Tumors and Lymphomas."
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-10-13"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "OncoNano Medicine, Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumor",
+            "Lymphoma",
+            "Melanoma (Skin)",
+            "Cutaneous Squamous Cell Carcinoma",
+            "Basal Cell Carcinoma",
+            "Skin Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 63
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1a: Monotherapy Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "Enrolled patients with solid tumor or lymphoma that is advanced, nonresectable, or recurrent and progressing since last anti-cancer therapy, with no alternative standard therapy. Patients received ONM-501 alone at increasing dose levels once a week for 3 weeks (Days 1, 8, and 15), followed by 3 weeks without ONM-501. Each cycle was 21 days.",
+              "interventionNames": [
+                "Drug: ONM-501"
+              ]
+            },
+            {
+              "label": "Experimental: Part 1b: ONM-501 + Cemiplimab Dose Finding",
+              "type": "EXPERIMENTAL",
+              "description": "Enrolled patients with solid tumor or lymphoma that is advanced, nonresectable, or recurrent and progressing since last anti-cancer therapy, with no alternative standard therapy. Patients received ONM-501 at increasing dose levels once a week for 3 weeks (Days 1, 8, and 15), followed by 3 weeks without ONM-501, plus cemiplimab every 3 weeks. Each cycle was 21 days.",
+              "interventionNames": [
+                "Drug: ONM-501",
+                "Drug: Cemiplimab"
+              ]
+            },
+            {
+              "label": "Experimental: Part 2: ONM-501 + Cemiplimab Expansion in Melanoma, cSCC, and BCC",
+              "type": "EXPERIMENTAL",
+              "description": "Enrolls patients with melanoma, cSCC, or BCC who have received previous anti-PD-1 and/or anti-PD-L1 therapy. Patients receive ONM-501 at the recommended dose for expansion once a week for 3 weeks (Days 1, 8, and 15), followed by 3 weeks without ONM-501, plus cemiplimab once every 3 weeks. Each cycle is 21 days.",
+              "interventionNames": [
+                "Drug: ONM-501",
+                "Drug: Cemiplimab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ONM-501",
+              "description": "Intratumoral injection",
+              "armGroupLabels": [
+                "Experimental: Part 1b: ONM-501 + Cemiplimab Dose Finding",
+                "Experimental: Part 2: ONM-501 + Cemiplimab Expansion in Melanoma, cSCC, and BCC",
+                "Part 1a: Monotherapy Dose Escalation"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cemiplimab",
+              "description": "Intravenous administration of 350 mg",
+              "armGroupLabels": [
+                "Experimental: Part 1b: ONM-501 + Cemiplimab Dose Finding",
+                "Experimental: Part 2: ONM-501 + Cemiplimab Expansion in Melanoma, cSCC, and BCC"
+              ],
+              "otherNames": [
+                "Libtayo"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05549804",
+          "briefTitle": "A Study of Intratumoral KL340399 in Patients With Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-08-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumors"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 6
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "KL340399 weekly on Days 1, 8 and 15 on repeated 21-day cycles in escalating doses.",
+              "interventionNames": [
+                "Drug: KL340399 Intratumoral"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "KL340399 Intratumoral",
+              "description": "KL340399 is a STING-activating. The strength of KL340399 is 0.2 mg/vial or 0.2 mg/vial.",
+              "armGroupLabels": [
+                "Dose Escalation"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04096638",
+          "briefTitle": "Safety and Efficacy of SB 11285 Alone and in Combination With Atezolizumab in Patients With Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-09-23"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "invoX Pharma Limited"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Melanoma",
+            "Head and Neck Squamous Cell Carcinoma",
+            "Solid Tumor"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 61
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1a: Monotherapy Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "SB 11285 weekly on Days 1, 8, 15 and 22 on repeated 28-day cycles in escalating doses",
+              "interventionNames": [
+                "Drug: SB 11285"
+              ]
+            },
+            {
+              "label": "Part 1b: PD-L1 Combination Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "SB 11285 weekly on Days 1, 8, 15 and 22 on repeated 28-day cycles in escalating doses plus 1680mg every 4 weeks (Q4W) atezolizumab",
+              "interventionNames": [
+                "Drug: SB 11285",
+                "Drug: Atezolizumab"
+              ]
+            },
+            {
+              "label": "Part 2: Combination Expansion Cohorts at RP2D (Cohort A)",
+              "type": "EXPERIMENTAL",
+              "description": "Cohort A: Patients with Melanoma\n\nAfter determination of maximum tolerated dose (MTD) and recommended phase 2 dose (RP2D) in SB 11285 plus atezolizumab combination the Part 2 with expansion cohorts will commence to further evaluate the RP2D.",
+              "interventionNames": [
+                "Drug: SB 11285",
+                "Drug: Atezolizumab"
+              ]
+            },
+            {
+              "label": "Part 2: Combination Expansion Cohorts at RP2D (Cohort B)",
+              "type": "EXPERIMENTAL",
+              "description": "Cohort B: Patients with HNSCC\n\nAfter determination of maximum tolerated dose (MTD) and recommended phase 2 dose (RP2D) in SB 11285 plus atezolizumab combination the Part 2 with expansion cohorts will commence to further evaluate the RP2D.",
+              "interventionNames": [
+                "Drug: SB 11285",
+                "Drug: Atezolizumab"
+              ]
+            },
+            {
+              "label": "Part 2: Combination Expansion Cohorts at RP2D (Cohort C)",
+              "type": "EXPERIMENTAL",
+              "description": "Cohort C: Patients with tumor types other then Cohort A and B (Na\u00efve or relapsed refractory to anti PD-1/PD-L1)\n\nAfter determination of maximum tolerated dose (MTD) and recommended phase 2 dose (RP2D) in SB 11285 plus atezolizumab combination the Part 2 with expansion cohorts will commence to further evaluate the RP2D.",
+              "interventionNames": [
+                "Drug: SB 11285",
+                "Drug: Atezolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "SB 11285",
+              "description": "SB 11285 2mg lyophilized powder for IV infusion",
+              "armGroupLabels": [
+                "Part 1a: Monotherapy Dose Escalation",
+                "Part 1b: PD-L1 Combination Dose Escalation",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort A)",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort B)",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort C)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Atezolizumab",
+              "description": "1680 mg every 4 weeks",
+              "armGroupLabels": [
+                "Part 1b: PD-L1 Combination Dose Escalation",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort A)",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort B)",
+                "Part 2: Combination Expansion Cohorts at RP2D (Cohort C)"
+              ],
+              "otherNames": [
+                "Tecentriq"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05465161",
+          "briefTitle": "STING MARK Universal Fiducial Marker System"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2022-02-28"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Centre hospitalier de l'Universit\u00e9 de Montr\u00e9al (CHUM)"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 100
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "StingMark Fiducial Marker",
+              "type": "EXPERIMENTAL",
+              "description": "Device insertion will occur with the designated needles and through the appropriate organ-specific route and imaging guidance. Multiple STING-MARK fiducials will be inserted. Plain film x-rays in 3 planes of the organs with the marker inserted will be taken and recorded.",
+              "interventionNames": [
+                "Device: Sting Mark Fiducial Marker"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Sting Mark Fiducial Marker",
+              "description": "Device insertion will occur with the designated needles and through the appropriate organ-specific route and imaging guidance. Multiple STING-MARK fiducials will be inserted. Plain film x-rays in 3 planes of the organs with the marker inserted will be taken and recorded.",
+              "armGroupLabels": [
+                "StingMark Fiducial Marker"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06601296",
+          "briefTitle": "Radiotherapy in Combination With Checkpoint Inhibition for Patients With Metastatic Kidney Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of Texas Southwestern Medical Center"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metastatic Renal Cell Carcinoma ( mRCC)",
+            "OligoProgressive Metastatic Disease"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "SAbR with Intratumoral STING agonist IMSA101 and IO with Anti-PD1",
+              "type": "EXPERIMENTAL",
+              "description": "Only one arm will be maintained in this phase II study with all patients undergoing the following treatment:\n\nSOC treatment: Nivolumab 480 mg monthly PULSAR: 36 Gy in 3 fractions, Q4weeks IMSA101: three intra-tumoral injections of one of the progressive lesions at 1200 mcg (C1D1, C2D1, C3D1)",
+              "interventionNames": [
+                "Drug: IMSA101"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMSA101",
+              "description": "All enrolled patients to undergo the following treatment:\n\nSOC treatment: Nivolumab 480mg monthly PULSAR: 36 Gy in 3 fractions, Q4weeks IMSA101: three intra-tumoral injections of one of the progressive lesions at 1200 mcg (C1D1, C2D1, C3D1)",
+              "armGroupLabels": [
+                "SAbR with Intratumoral STING agonist IMSA101 and IO with Anti-PD1"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05424380",
+          "briefTitle": "A Phase 1, Open Label Study of Intravenous GSK3745417 to Evaluate Safety, Tolerability, Pharmacokinetics, Pharmacodynamics and Determine RP2D & Schedule in Participants With Relapsed or Refractory Myeloid Malignancies Including AML and HR MDS"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2022-09-20"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "GlaxoSmithKline"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Leukemia, Myeloid, Acute"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1: Dose escalation",
+              "type": "EXPERIMENTAL",
+              "description": "Part 1 will evaluate a dosing schedule for a total of 28 days in each cycle. The starting dose for Cycle 1 will be escalated in the next dose escalation cohort until MTD is reached.",
+              "interventionNames": [
+                "Drug: GSK3745417"
+              ]
+            },
+            {
+              "label": "Part 2: Dose expansion",
+              "type": "EXPERIMENTAL",
+              "description": "Part 2 will evaluate efficacy after an induction phase. The induction phase consists of a treatment regimen at RP2D determined in Part 1.",
+              "interventionNames": [
+                "Drug: GSK3745417"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "GSK3745417",
+              "description": "GSK3745417 will be administered",
+              "armGroupLabels": [
+                "Part 1: Dose escalation",
+                "Part 2: Dose expansion"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03956680",
+          "briefTitle": "An Investigational Immunotherapy Study of BMS-986301 Alone or in Combination With Nivolumab, and Ipilimumab in Participants With Advanced Solid Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-03-26"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Bristol-Myers Squibb"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Cancers"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 54
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1A Group 1: BMS-986301 Monotherapy Intramuscular (IM)",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: BMS-986301",
+                "Biological: Nivolumab",
+                "Biological: Ipilimumab"
+              ]
+            },
+            {
+              "label": "Part 1A Group 2: BMS-986301 Monotherapy Intratumoral (I-TUMOR) Sub-study",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: BMS-986301",
+                "Biological: Nivolumab",
+                "Biological: Ipilimumab"
+              ]
+            },
+            {
+              "label": "Part 1A Group 3: BMS-986301 Monotherapy Intravenous (IV) Sub-study",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: BMS-986301",
+                "Biological: Nivolumab",
+                "Biological: Ipilimumab"
+              ]
+            },
+            {
+              "label": "Part 1B Group 4: Systemic BMS-986301 + Nivolumab + Ipilimumab",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: BMS-986301",
+                "Biological: Nivolumab",
+                "Biological: Ipilimumab"
+              ]
+            },
+            {
+              "label": "Part 1B Group 5: I-TUMOR BMS-986301 + Nivolumab + Ipilimumab",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: BMS-986301",
+                "Biological: Nivolumab",
+                "Biological: Ipilimumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "BMS-986301",
+              "description": "Specified dose on specified days",
+              "armGroupLabels": [
+                "Part 1A Group 1: BMS-986301 Monotherapy Intramuscular (IM)",
+                "Part 1A Group 2: BMS-986301 Monotherapy Intratumoral (I-TUMOR) Sub-study",
+                "Part 1A Group 3: BMS-986301 Monotherapy Intravenous (IV) Sub-study",
+                "Part 1B Group 4: Systemic BMS-986301 + Nivolumab + Ipilimumab",
+                "Part 1B Group 5: I-TUMOR BMS-986301 + Nivolumab + Ipilimumab"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Nivolumab",
+              "description": "Specified dose on specified days",
+              "armGroupLabels": [
+                "Part 1A Group 1: BMS-986301 Monotherapy Intramuscular (IM)",
+                "Part 1A Group 2: BMS-986301 Monotherapy Intratumoral (I-TUMOR) Sub-study",
+                "Part 1A Group 3: BMS-986301 Monotherapy Intravenous (IV) Sub-study",
+                "Part 1B Group 4: Systemic BMS-986301 + Nivolumab + Ipilimumab",
+                "Part 1B Group 5: I-TUMOR BMS-986301 + Nivolumab + Ipilimumab"
+              ],
+              "otherNames": [
+                "OPDIVO"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Ipilimumab",
+              "description": "Specified dose on specified days",
+              "armGroupLabels": [
+                "Part 1A Group 1: BMS-986301 Monotherapy Intramuscular (IM)",
+                "Part 1A Group 2: BMS-986301 Monotherapy Intratumoral (I-TUMOR) Sub-study",
+                "Part 1A Group 3: BMS-986301 Monotherapy Intravenous (IV) Sub-study",
+                "Part 1B Group 4: Systemic BMS-986301 + Nivolumab + Ipilimumab",
+                "Part 1B Group 5: I-TUMOR BMS-986301 + Nivolumab + Ipilimumab"
+              ],
+              "otherNames": [
+                "YERVOY"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01089465",
+          "briefTitle": "Cimex Lectularius or Bed Bugs : Vector of Infectious Agents and Pathogenic Role"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2010-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Centre Hospitalier Universitaire de Nice"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Sting"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 135
+          }
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Collection of the bedbugs and dermatological follow-up of the stings",
+              "description": "Collection of the bedbugs and dermatological follow-up of the stings at J1 J7 J14 J21 J28"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04438525",
+          "briefTitle": "Is the BAT Inhibition Able to Replace Sting Challenges? (BATIRS)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2021-01-07"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Medical University of Graz"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Vespid Venom Allergy"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 219
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "early maintenance phase",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "patients who reached the maintenance dose of venom immunotherapy one week (max. +3 weeks) before recruitment will be sting challenged",
+              "interventionNames": [
+                "Diagnostic Test: sting challenge"
+              ]
+            },
+            {
+              "label": "maintenance phase",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "patients who reached the maintenance dose of venom immunotherapy one year (+/- 2 months) before recruitment will be sting challenged",
+              "interventionNames": [
+                "Diagnostic Test: sting challenge"
+              ]
+            },
+            {
+              "label": "after stopping VIT",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "patients who finished venom immunotherapy two years (+/- 6 months) before recruitment (duration of VIT: at least 3 years) will be sting challenged",
+              "interventionNames": [
+                "Diagnostic Test: sting challenge"
+              ]
+            },
+            {
+              "label": "blood donors",
+              "type": "OTHER",
+              "description": "patients with confirmed vespid venom allergy who have not undergone venom immunotherapy (blood donation necessary to perform BAT Inhibition test)",
+              "interventionNames": [
+                "Other: blood donation"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DIAGNOSTIC_TEST",
+              "name": "sting challenge",
+              "description": "At the Moment, sting challenges are the only reliable method to identify patients who are not protected by insect venom immunotherapy.",
+              "armGroupLabels": [
+                "after stopping VIT",
+                "early maintenance phase",
+                "maintenance phase"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "blood donation",
+              "description": "To perform BAT Inhibition Tests, blood samples of patients with confirmed vespid venom allergy, who have not undergone venom immunotherapy, are necessary.",
+              "armGroupLabels": [
+                "blood donors"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03843359",
+          "briefTitle": "A First Time in Human (FTIH) Study of GSK3745417 Administered to Participants With Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-03-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "GlaxoSmithKline"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Neoplasms"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 97
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1A: Participants receiving GSK3745417, Dose-escalation Cohort",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: GSK3745417"
+              ]
+            },
+            {
+              "label": "Part 2A: Participants receiving GSK3745417 + dostarlimab, Dose escalation Cohort",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: GSK3745417",
+                "Drug: Dostarlimab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "GSK3745417",
+              "description": "GSK3745417 will be administered.",
+              "armGroupLabels": [
+                "Part 1A: Participants receiving GSK3745417, Dose-escalation Cohort",
+                "Part 2A: Participants receiving GSK3745417 + dostarlimab, Dose escalation Cohort"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Dostarlimab",
+              "description": "Dostarlimab will be administered.",
+              "armGroupLabels": [
+                "Part 2A: Participants receiving GSK3745417 + dostarlimab, Dose escalation Cohort"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02675439",
+          "briefTitle": "Safety and Efficacy of MIW815 (ADU-S100) +/- Ipilimumab in Patients With Advanced/Metastatic Solid Tumors or Lymphomas"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2016-04-28"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Chinook Therapeutics, Inc. (formerly Aduro)"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced/Metastatic Solid Tumors or Lymphomas"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 47
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose escalation monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "ADU-S100 administered intratumorally on Days 1, 8 and 15 of each 28-day cycle until unacceptable toxicity, progressive disease and/or treatment is discontinued; starting dose 50 micrograms",
+              "interventionNames": [
+                "Drug: ADU-S100"
+              ]
+            },
+            {
+              "label": "Dose escalation combination",
+              "type": "EXPERIMENTAL",
+              "description": "ADU-S100 administered intratumorally on Days 1 and 8 of each 21-day cycle (starting dose 200 micrograms) and ipilimumab, i.v., (3 mg/kg) on day 1 of each 21-day cycle for the first 4 cycles. Dosing is continued until unacceptable toxicity, progressive disease and/or treatment is discontinued",
+              "interventionNames": [
+                "Drug: ADU-S100",
+                "Biological: ipilimumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ADU-S100",
+              "armGroupLabels": [
+                "Dose escalation combination",
+                "Dose escalation monotherapy"
+              ],
+              "otherNames": [
+                "MIW815"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "ipilimumab",
+              "armGroupLabels": [
+                "Dose escalation combination"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05321940",
+          "briefTitle": "Safety Trial of STING-dependent Activators and Stimulated Dendritic Cells for Aggressive Relapsed/Refractory Leukemias"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2023-11-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Juan C. Ramos, MD"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Refractory Leukemia",
+            "Relapsed Leukemia",
+            "Acute Myelogenous Leukemia",
+            "Acute Lymphoblastic Leukemia",
+            "Adult T-Cell Leukemia/Lymphoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Combination STAVs and DC Vaccine Group",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive STAV-loaded cells for a total of 5 doses on Days 3, 17, 31, 45 and 59. Participants will also receive up to 4 doses of dendritic vaccine on Days 10, 17, 24 and 31.",
+              "interventionNames": [
+                "Biological: STING-Dependent Activators (STAVs) Loaded Autologous Leukemic Cells",
+                "Biological: Dendritic Cell Vaccine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "STING-Dependent Activators (STAVs) Loaded Autologous Leukemic Cells",
+              "description": "Autologous human ultraviolet (UV)-irradiated (dead) leukemia cells loaded with STAVs administered via intravenous injection. Each treatment will administer 5 ml via syringe.",
+              "armGroupLabels": [
+                "Combination STAVs and DC Vaccine Group"
+              ],
+              "otherNames": [
+                "STING (Stimulator of Interferon Genes)-Dependent Activators",
+                "STAVs-Loaded Autologous Leukemic Cells",
+                "STING-dependent innate immune agonists"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Dendritic Cell Vaccine",
+              "description": "15-20 Million mature dendritic cells per dose administered via intravenous injection.",
+              "armGroupLabels": [
+                "Combination STAVs and DC Vaccine Group"
+              ],
+              "otherNames": [
+                "DC Vaccine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04420884",
+          "briefTitle": "A Study of Dazostinag as Single Agent and Dazostinag in Combination With Pembrolizumab in Adults With Advanced or Metastatic Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-07-22"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Takeda"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Neoplasms"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 248
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag Safety Lead-in Dazostinag SA (\u2264 2.5 mg)",
+              "type": "EXPERIMENTAL",
+              "description": "Safety Lead-in: Participants received dazostinag, 0.1 milligrams (mg), infusion, intravenously (IV), once weekly (QW), on Days 1, 8 and 15 of 21-day treatment cycles. Following the safety lead-in dazostinag single agent (SA) dose escalation (Part 1A) was initiated: Participants received doses up to and including 2.5 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 3.5 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 3.5 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 5.0 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 5.0 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 7.0 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 7.0 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 9.0 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 9.0 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 10.5 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 10.5 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 14.0 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 14.0 mg dazostinag SA, infusion, IV, QW, on Days 1, 8 and 15 of 21-day treatment cycle.",
+              "interventionNames": [
+                "Drug: Dazostinag"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): \u2264 2.5 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received \u2264 2.5 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, once every 3 weeks (Q3W) on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 3.5 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 3.5 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 5.0 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 5.0 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 7.0 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 7.0 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 9.0 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 9.0 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 10.5 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 10.5 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1B (Combination Dose Escalation Phase): 14.0 mg Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants received 14.0 mg dazostinag infusion, IV, QW, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 2A SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with SCCHN received dazostinag 5.0 mg, infusion, IV, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 2B (SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab+ Chemotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with SCCHN received dazostinag 5.0 mg, infusion, IV, on Days 1, 8, and 15 of a 21-day cycle along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag. They also received platinum-based chemotherapy comprising the combination of carboplatin (target area under the curve of 5 milligrams per milliliter per minute (mg/mL/minute) \\[AUC 5\\]) or cisplatin (100 milligrams per square meter \\[mg/m\\^2\\]) on Day 1 of each treatment cycle, and 5-fluorouracil (5-FU) (1000 mg/m\\^2 per day for 4 consecutive days); Q3W from Day 1 to Day 4 of a 21-day cycle after dazostinag administration for up to 6 cycles.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab",
+                "Drug: Platinum",
+                "Drug: 5-fluorouracil"
+              ]
+            },
+            {
+              "label": "Part 3A (CRC Dose Expansion Phase): Dazostinag + Pembrolizumab in MSI-H/dMMR CRC",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with MSI-H/dMMR CRC received dazostinag 5.0 mg, infusion, IV, on Days 1, 8, and 15 of a 21-day cycle, along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 3B (CRC Dose Expansion Phase ): Dazostinag + Pembrolizumab in MSS/pMMR CRC",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with MSS/pMMR CRC received dazostinag 5.0 mg, infusion, IV, on Days 1, 8, and 15 of a 21-day cycle, along with pembrolizumab 200 mg infusion, IV, Q3W on Day 1 of a 21-day cycle one hour prior to dazostinag.",
+              "interventionNames": [
+                "Drug: Dazostinag",
+                "Drug: Pembrolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Dazostinag",
+              "description": "Dazostinag intravenous infusion.",
+              "armGroupLabels": [
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 10.5 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 14.0 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 3.5 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 5.0 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 7.0 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag SA 9.0 mg",
+                "Part 1A (Monotherapy Dose Escalation Phase): Dazostinag Safety Lead-in Dazostinag SA (\u2264 2.5 mg)",
+                "Part 1B (Combination Dose Escalation Phase): 10.5 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 14.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 3.5 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 5.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 7.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 9.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): \u2264 2.5 mg Dazostinag + Pembrolizumab",
+                "Part 2A SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab",
+                "Part 2B (SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab+ Chemotherapy",
+                "Part 3A (CRC Dose Expansion Phase): Dazostinag + Pembrolizumab in MSI-H/dMMR CRC",
+                "Part 3B (CRC Dose Expansion Phase ): Dazostinag + Pembrolizumab in MSS/pMMR CRC"
+              ],
+              "otherNames": [
+                "TAK-676"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Pembrolizumab",
+              "description": "Pembrolizumab intravenous infusion.",
+              "armGroupLabels": [
+                "Part 1B (Combination Dose Escalation Phase): 10.5 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 14.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 3.5 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 5.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 7.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): 9.0 mg Dazostinag + Pembrolizumab",
+                "Part 1B (Combination Dose Escalation Phase): \u2264 2.5 mg Dazostinag + Pembrolizumab",
+                "Part 2A SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab",
+                "Part 2B (SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab+ Chemotherapy",
+                "Part 3A (CRC Dose Expansion Phase): Dazostinag + Pembrolizumab in MSI-H/dMMR CRC",
+                "Part 3B (CRC Dose Expansion Phase ): Dazostinag + Pembrolizumab in MSS/pMMR CRC"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Platinum",
+              "description": "Carboplatin or Cisplatin intravenous infusion",
+              "armGroupLabels": [
+                "Part 2B (SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab+ Chemotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "5-fluorouracil",
+              "description": "5-fluorouracil intravenous infusion",
+              "armGroupLabels": [
+                "Part 2B (SCCHN Dose Expansion Phase): Dazostinag + Pembrolizumab+ Chemotherapy"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03010176",
+          "briefTitle": "Study of Ulevostinag (MK-1454) Alone or in Combination With Pembrolizumab (MK-3475) in Participants With Advanced/Metastatic Solid Tumors or Lymphomas (MK-1454-001)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2017-02-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Merck Sharp & Dohme LLC"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumors",
+            "Lymphoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 156
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Part 1 Arm 1: Ulevostinag (Cut/Subcut Lesions)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with cutaneous (cut) or subcutaneous (subcut) lesions will receive escalating doses of ulevostinag monotherapy via IT injection on Days 1, 8, and 15 of each 21-day cycle for Cycles 1, 2, and 3 and then on Day 1 of each 21-day cycle for Cycles 4 and beyond for up to 35 cycles (up to approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag"
+              ]
+            },
+            {
+              "label": "Part 1 Arm 2: Ulevostinag +Pembro (Cut/Subcut Lesions)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with cut or subcut lesions will receive escalating doses of ulevostinag via IT injection on Days 1, 8, and 15 of each 21-day cycle for Cycles 1, 2, and 3 and then on Day 1 of each 21-day cycle for Cycles 4 and beyond PLUS pembrolizumab (pembro) via IV infusion on Day 1 of each 21-day cycle for up to 35 cycles (up to approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 1 Arm 3: Ulevostinag+Pembro (Visceral Lesions)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with visceral lesions will receive escalating dose frequencies of ulevostinag via IT injection at escalating dose frequencies (Day 1 of each 21-day cycle for up to 35 cycles, then Days 1 and 8 of each 21-day cycle for two cycles, then Day 1 of each 21 day cycle up to 35 cycles, then Days 1, 8, and 15 of each 21-day cycle for two cycles followed by Day 1 of each 21-day cycle up to 35 cycles, PLUS pembrolizumab IV infusion on Day 1 of each 21-day cycle for up to 35 cycles (approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 2 Cohort A: HNSCC Anti-PD-1/PD-L1 Refractory",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with HNSCC who are anti-programmed cell death-1 or anti-programmed cell death-ligand 1 refractory will receive ulevostinag at the preliminary Recommended Phase 2 Dose (RP2D) determined by dose escalation in Part 1 Arm 1 and 2 via IT injection on Days 1, 8, and 15 of Cycles 1 and 2 and on Day 1 of each 21-day cycle from Cycle 3 onward (up to a total of 35 cycles) PLUS pembrolizumab via IV infusion on Day 1 of each 21-day cycle for up to 35 cycles (up to approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 2 Cohort B: Anti-PD-1/PD-L1 TrT-Na\u00efve or Refractory TNBC",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with TNBC who are anti-PD-1/PD-L1 treatment-na\u00efve or who have refractory unresectable locally advanced or metastatic TNBC will receive ulevostinag at the preliminary RP2D determined by dose escalation in Part 1 via IT injection on Days 1, 8, and 15 of Cycles 1 and 2 and on Day 1 of each 21-day cycle from Cycle 3 onward (up to a total of 35 cycles) PLUS pembrolizumab via IV infusion on Day 1 of each 21-day cycle for up to 35 cycles (up to approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Part 2 Cohort C: Anti-PD-1/PD-L1 TrT-Na\u00efve Solid Tumors-Liver",
+              "type": "EXPERIMENTAL",
+              "description": "Participants with solid tumors with liver metastases/lesions who are anti-PD-1/PD-L1 treatment-na\u00efve will receive ulevostinag at the preliminary RP2D based on Part 1: ulevostinag + pembro (visceral lesions) treatment arm via IT injection in a to-be-determined dose and frequency, based on data from Arm 3, PLUS pembrolizumab via IV infusion on Day 1 of each 21-day cycle for up to 35 cycles (up to approximately 2 years).",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Ulevostinag",
+              "description": "IT injection",
+              "armGroupLabels": [
+                "Part 1 Arm 1: Ulevostinag (Cut/Subcut Lesions)",
+                "Part 1 Arm 2: Ulevostinag +Pembro (Cut/Subcut Lesions)",
+                "Part 1 Arm 3: Ulevostinag+Pembro (Visceral Lesions)",
+                "Part 2 Cohort A: HNSCC Anti-PD-1/PD-L1 Refractory",
+                "Part 2 Cohort B: Anti-PD-1/PD-L1 TrT-Na\u00efve or Refractory TNBC",
+                "Part 2 Cohort C: Anti-PD-1/PD-L1 TrT-Na\u00efve Solid Tumors-Liver"
+              ],
+              "otherNames": [
+                "MK-1454"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Pembrolizumab",
+              "description": "IV infusion",
+              "armGroupLabels": [
+                "Part 1 Arm 2: Ulevostinag +Pembro (Cut/Subcut Lesions)",
+                "Part 1 Arm 3: Ulevostinag+Pembro (Visceral Lesions)",
+                "Part 2 Cohort A: HNSCC Anti-PD-1/PD-L1 Refractory",
+                "Part 2 Cohort B: Anti-PD-1/PD-L1 TrT-Na\u00efve or Refractory TNBC",
+                "Part 2 Cohort C: Anti-PD-1/PD-L1 TrT-Na\u00efve Solid Tumors-Liver"
+              ],
+              "otherNames": [
+                "MK-3475",
+                "Keytruda\u00ae"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06062602",
+          "briefTitle": "PBI-MST-01(NCT04541108) Substudy TAK-02: Intratumoral Microdosing of TAK-676 in HNSCC"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-07-26"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Presage Biosciences"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Head and Neck Squamous Cell Carcinoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "EARLY_PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 15
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "TAK-676, Carboplatin, 5-FU, & Paclitaxel",
+              "type": "EXPERIMENTAL",
+              "description": "Patients who are scheduled for surgical biopsy or tumor resection surgery will be injected at least four hours to up to four days prior to surgery using the CIVO device. Each needle of the CIVO device will deliver up to 8.3 microliters of solution, including a vehicle control (sterile saline) or subtherapeutic microdoses of TAK-676, carboplatin, 5-fluorouracil (5- FU), or paclitaxel as single agents or in combination. Each microdose is simultaneously injected in a columnar fashion through each of 8, 5, or 3 needles (in a device configuration determined by tumor dimensions) into a single solid tumor or effaced metastatic lymph node.",
+              "interventionNames": [
+                "Drug: TAK-676",
+                "Drug: Carboplatin",
+                "Drug: 5-FU",
+                "Drug: Paclitaxel",
+                "Combination Product: TAK-676 + Carboplatin",
+                "Combination Product: Carboplatin + Paclitaxel",
+                "Combination Product: Carboplatin + 5-FU",
+                "Combination Product: TAK-676 + Carboplatin + 5-FU",
+                "Combination Product: TAK-676 + Carboplatin + Paclitaxel"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "TAK-676",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Carboplatin",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ],
+              "otherNames": [
+                "Paraplatin"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "5-FU",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ],
+              "otherNames": [
+                "Adrucil"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Paclitaxel",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ],
+              "otherNames": [
+                "Taxol"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "TAK-676 + Carboplatin",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "Carboplatin + Paclitaxel",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "Carboplatin + 5-FU",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "TAK-676 + Carboplatin + 5-FU",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            },
+            {
+              "type": "COMBINATION_PRODUCT",
+              "name": "TAK-676 + Carboplatin + Paclitaxel",
+              "description": "Intratumoral microdose injection by the CIVO device.",
+              "armGroupLabels": [
+                "TAK-676, Carboplatin, 5-FU, & Paclitaxel"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00693641",
+          "briefTitle": "Efficiency of a Jellyfish Sting Inhibitor Sun Lotion and Protocols for Jellyfish Sting Pain Relief"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2008-07"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of Oslo"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pain"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE4"
+          ],
+          "enrollmentInfo": {
+            "count": 39
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "1",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Safe Sea\u2122 jellyfish sting inhibitor (barrier, or \"repellent\") lotion",
+              "interventionNames": [
+                "Other: Safe Sea sun lotion with jellyfish sting protection SPF 15"
+              ]
+            },
+            {
+              "label": "2",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Regular sun lotion",
+              "interventionNames": [
+                "Other: Nivea sun, caring sun lotion SPF 15"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "OTHER",
+              "name": "Safe Sea sun lotion with jellyfish sting protection SPF 15",
+              "description": "Prevent or significantly reduce jellyfish sting using sun lotion with a jellyfish sting inhibitor. The amount of lotion applied to the skin before spreading is the same as for regular sun lotion 2.00 mg.cm-\u00b2\u00b1 2.5%.",
+              "armGroupLabels": [
+                "1"
+              ],
+              "otherNames": [
+                "SunCare sunlotion with jellyfish sting protection SPF 15"
+              ]
+            },
+            {
+              "type": "OTHER",
+              "name": "Nivea sun, caring sun lotion SPF 15",
+              "description": "The amount of lotion applied to the skin before spreading is 2.00 mg.cm-\u00b2\u00b1 2.5%.",
+              "armGroupLabels": [
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04220866",
+          "briefTitle": "Study of Intratumoral (IT) Ulevostinag (MK-1454) in Combination With Intravenous (IV) Pembrolizumab (MK-3475) Compared to IV Pembrolizumab Alone as the First Line Treatment of Metastatic or Unresectable, Recurrent Head and Neck Squamous Cell Carcinoma (HNSCC) (MK-1454-002)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-03-04"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Merck Sharp & Dohme LLC"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Head and Neck Squamous Cell Carcinoma (HNSCC)"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Ulevostinag+Pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive ulevostinag 540 ug via intratumoral (IT) injection on Day 1 of every week for two 3-week cycles (Cycles 1-2), then on Day 1 of each 3-week cycle for up 33 cycles (Cycles 3-35), for a total of 35 cycles PLUS pembrolizumab 200 mg via intravenous (IV) infusion on Day 1 of each 3-week cycle for up to 35 cycles. The total duration of treatment is up to approximately 2 years.",
+              "interventionNames": [
+                "Drug: Ulevostinag",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Pembrolizumab",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants receive pembrolizumab 200 mg via IV infusion on Day 1 of each 3-week cycle for up to 35 cycles. The total duration of treatment is up to approximately 2 years.",
+              "interventionNames": [
+                "Biological: Pembrolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Ulevostinag",
+              "description": "IT injection",
+              "armGroupLabels": [
+                "Ulevostinag+Pembrolizumab"
+              ],
+              "otherNames": [
+                "MK-1454"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Pembrolizumab",
+              "description": "IV infusion",
+              "armGroupLabels": [
+                "Pembrolizumab",
+                "Ulevostinag+Pembrolizumab"
+              ],
+              "otherNames": [
+                "MK-3475",
+                "KEYTRUDA\u00ae"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03172936",
+          "briefTitle": "Study of the Safety and Efficacy of MIW815 With PDR001 in Patients With Advanced/Metastatic Solid Tumors or Lymphomas"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2017-09-08"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Novartis Pharmaceuticals"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumors and Lymphomas"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 106
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dosing Schedule A",
+              "type": "EXPERIMENTAL",
+              "description": "Patients were treated with MIW815 (ADU-S100) via intratumoral injection for 3 weeks followed by one week off in combination with a fixed intravenous dose of PDR001 given once per month",
+              "interventionNames": [
+                "Drug: MIW815",
+                "Biological: PDR001"
+              ]
+            },
+            {
+              "label": "Dosing Schedule B",
+              "type": "EXPERIMENTAL",
+              "description": "Patients were treated with MIW815 (ADU-S100) via intratumoral injection given once a month in combination with a fixed intravenous dose of PDR001 given once per month",
+              "interventionNames": [
+                "Drug: MIW815",
+                "Biological: PDR001"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "MIW815",
+              "description": "MIW 815 (ADU-S100) is a STING agonist",
+              "armGroupLabels": [
+                "Dosing Schedule A",
+                "Dosing Schedule B"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "PDR001",
+              "description": "PDR001 is an anti-PD-1 antibody",
+              "armGroupLabels": [
+                "Dosing Schedule A",
+                "Dosing Schedule B"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04020185",
+          "briefTitle": "Safety and Efficacy Study of IMSA101 in Refractory Malignancies"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2019-09-23"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "ImmuneSensor Therapeutics Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumor, Adult"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 40
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Ph I Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "* Dose escalation design in which administered dose levels of IMSA101 as monotherapy will be escalated stepwise in successive cohorts of 3 to 6 patients per dose group (using a standard 3+3 study design) of IMSA101 until the RP2D or maximum tolerated dose (MTD) level is identified.\n* The first patient enrolled in each dose level must complete the first two weeks of Cycle 1 prior to enrolling the second and third patients.\n* Dose levels to be evaluated include (although not necessarily limited to) 100 \u00b5g (representing 1/60th of the pre-clinical Highest Non-Severely Toxic Dose \\[HNSTD\\] dose), 200 \u00b5g, 400 \u00b5g, 800 \u00b5g, and 1,200 \u00b5g.",
+              "interventionNames": [
+                "Drug: IMSA101"
+              ]
+            },
+            {
+              "label": "Ph I Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "* Ph I combination dosing of IMSA101 shall be evaluated upon satisfaction of the following criteria:\n\n  * A given dose level (combo dose level 1) has been confirmed as safe for monotherapy dosing (i.e. 2/6 patients experience Cycle 1 DLT).\n  * The next higher dose level (combo dose level 2) has been confirmed as safe for monotherapy dosing (i.e. 2/6 patients experience Cycle 1 DLT).\n  * The dose level (combo dose level 1) is found to demonstrate adequate IMSA101 pharmacodynamic (PD) activity based on exploratory endpoints.\n* Eligible patients shall have demonstrated RECIST stable disease through \u2265 4 consecutive cycles of an approved PD-1/PD-L1-targeted ICI with no Grade \u2265 3 CTCAE events considered to be drug-related.\n* Safety evaluations and dose escalation of IMSA101 administered in combination with current therapy shall proceed in a manner consistent with monotherapy escalation and shall proceed independently of monotherapy dose escalation.",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immune checkpoint inhibitor (ICI)"
+              ]
+            },
+            {
+              "label": "Ph II Monotherapy (Arm A)",
+              "type": "EXPERIMENTAL",
+              "description": "* This dose-expansion arm of 20 patients is intended to confirm the tolerability of the RP2D and identify provocative signals of IMSA101 anti-tumor activity when administered as monotherapy\n* Tumor type to be evaluated will be identified prior to Phase IIA commencement and will be documented in a protocol amendment.",
+              "interventionNames": [
+                "Drug: IMSA101"
+              ]
+            },
+            {
+              "label": "Ph II Combination Therapy (Arm B)",
+              "type": "EXPERIMENTAL",
+              "description": "* This dose-expansion arm of 20 patients is intended to confirm the tolerability of the RP2D and identify provocative signals of IMSA101 anti-tumor activity when administered as combination therapy with PD-1/PD-L1 targeted immune checkpoint inhibitors.\n* This arm shall include a safety run-in of 5-10 patients.\n* Tumor type and corresponding treatment combination will be identified prior to Phase IIA commencement and documented in a protocol amendment.",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immune checkpoint inhibitor (ICI)"
+              ]
+            },
+            {
+              "label": "Ph II Combination Therapy (Arm C)",
+              "type": "EXPERIMENTAL",
+              "description": "* This dose-expansion arm of 20 patients is intended to confirm the tolerability of the RP2D and identify provocative signals of IMSA101 anti-tumor activity when administered as combination therapy with non-PD-1/PD-L1-targeted immuno-oncology (IO) drugs approved by the FDA.\n* This arm shall include a safety run-in of 5-10 patients.\n* Tumor type and corresponding treatment combination will be identified prior to Phase IIA commencement and documented in a protocol amendment..",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immuno-oncology (IO) therapy"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMSA101",
+              "description": "IMSA101 administered by intra-tumoral (IT) injection on Day 1 of Weeks 1, 2, and 3 for Cycle 1 and on Day 1 of Weeks 1 and 3 for all subsequent cycles.",
+              "armGroupLabels": [
+                "Ph I Combination Therapy",
+                "Ph I Monotherapy",
+                "Ph II Combination Therapy (Arm B)",
+                "Ph II Combination Therapy (Arm C)",
+                "Ph II Monotherapy (Arm A)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Immune checkpoint inhibitor (ICI)",
+              "description": "Administered according to product label",
+              "armGroupLabels": [
+                "Ph I Combination Therapy",
+                "Ph II Combination Therapy (Arm B)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Immuno-oncology (IO) therapy",
+              "description": "Administered according to product label",
+              "armGroupLabels": [
+                "Ph II Combination Therapy (Arm C)"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04609579",
+          "briefTitle": "Study of SNX281 in Subjects With Advanced Solid Tumors and Lymphoma"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2020-11-18"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Stingthera, Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumor",
+            "Advanced Lymphoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 27
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "SNX281 Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "SNX281 will be administered weekly in Cycle 1 and then once every 3 weeks of each cycle thereafter for up to 6 cycles, or until disease progression or unacceptable toxicity occurs. Participants who are, in the opinion of the investigators, benefitting from treatment may be allowed to continue treatment with SNX281 beyond Cycle 6 with Sponsor approval. It is expected that up to approximately 66 participants will take part in this arm of the study.\n\nSubjects enrolled in the dose expansion phase of this arm may be eligible to add pembrolizumab (KEYTRUDA\u00ae) to their SNX281 therapy following identification of the maximum tolerated dose (MTD) or optimal dose of SNX281 in combination with pembrolizumab (KEYTRUDA\u00ae). Subjects must, in the opinion of the Investigator, have demonstrated tolerance to SNX281 and have experienced sub-optimal response to therapy (i.e., disease stability for 4 cycles or progression on treatment with SNX281 at any time).",
+              "interventionNames": [
+                "Drug: SNX281"
+              ]
+            },
+            {
+              "label": "SNX281 in Combination with pembrolizumab (KEYTRUDA\u00ae)",
+              "type": "EXPERIMENTAL",
+              "description": "SNX281 will be administered in 3 of the 4 weeks in Cycle 1 and then once every 3 weeks of each cycle thereafter. Participants will also receive pembrolizumab (KEYTRUDA\u00ae) once every cycle for up to 6 cycles. The combination of SNX281 and pembrolizumab (KEYTRUDA\u00ae) will be given for up to 6 cycles, or until disease progression or unacceptable toxicity occurs. Participants who are, in the opinion of the investigators, benefitting from treatment may be allowed to continue treatment with SNX281 and pembrolizumab (KEYTRUDA\u00ae) (or SNX281 alone) beyond Cycle 6 with Sponsor approval. It is expected that up to approximately 68 participants will take part in this arm of the study.",
+              "interventionNames": [
+                "Drug: SNX281",
+                "Drug: pembrolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "SNX281",
+              "description": "SNX281 will be administered as an intravenous infusion on Days 1, 8, and 15 in Cycle 1 and on Day 1 of each subsequent cycle thereafter of each 21-day cycle for up to 6 cycles, or until disease progression or unacceptable toxicity occurs. Cycle 1 length varies from 21 days in monotherapy arm to 28 days in the combination arm.",
+              "armGroupLabels": [
+                "SNX281 Monotherapy",
+                "SNX281 in Combination with pembrolizumab (KEYTRUDA\u00ae)"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "pembrolizumab",
+              "description": "pembrolizumab (KEYTRUDA\u00ae) will be administered as an intravenous infusion on Day 8 in Cycle 1 (28-day cycle) and on Day 1 of each 21-day cycle thereafter for up to 6 cycles, or until disease progression or unacceptable toxicity occurs.",
+              "armGroupLabels": [
+                "SNX281 in Combination with pembrolizumab (KEYTRUDA\u00ae)"
+              ],
+              "otherNames": [
+                "KEYTRUDA\u00ae"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06026254",
+          "briefTitle": "A Rollover Study for Subjects Who Completed Participation in IMSA101-101 Trial"
+        },
+        "statusModule": {
+          "overallStatus": "UNKNOWN",
+          "startDateStruct": {
+            "date": "2023-09-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "ImmuneSensor Therapeutics Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumor, Adult"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 2
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "IMSA101 + ICI",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immune Checkpoint Inhibitor"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMSA101",
+              "description": "Intra-tumoral administration on Days 1 and 15 of every 28-day cycle",
+              "armGroupLabels": [
+                "Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Immune Checkpoint Inhibitor",
+              "description": "Administered according to product label",
+              "armGroupLabels": [
+                "Combination Therapy"
+              ],
+              "otherNames": [
+                "ICI"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04147234",
+          "briefTitle": "A Study to Find the Best Dose of BI 1387446 Alone or in Combination With Ezabenlimab (BI 754091) in Patients With Different Types of Advanced or Metastatic Cancer (Solid Tumors)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-08-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Boehringer Ingelheim"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Neoplasms"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm A: BI 1387446 50 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 50 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. The injection volume depended on tumor diameter.",
+              "interventionNames": [
+                "Drug: BI 1387446 50 \u03bcg"
+              ]
+            },
+            {
+              "label": "Arm A: BI 1387446 100 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 100 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. The injection volume depended on tumor diameter.",
+              "interventionNames": [
+                "Drug: BI 1387446 100 \u03bcg"
+              ]
+            },
+            {
+              "label": "Arm A: BI 1387446 200 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 200 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. The injection volume depended on tumor diameter.",
+              "interventionNames": [
+                "Drug: BI 1387446 200 \u03bcg"
+              ]
+            },
+            {
+              "label": "Arm A: BI 1387446 400 \u03bcg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 400 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. The injection volume depended on tumor diameter.",
+              "interventionNames": [
+                "Drug: BI 1387446 400 \u03bcg"
+              ]
+            },
+            {
+              "label": "Arm B: BI 1387446 50 \u03bcg / ezabenlimab 240 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 50 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. BI 754091 (ezabenlimab) was administered intravenously at the recommended phase II dose of 240 mg once every 3 weeks. The maximum duration of ezabenlimab treatment was 34 cycles. BI 1387446 injections were preferably performed after completing the ezabenlimab infusion.",
+              "interventionNames": [
+                "Drug: BI 754091"
+              ]
+            },
+            {
+              "label": "Arm B: BI 1387446 100 \u03bcg / ezabenlimab 240 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 100 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. BI 754091 (ezabenlimab) was administered intravenously at the recommended phase II dose of 240 mg once every 3 weeks. The maximum duration of ezabenlimab treatment was 34 cycles. BI 1387446 injections were preferably performed after completing the ezabenlimab infusion.",
+              "interventionNames": [
+                "Drug: BI 754091"
+              ]
+            },
+            {
+              "label": "Arm B: BI 1387446 200 \u03bcg / ezabenlimab 240 mg",
+              "type": "EXPERIMENTAL",
+              "description": "Participants were administered 200 \u03bcg of BI 1387446 intratumorally under visual inspection for visible skin tumors or under imaging guidance. BI 754091 (ezabenlimab) was administered intravenously at the recommended phase II dose of 240 mg once every 3 weeks. The maximum duration of ezabenlimab treatment was 34 cycles. BI 1387446 injections were preferably performed after completing the ezabenlimab infusion.",
+              "interventionNames": [
+                "Drug: BI 754091"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "BI 1387446 50 \u03bcg",
+              "description": "Participants received 50 \u03bcg BI 1387446 intratumorally based on tumor diameter, on Day 1 of a 21-day cycle. Injections were administered under visual inspection for skin tumors or imaging guidance.",
+              "armGroupLabels": [
+                "Arm A: BI 1387446 50 \u03bcg"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "BI 754091",
+              "description": "Participants received BI 754091 (ezabenlimab) intravenously at a dose of 240 mg once every 21-day cycle.",
+              "armGroupLabels": [
+                "Arm B: BI 1387446 100 \u03bcg / ezabenlimab 240 mg",
+                "Arm B: BI 1387446 200 \u03bcg / ezabenlimab 240 mg",
+                "Arm B: BI 1387446 50 \u03bcg / ezabenlimab 240 mg"
+              ],
+              "otherNames": [
+                "Ezabenlimab"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "BI 1387446 100 \u03bcg",
+              "description": "Participants received 100 \u03bcg BI 1387446 intratumorally based on tumor diameter, on Day 1 of a 21-day cycle. Injections were administered under visual inspection for skin tumors or imaging guidance.",
+              "armGroupLabels": [
+                "Arm A: BI 1387446 100 \u03bcg"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "BI 1387446 200 \u03bcg",
+              "description": "Participants received 200 \u03bcg BI 1387446 intratumorally based on tumor diameter, on Day 1 of a 21-day cycle. Injections were administered under visual inspection for skin tumors or imaging guidance.",
+              "armGroupLabels": [
+                "Arm A: BI 1387446 200 \u03bcg"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "BI 1387446 400 \u03bcg",
+              "description": "Participants received 400 \u03bcg BI 1387446 intratumorally based on tumor diameter, on Day 1 of a 21-day cycle. Injections were administered under visual inspection for skin tumors or imaging guidance.",
+              "armGroupLabels": [
+                "Arm A: BI 1387446 400 \u03bcg"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04592484",
+          "briefTitle": "A First-in-Human Study of CDK-002 (exoSTING) in Subjects With Advanced/Metastatic, Recurrent, Injectable Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2020-09-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Codiak BioSciences"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumor"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 27
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "CDK-002",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Biological: CDK-002"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "BIOLOGICAL",
+              "name": "CDK-002",
+              "description": "CDK-002 administered intratumorally",
+              "armGroupLabels": [
+                "CDK-002"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04879849",
+          "briefTitle": "A Study of TAK-676 With Pembrolizumab After Radiation Therapy to Treat a Number of Cancers"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2021-09-09"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Takeda"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Carcinoma, Non-Small-Cell Lung",
+            "Triple Negative Breast Neoplasms",
+            "Squamous Cell Carcinoma of Head and Neck"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Combination Dose Escalation Phase: Radiation + Pembrolizumab + TAK-676",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive image-guided radiation therapy between Day -8 and Day -2. Participants will then receive pembrolizumab 200 milligram (mg), infusion, intravenously (IV), once on Day 1 of Cycle 1 and then every 3 weeks in each 21-day treatment cycle, followed by TAK-676 infusion with escalating doses (0.2 mg and above), IV, once on Days 1, 8, 15 in each 21-day treatment cycle until disease progression, intolerance to pembrolizumab or TAK-676 or withdrawal of consent, whichever occurs first.",
+              "interventionNames": [
+                "Drug: Pembrolizumab",
+                "Drug: TAK-676",
+                "Radiation: Image-guided radiation therapy"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Pembrolizumab",
+              "description": "IV infusion.",
+              "armGroupLabels": [
+                "Combination Dose Escalation Phase: Radiation + Pembrolizumab + TAK-676"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "TAK-676",
+              "description": "IV infusion.",
+              "armGroupLabels": [
+                "Combination Dose Escalation Phase: Radiation + Pembrolizumab + TAK-676"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "Image-guided radiation therapy",
+              "description": "Radiation therapy.",
+              "armGroupLabels": [
+                "Combination Dose Escalation Phase: Radiation + Pembrolizumab + TAK-676"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04144140",
+          "briefTitle": "Study of Intratumorally Administered Stimulator of Interferon Genes (STING) Agonist E7766 in Participants With Advanced Solid Tumors or Lymphomas - INSTAL-101"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2020-02-24"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Eisai Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Lymphoma",
+            "Advanced Solid Tumors"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 24
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation: Advanced Solid Tumors or Lymphomas",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: E7766"
+              ]
+            },
+            {
+              "label": "Dose Expansion: Advanced Solid Tumors or Lymphomas",
+              "type": "EXPERIMENTAL",
+              "description": "Dose identified from dose escalation part for E7766 will be used in dose expansion part.",
+              "interventionNames": [
+                "Drug: E7766"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "E7766",
+              "description": "E7766, solution, intratumorally",
+              "armGroupLabels": [
+                "Dose Escalation: Advanced Solid Tumors or Lymphomas",
+                "Dose Expansion: Advanced Solid Tumors or Lymphomas"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03937141",
+          "briefTitle": "Efficacy and Safety Trial of ADU-S100 and Pembrolizumab in Head and Neck Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-08-26"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Chinook Therapeutics, Inc. (formerly Aduro)"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metastatic Head and Neck Cancer",
+            "Recurrent Head and Neck Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 16
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "ADU-S100 and pembrolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "All eligible subjects will receive intravenous (IV) infusions of pembrolizumab and intratumoral injections of ADU-S100.",
+              "interventionNames": [
+                "Drug: ADU-S100"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ADU-S100",
+              "description": "intratumoral",
+              "armGroupLabels": [
+                "ADU-S100 and pembrolizumab"
+              ],
+              "otherNames": [
+                "MIW815"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05846646",
+          "briefTitle": "Study of PULSAR-ICI +/- IMSA101 in Patients With Oligometastatic NSCLC and RCC"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2023-06-28"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "ImmuneSensor Therapeutics Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Oligometastatic Disease"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 6
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Experimental Arm",
+              "type": "EXPERIMENTAL",
+              "description": "PULSAR-ICI + IMSA101",
+              "interventionNames": [
+                "Drug: IMSA101",
+                "Drug: Immune checkpoint inhibitor",
+                "Radiation: PULSAR"
+              ]
+            },
+            {
+              "label": "Control Arm",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "PULSAR-ICI",
+              "interventionNames": [
+                "Drug: Immune checkpoint inhibitor",
+                "Radiation: PULSAR"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "IMSA101",
+              "description": "Intra-tumoral administration once weekly for the first three weeks of Cycle 1 (Days 1, 8 and 15) and then on Day 1 of Cycles 2 and 3.",
+              "armGroupLabels": [
+                "Experimental Arm"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Immune checkpoint inhibitor",
+              "description": "1st infusion on Cycle 1 Day 2, and then thereafter as per product label",
+              "armGroupLabels": [
+                "Control Arm",
+                "Experimental Arm"
+              ],
+              "otherNames": [
+                "pembrolizumab",
+                "nivolumab"
+              ]
+            },
+            {
+              "type": "RADIATION",
+              "name": "PULSAR",
+              "description": "1st day of Cycles 1, 2 and 3.",
+              "armGroupLabels": [
+                "Control Arm",
+                "Experimental Arm"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05387928",
+          "briefTitle": "A Study of KL340399 in Patients With Advanced Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-06-07"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumors"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 21
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation",
+              "type": "EXPERIMENTAL",
+              "description": "KL340399 weekly on Days 1, 8 and 15 on repeated 21-day cycles in escalating doses.",
+              "interventionNames": [
+                "Drug: KL340399 injection"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "KL340399 injection",
+              "description": "KL340399 injection is a STING-activating. The strength of KL340399 is 0.2 mg/vial\uff0c0.2 mg/vial.",
+              "armGroupLabels": [
+                "Dose Escalation"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03249792",
+          "briefTitle": "Study of MK-2118 Administered as Intratumoral Injection as Monotherapy and in Combination With Pembrolizumab (MK-3475) or by Subcutaneous Injection in Combination With Pembrolizumab in the Treatment of Adults With Advanced/Metastatic Solid Tumors or Lymphomas (MK-2118-001)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2017-09-20"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Merck Sharp & Dohme LLC"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumor",
+            "Lymphoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 140
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm 1 MK-2118 100 \u00b5g Intra-tumoral (IT) Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 100 \u00b5g via IT injection once weekly (Q1W) on Days 1, 8 and 15 of Cycles 1-3 followed by once every 3 weeks (Q3W) on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 300 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 300 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 900 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 900 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 2700 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 2700 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 5400 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 5400 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 7700 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 7700 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 10000 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 10000 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 15000 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 15000 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 1 MK-2118 20000 \u00b5g IT Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 20000 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)"
+              ]
+            },
+            {
+              "label": "Arm 2 MK-2118 2700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 2700 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 2 MK-2118 5400 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 5400 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 2 MK-2118 7700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 7700 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 2 MK-2118 10000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 10000 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 2 MK-2118 15000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 15000 \u00b5g via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-3 followed by Q3W on Day 1 of Cycle 4 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "(Not Enrolled) Arm 3 MK-2118 Visceral IT + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 via IT injection Q1W on Days 1, 8 and 15 of Cycles 1-2 followed by Q3W on Day 1 of Cycle 3 and beyond, for a total of up to \\~35 cycles (up to \\~2 years) and pembrolizumab 200 mg via IV infusion on Day 1 of each cycle for a total of up to \\~35 cycles (up to \\~2 years). Each cycle is 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (IT)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 5000 \u00b5g Subcutaneous (SC) + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 5000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 10000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 10000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 15000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 15000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 20000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 20000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 30000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 30000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 45000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 45000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 60000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 60000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 90000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 90000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 120000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 120000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            },
+            {
+              "label": "Arm 4: MK-2118 150000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive MK-2118 150000 \u00b5g via SC injection Q1W on Days 1 and 8 of Cycle 1 followed by Q1W on Days 1, 8 and 15 of Cycles 2-4, followed Q3W Day 1 of Cycle 5 and beyond, for a total of up to 36 cycles (up to \\~2 years) and receive pembrolizumab 200 mg via IV infusion on Day 1 of Cycle 2 and beyond for a total of up to 36 cycles (up to \\~2 years). Cycle 1 is 2 weeks long and Cycles 2 to 36 are 3 weeks long.",
+              "interventionNames": [
+                "Drug: MK-2118 (SC)",
+                "Biological: Pembrolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "MK-2118 (IT)",
+              "description": "IT injection",
+              "armGroupLabels": [
+                "(Not Enrolled) Arm 3 MK-2118 Visceral IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 1 MK-2118 100 \u00b5g Intra-tumoral (IT) Monotherapy",
+                "Arm 1 MK-2118 10000 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 15000 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 20000 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 2700 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 300 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 5400 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 7700 \u00b5g IT Monotherapy",
+                "Arm 1 MK-2118 900 \u00b5g IT Monotherapy",
+                "Arm 2 MK-2118 10000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 15000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 2700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 5400 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 7700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "MK-2118 (SC)",
+              "description": "SC injection",
+              "armGroupLabels": [
+                "Arm 4: MK-2118 10000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 120000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 15000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 150000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 20000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 30000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 45000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 5000 \u00b5g Subcutaneous (SC) + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 60000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 90000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy"
+              ]
+            },
+            {
+              "type": "BIOLOGICAL",
+              "name": "Pembrolizumab",
+              "description": "IV infusion",
+              "armGroupLabels": [
+                "(Not Enrolled) Arm 3 MK-2118 Visceral IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 10000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 15000 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 2700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 5400 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 2 MK-2118 7700 \u00b5g IT + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 10000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 120000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 15000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 150000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 20000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 30000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 45000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 5000 \u00b5g Subcutaneous (SC) + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 60000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy",
+                "Arm 4: MK-2118 90000 \u00b5g SC + Pembrolizumab 200 mg IV Combination Therapy"
+              ],
+              "otherNames": [
+                "MK-3475"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04109092",
+          "briefTitle": "A Study of Stimulator of Interferon Genes (STING) Agonist E7766 in Non-muscle Invasive Bladder Cancer (NMIBC) Including Participants Unresponsive to Bacillus Calmette-Guerin (BCG) Therapy, INPUT-102"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN",
+          "startDateStruct": {
+            "date": "2020-02-13"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Eisai Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Urinary Bladder Neoplasms"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 0
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Dose Escalation: NMIBC And BCG Unresponsive NMIBC",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: E7766"
+              ]
+            },
+            {
+              "label": "Dose Expansion: CIS With/Without Ta or T1",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: E7766"
+              ]
+            },
+            {
+              "label": "Dose Expansion: High-grade Ta or T1, Without CIS",
+              "type": "EXPERIMENTAL",
+              "interventionNames": [
+                "Drug: E7766"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "E7766",
+              "description": "E7766, solution, intravesically.",
+              "armGroupLabels": [
+                "Dose Escalation: NMIBC And BCG Unresponsive NMIBC",
+                "Dose Expansion: CIS With/Without Ta or T1",
+                "Dose Expansion: High-grade Ta or T1, Without CIS"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04167137",
+          "briefTitle": "Safety and Tolerability of SYNB1891 Injection Alone or in Combination With Atezolizumab in Adult Participants"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2019-12-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Synlogic"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Metastatic Solid Neoplasm",
+            "Lymphoma"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 32
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Arm 1: SYNB1891 Monotherapy",
+              "type": "EXPERIMENTAL",
+              "description": "SYNB1891 monotherapy was administered as an IT injection on Days 1, 8, and 15 of Cycle 1 and Day 1 of subsequent cycles for up to 24 months/35 cycles. The starting dose of SYNB1891 in the first cohort was 1 \u00d7 10\\^6 live cells and was increased in approximately 3-fold increments in subsequent cohorts.",
+              "interventionNames": [
+                "Drug: SYNB1891"
+              ]
+            },
+            {
+              "label": "Arm 2: SYNB1891 in Combination with Atezolizumab",
+              "type": "EXPERIMENTAL",
+              "description": "SYNB1891 was administered as an IT injection on Days 1, 8, and 15 of Cycle 1 and Day 1 of subsequent cycles for up to 24 months/35 cycles. The dose of SYNB1891 in the first cohort was 1 \u00d7 10\\^7 live cells and was increased in an approximately 3-fold increment to 3 \u00d7 10\\^7 live cells in the second cohort.\n\nAtezolizumab was administered in accordance with its recommended dose and schedule (1200 mg IV Q3W) on Day 1 of each cycle for up to 24 months/35 cycles. On days when atezolizumab and SYNB1891 were both administered, SYNB1891 was administered first, followed by at least 1 hour of observation prior to the atezolizumab infusion.",
+              "interventionNames": [
+                "Drug: SYNB1891",
+                "Drug: Atezolizumab"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "SYNB1891",
+              "description": "SYNB1891 was administered as an IT injection over a dose range of 1 x 10\\^6 to 3 x 10\\^8 live cells in Arm 1 and 1 x 10\\^7 to 3 x 10\\^7 in Arm 2.",
+              "armGroupLabels": [
+                "Arm 1: SYNB1891 Monotherapy",
+                "Arm 2: SYNB1891 in Combination with Atezolizumab"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Atezolizumab",
+              "description": "Atezolizumab was administered in accordance with its recommended dose and schedule (1200 mg IV Q3W).",
+              "armGroupLabels": [
+                "Arm 2: SYNB1891 in Combination with Atezolizumab"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05514717",
+          "briefTitle": "A Study of XMT-2056 in Advanced/Recurrent Solid Tumors That Express HER2"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED",
+          "startDateStruct": {
+            "date": "2023-01-24"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Day One Biopharmaceuticals, Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "HER2-positive Breast Cancer",
+            "HER2-positive Gastric Cancer",
+            "HER2-positive Non-Small Cell Lung Cancer",
+            "HER2-positive Colorectal Cancer",
+            "HER2-positive Tumors",
+            "HER2 Low Breast Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 57
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "XMT-2056",
+              "type": "EXPERIMENTAL",
+              "description": "XMT-2056 alone (monotherapy)",
+              "interventionNames": [
+                "Drug: XMT-2056"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "XMT-2056",
+              "description": "XMT-2056 will be administered through a vein in your arm or port catheter (intravenously)",
+              "armGroupLabels": [
+                "XMT-2056"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05756348",
+          "briefTitle": "Durability of Two Skin Barrier Protectants (SBP)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2022-10-06"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Medline Industries"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Skin Hydration in Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "NA"
+          ],
+          "enrollmentInfo": {
+            "count": 42
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "receives both product",
+              "type": "OTHER",
+              "description": "all participants receive both products under evaluation.",
+              "interventionNames": [
+                "Device: Marathon\u00ae XL No Sting Cyanoacrylate Skin Protectant and 3M\u2122 Cavilon\u2122 Advanced Skin Protectant"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Marathon\u00ae XL No Sting Cyanoacrylate Skin Protectant and 3M\u2122 Cavilon\u2122 Advanced Skin Protectant",
+              "description": "All participants will receive both device interventions listed above.",
+              "armGroupLabels": [
+                "receives both product"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01762020",
+          "briefTitle": "Barrier Film vs. Standard Skin Care in Preventing Dermatitis in Women With Breast Cancer Receiving Radiation"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED",
+          "startDateStruct": {
+            "date": "2013-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Breast Cancer",
+            "Dermatitis"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 56
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "3M Cavilon No Sting Barrier Film",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Two of four regions of the breast will be randomly chosen to receive 3M Cavilon No Sting Barrier Film treatment twice per week.",
+              "interventionNames": [
+                "Device: 3M Cavilon No Sting Barrier Film"
+              ]
+            },
+            {
+              "label": "Standard preparations",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Standard treatment",
+              "interventionNames": [
+                "Drug: Standard Preparation"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "3M Cavilon No Sting Barrier Film",
+              "description": "Half the breast will receive 3M Cavilon No Sting Barrier Film and one half will receive standard skin care",
+              "armGroupLabels": [
+                "3M Cavilon No Sting Barrier Film"
+              ],
+              "otherNames": [
+                "Cavilon no-sting"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Standard Preparation",
+              "description": "standard creams",
+              "armGroupLabels": [
+                "Standard preparations"
+              ],
+              "otherNames": [
+                "standard creams"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

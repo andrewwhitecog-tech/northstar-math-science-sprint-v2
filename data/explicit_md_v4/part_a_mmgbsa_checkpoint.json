@@ -1,0 +1,745 @@
+{
+  "hardware_part_a": {
+    "checked_at_utc": "2026-12-20T13:09:45.206223+00:00",
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3060",
+        "util_pct": 21.0,
+        "mem_used_mib": 10800.0,
+        "mem_free_mib": 1311.0,
+        "mem_total_mib": 12288.0
+      },
+      {
+        "index": 1,
+        "name": "NVIDIA GeForce RTX 3060",
+        "util_pct": 100.0,
+        "mem_used_mib": 11734.0,
+        "mem_free_mib": 377.0,
+        "mem_total_mib": 12288.0
+      }
+    ],
+    "selected_platform": "CPU",
+    "selected_properties": {
+      "Threads": "4"
+    },
+    "gpu0_untouched": true
+  },
+  "part_a_mmgbsa_7complex": {
+    "forcefield": "amber14/protein.ff14SB.xml + openff-2.2.0 (Sage) + implicit/obc2.xml",
+    "charge_policy_disclosure": "CHARGE POLICY DISCLOSURE: AmberTools (`sqm`) AM1-BCC unavailable (AmberTools (sqm/antechamber) not installed on workstation.). Assigned RDKit MMFF94 partial charges (net charge -1.000000 e) with OpenFF Sage (openff-2.2.0). Electrostatic MM/GBSA terms should be interpreted as MMFF94-charged OBC2 binding energies.",
+    "protocol": "1500-step EM + 5 ps equil + 20 ps sidechain-free relaxation (CA k=2.0 kcal/mol/A^2, 300 K, 2 fs, HBonds) + 20-snapshot exact NoCutoff single-trajectory MM/GBSA",
+    "ranked_complexes": [
+      {
+        "compound_id": "NSP-KEAP-06",
+        "series": "Naphthalene-Sulfonamide (Di-Acid -2)",
+        "smiles": "Cc1cc(C)c(C)c(S(=O)(=O)N(CC(=O)O)c2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c1C",
+        "smiles_ph74": "Cc1cc(C)c(C)c(S(=O)(=O)N(CC(=O)[O-])c2ccc(N3CC[C@H](C(=O)[O-])C3)c3ccccc23)c1C",
+        "pActivity": 6.793,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 161.1,
+        "cLogP": 4.26,
+        "Ro5_violations": 1,
+        "formal_charge_ph74": -2,
+        "cip_expected": "(3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "constrained_embed_mmff94s_clash_screened",
+          "template_sdf": "CHEMBL3899754_boltz2_pose.sdf",
+          "mcs_heavy_atoms": 32,
+          "core_rmsd_vs_template_A": 0.1525,
+          "min_protein_heavy_dist_A": 2.276,
+          "clash_penalty": 0.288,
+          "mmff94s_energy_kcal_mol": 57.274,
+          "cip_centers_3d": [
+            [
+              23,
+              "S"
+            ]
+          ],
+          "selected_seed": 440
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4407,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 64,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 664.15,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 0.91,
+        "lig_rmsd_20ps_sd_A": 0.121,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -50.155,
+            "sd": 5.639,
+            "sem": 1.261
+          },
+          "dE_elec": {
+            "mean": -193.873,
+            "sd": 14.182,
+            "sem": 3.171
+          },
+          "dG_GB": {
+            "mean": 168.611,
+            "sd": 12.578,
+            "sem": 2.812
+          },
+          "dG_SA": {
+            "mean": -8.282,
+            "sd": 0.248,
+            "sem": 0.056
+          },
+          "dG_polar_total": {
+            "mean": -25.262,
+            "sd": 6.775,
+            "sem": 1.515
+          },
+          "dG_nonpolar_total": {
+            "mean": -58.437,
+            "sd": 5.728,
+            "sem": 1.281
+          },
+          "dG_bind": {
+            "mean": -83.698,
+            "sd": 6.194,
+            "sem": 1.385
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.02271
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.77,
+          "Arg483": 2.76,
+          "Ser508": 2.71,
+          "Gln530": 8.03,
+          "Ser555": 6.23,
+          "Ser602": 3.02,
+          "COO_Arg415": 2.77,
+          "COO_Arg483": 2.76,
+          "COO_Ser508": 2.71
+        },
+        "arg483_occ_le_3p5_pct": 100.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 113.0,
+        "mmgbsa_rank": 1
+      },
+      {
+        "compound_id": "NSP-KEAP-05",
+        "series": "Naphthalene-Sulfonamide (0 Ro5)",
+        "smiles": "COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CC[C@H](C(=O)O)C3)c3ccccc23)c(C)c1",
+        "smiles_ph74": "COc1cc(C)c(S(=O)(=O)Nc2ccc(N3CC[C@H](C(=O)[O-])C3)c3ccccc23)c(C)c1",
+        "pActivity": 6.01,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 977.2,
+        "cLogP": 4.18,
+        "Ro5_violations": 0,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "constrained_embed_mmff94s_clash_screened",
+          "template_sdf": "CHEMBL3899754_boltz2_pose.sdf",
+          "mcs_heavy_atoms": 30,
+          "core_rmsd_vs_template_A": 0.1339,
+          "min_protein_heavy_dist_A": 2.509,
+          "clash_penalty": 0.0,
+          "mmff94s_energy_kcal_mol": 25.492,
+          "cip_centers_3d": [
+            [
+              18,
+              "S"
+            ]
+          ],
+          "selected_seed": 236
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4400,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 57,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 537.93,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.346,
+        "lig_rmsd_20ps_sd_A": 0.131,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -42.002,
+            "sd": 4.267,
+            "sem": 0.954
+          },
+          "dE_elec": {
+            "mean": -133.871,
+            "sd": 5.48,
+            "sem": 1.225
+          },
+          "dG_GB": {
+            "mean": 110.584,
+            "sd": 3.208,
+            "sem": 0.717
+          },
+          "dG_SA": {
+            "mean": -7.143,
+            "sd": 0.173,
+            "sem": 0.039
+          },
+          "dG_polar_total": {
+            "mean": -23.287,
+            "sd": 6.418,
+            "sem": 1.435
+          },
+          "dG_nonpolar_total": {
+            "mean": -49.145,
+            "sd": 4.26,
+            "sem": 0.953
+          },
+          "dG_bind": {
+            "mean": -72.433,
+            "sd": 6.235,
+            "sem": 1.394
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.021658
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.78,
+          "Arg483": 2.77,
+          "Ser508": 2.65,
+          "Gln530": 7.75,
+          "Ser555": 5.44,
+          "Ser602": 4.86,
+          "COO_Arg415": 2.78,
+          "COO_Arg483": 2.77,
+          "COO_Ser508": 2.65
+        },
+        "arg483_occ_le_3p5_pct": 100.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 118.2,
+        "mmgbsa_rank": 2
+      },
+      {
+        "compound_id": "NSP-KEAP-03",
+        "series": "Benzotriazole (N-Me, 4-F)",
+        "smiles": "Cc1cc(F)cc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+        "smiles_ph74": "Cc1cc(F)cc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)[O-])cc2C1",
+        "pActivity": 7.071,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 84.9,
+        "cLogP": 5.08,
+        "Ro5_violations": 2,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(2S,3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "constrained_embed_mmff94s_clash_screened",
+          "template_sdf": "NSP_KEAP_02_stereolocked_2S3S.sdf",
+          "mcs_heavy_atoms": 37,
+          "core_rmsd_vs_template_A": 0.1167,
+          "min_protein_heavy_dist_A": 2.529,
+          "clash_penalty": 0.0,
+          "mmff94s_energy_kcal_mol": 71.415,
+          "cip_centers_3d": [
+            [
+              18,
+              "S"
+            ],
+            [
+              30,
+              "S"
+            ]
+          ],
+          "selected_seed": 253
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4411,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 68,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 574.76,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.533,
+        "lig_rmsd_20ps_sd_A": 0.348,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -42.492,
+            "sd": 3.383,
+            "sem": 0.756
+          },
+          "dE_elec": {
+            "mean": -117.619,
+            "sd": 4.816,
+            "sem": 1.077
+          },
+          "dG_GB": {
+            "mean": 110.369,
+            "sd": 2.8,
+            "sem": 0.626
+          },
+          "dG_SA": {
+            "mean": -7.708,
+            "sd": 0.172,
+            "sem": 0.038
+          },
+          "dG_polar_total": {
+            "mean": -7.25,
+            "sd": 2.849,
+            "sem": 0.637
+          },
+          "dG_nonpolar_total": {
+            "mean": -50.2,
+            "sd": 3.364,
+            "sem": 0.752
+          },
+          "dG_bind": {
+            "mean": -57.45,
+            "sd": 2.932,
+            "sem": 0.656
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.025011
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.79,
+          "Arg483": 2.8,
+          "Ser508": 2.73,
+          "Gln530": 3.03,
+          "Ser555": 3.87,
+          "Ser602": 4.24,
+          "COO_Arg415": 2.79,
+          "COO_Arg483": 2.8,
+          "COO_Ser508": 2.73
+        },
+        "arg483_occ_le_3p5_pct": 100.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 160.1,
+        "mmgbsa_rank": 3
+      },
+      {
+        "compound_id": "CHEMBL4644995",
+        "series": "Benzotriazole (Parent Ref)",
+        "smiles": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)c(C)cc(C)c3C)CC4)[C@H](C)C(=O)O)ccc21",
+        "smiles_ph74": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)c(C)cc(C)c3C)CC4)[C@H](C)C(=O)[O-])ccc21",
+        "pActivity": 10.1549,
+        "pActivity_source": "Experimental Kd (0.07 nM)",
+        "kd_nM": 0.07,
+        "cLogP": 6.044,
+        "Ro5_violations": 2,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(2S,3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "rigid_mcs_kabsch_from_true_stereo_sdf",
+          "mcs_heavy_atoms": 38,
+          "mcs_align_rmsd_A": 1.5577,
+          "cip_centers_3d": [
+            [
+              9,
+              "S"
+            ],
+            [
+              32,
+              "S"
+            ]
+          ]
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4420,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 77,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 580.02,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.369,
+        "lig_rmsd_20ps_sd_A": 0.147,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -45.001,
+            "sd": 3.794,
+            "sem": 0.848
+          },
+          "dE_elec": {
+            "mean": -117.357,
+            "sd": 8.214,
+            "sem": 1.837
+          },
+          "dG_GB": {
+            "mean": 113.023,
+            "sd": 5.456,
+            "sem": 1.22
+          },
+          "dG_SA": {
+            "mean": -8.026,
+            "sd": 0.194,
+            "sem": 0.043
+          },
+          "dG_polar_total": {
+            "mean": -4.334,
+            "sd": 4.718,
+            "sem": 1.055
+          },
+          "dG_nonpolar_total": {
+            "mean": -53.027,
+            "sd": 3.831,
+            "sem": 0.857
+          },
+          "dG_bind": {
+            "mean": -57.361,
+            "sd": 3.391,
+            "sem": 0.758
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.028076
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.77,
+          "Arg483": 2.78,
+          "Ser508": 2.71,
+          "Gln530": 3.1,
+          "Ser555": 4.07,
+          "Ser602": 3.99,
+          "COO_Arg415": 2.77,
+          "COO_Arg483": 2.78,
+          "COO_Ser508": 2.71
+        },
+        "arg483_occ_le_3p5_pct": 100.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 270.8,
+        "mmgbsa_rank": 4
+      },
+      {
+        "compound_id": "NSP-KEAP-01",
+        "series": "Benzotriazole (N-Me, 4-OMe)",
+        "smiles": "COc1cc(C)c(C(=O)N2CCc3ccc([C@@H](c4ccc5c(nnn5C)c4C)[C@H](C)C(=O)O)cc3C2)c(C)c1",
+        "smiles_ph74": "COc1cc(C)c(C(=O)N2CCc3ccc([C@@H](c4ccc5c(nnn5C)c4C)[C@H](C)C(=O)[O-])cc3C2)c(C)c1",
+        "pActivity": 7.19,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 64.6,
+        "cLogP": 4.95,
+        "Ro5_violations": 1,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(2S,3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "constrained_embed_mmff94s_clash_screened",
+          "template_sdf": "NSP_KEAP_02_stereolocked_2S3S.sdf",
+          "mcs_heavy_atoms": 39,
+          "core_rmsd_vs_template_A": 0.0964,
+          "min_protein_heavy_dist_A": 2.521,
+          "clash_penalty": 0.0,
+          "mmff94s_energy_kcal_mol": 78.075,
+          "cip_centers_3d": [
+            [
+              16,
+              "S"
+            ],
+            [
+              28,
+              "S"
+            ]
+          ],
+          "selected_seed": 338
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4415,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 72,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 572.01,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.21,
+        "lig_rmsd_20ps_sd_A": 0.285,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -45.199,
+            "sd": 2.798,
+            "sem": 0.626
+          },
+          "dE_elec": {
+            "mean": -106.02,
+            "sd": 6.948,
+            "sem": 1.554
+          },
+          "dG_GB": {
+            "mean": 104.499,
+            "sd": 4.651,
+            "sem": 1.04
+          },
+          "dG_SA": {
+            "mean": -7.856,
+            "sd": 0.23,
+            "sem": 0.051
+          },
+          "dG_polar_total": {
+            "mean": -1.521,
+            "sd": 4.501,
+            "sem": 1.006
+          },
+          "dG_nonpolar_total": {
+            "mean": -53.055,
+            "sd": 2.893,
+            "sem": 0.647
+          },
+          "dG_bind": {
+            "mean": -54.577,
+            "sd": 4.187,
+            "sem": 0.936
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.029147
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.78,
+          "Arg483": 2.99,
+          "Ser508": 2.72,
+          "Gln530": 3.17,
+          "Ser555": 4.67,
+          "Ser602": 3.17,
+          "COO_Arg415": 2.78,
+          "COO_Arg483": 2.99,
+          "COO_Ser508": 2.72
+        },
+        "arg483_occ_le_3p5_pct": 90.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 194.0,
+        "mmgbsa_rank": 5
+      },
+      {
+        "compound_id": "NSP-KEAP-02",
+        "series": "Benzotriazole (#1 Potency)",
+        "smiles": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)cc(OC)cc3C)CC4)[C@H](C)C(=O)O)ccc21",
+        "smiles_ph74": "CCn1nnc2c(C)c([C@H](c3ccc4c(c3)CN(C(=O)c3c(C)cc(OC)cc3C)CC4)[C@H](C)C(=O)[O-])ccc21",
+        "pActivity": 7.925,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 11.9,
+        "cLogP": 5.44,
+        "Ro5_violations": 2,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(2S,3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "reused_verified_stereolocked_sdf",
+          "src_sdf": "NSP_KEAP_02_stereolocked_2S3S.sdf",
+          "cip_centers_3d": [
+            [
+              9,
+              "S"
+            ],
+            [
+              32,
+              "S"
+            ]
+          ]
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4418,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 75,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 565.94,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.087,
+        "lig_rmsd_20ps_sd_A": 0.206,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -49.622,
+            "sd": 4.926,
+            "sem": 1.101
+          },
+          "dE_elec": {
+            "mean": -88.842,
+            "sd": 5.027,
+            "sem": 1.124
+          },
+          "dG_GB": {
+            "mean": 92.821,
+            "sd": 4.198,
+            "sem": 0.939
+          },
+          "dG_SA": {
+            "mean": -8.328,
+            "sd": 0.291,
+            "sem": 0.065
+          },
+          "dG_polar_total": {
+            "mean": 3.98,
+            "sd": 3.892,
+            "sem": 0.87
+          },
+          "dG_nonpolar_total": {
+            "mean": -57.95,
+            "sd": 5.099,
+            "sem": 1.14
+          },
+          "dG_bind": {
+            "mean": -53.97,
+            "sd": 3.809,
+            "sem": 0.852
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.025611
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.74,
+          "Arg483": 5.03,
+          "Ser508": 2.65,
+          "Gln530": 3.14,
+          "Ser555": 3.86,
+          "Ser602": 2.91,
+          "COO_Arg415": 2.74,
+          "COO_Arg483": 5.03,
+          "COO_Ser508": 2.65
+        },
+        "arg483_occ_le_3p5_pct": 0.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 129.2,
+        "mmgbsa_rank": 6
+      },
+      {
+        "compound_id": "NSP-KEAP-04",
+        "series": "Benzotriazole (#1 MPO, 0 Ro5)",
+        "smiles": "Cc1noc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+        "smiles_ph74": "Cc1noc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)[O-])cc2C1",
+        "pActivity": 7.053,
+        "pActivity_source": "QSAR Predicted",
+        "kd_nM": 88.5,
+        "cLogP": 3.93,
+        "Ro5_violations": 0,
+        "formal_charge_ph74": -1,
+        "cip_expected": "(2S,3S)",
+        "cip_retention_pct": 100.0,
+        "cip_passed_frames": "20/20",
+        "pose_meta": {
+          "pose_method": "reused_verified_stereolocked_sdf",
+          "src_sdf": "NSP_KEAP_04_stereolocked_2S3S.sdf",
+          "cip_centers_3d": [
+            [
+              16,
+              "S"
+            ],
+            [
+              28,
+              "S"
+            ]
+          ]
+        },
+        "charge_method": "rdkit_mmff94",
+        "n_atoms_complex": 4407,
+        "n_atoms_protein": 4343,
+        "n_atoms_ligand": 64,
+        "dynamics_engine": "Onsager RF (eps=78.5, 0.9 nm, HMR 4 fs, CPU-4T) + Exact NoCutoff OBC2 MM/GBSA scoring",
+        "minimized_pe_kcal_mol": 450.67,
+        "relaxation_ps": 20.0,
+        "equilibration_ps": 5.0,
+        "n_snapshots": 20,
+        "lig_rmsd_20ps_mean_A": 1.116,
+        "lig_rmsd_20ps_sd_A": 0.167,
+        "mmgbsa_kcal_mol": {
+          "dE_vdW": {
+            "mean": -40.476,
+            "sd": 3.169,
+            "sem": 0.709
+          },
+          "dE_elec": {
+            "mean": -104.933,
+            "sd": 5.712,
+            "sem": 1.277
+          },
+          "dG_GB": {
+            "mean": 99.723,
+            "sd": 4.233,
+            "sem": 0.947
+          },
+          "dG_SA": {
+            "mean": -7.43,
+            "sd": 0.252,
+            "sem": 0.056
+          },
+          "dG_polar_total": {
+            "mean": -5.211,
+            "sd": 4.059,
+            "sem": 0.908
+          },
+          "dG_nonpolar_total": {
+            "mean": -47.907,
+            "sd": 3.213,
+            "sem": 0.719
+          },
+          "dG_bind": {
+            "mean": -53.117,
+            "sd": 3.286,
+            "sem": 0.735
+          }
+        },
+        "identity_checks": {
+          "max_bonded_cancellation_err_kcal": 0.0,
+          "max_nb_split_identity_err_kcal": 0.024437
+        },
+        "mean_contacts_A": {
+          "Arg415": 2.77,
+          "Arg483": 2.81,
+          "Ser508": 2.65,
+          "Gln530": 3.09,
+          "Ser555": 3.87,
+          "Ser602": 2.9,
+          "COO_Arg415": 2.77,
+          "COO_Arg483": 2.81,
+          "COO_Ser508": 2.65
+        },
+        "arg483_occ_le_3p5_pct": 100.0,
+        "arg415_occ_le_3p5_pct": 100.0,
+        "ser508_occ_le_3p5_pct": 100.0,
+        "wall_time_s": 156.7,
+        "mmgbsa_rank": 7
+      }
+    ],
+    "correlations": {
+      "all_7_complexes": {
+        "pearson_r": 0.416,
+        "pearson_p": 0.35322,
+        "spearman_rho": 0.5,
+        "spearman_p": 0.25317
+      },
+      "monoanionic_6_complexes_q_minus1": {
+        "pearson_r": 0.4231,
+        "pearson_p": 0.40323,
+        "spearman_rho": 0.2571,
+        "spearman_p": 0.62279
+      }
+    }
+  }
+}

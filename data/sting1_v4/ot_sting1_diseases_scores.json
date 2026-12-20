@@ -1,0 +1,186 @@
+{
+  "target": {
+    "id": "ENSG00000184584",
+    "approvedSymbol": "STING1",
+    "associatedDiseases": {
+      "count": 1263,
+      "rows": [
+        {
+          "score": 0.7429813870798532,
+          "disease": {
+            "id": "MONDO_0014405",
+            "name": "STING-associated vasculopathy with onset in infancy"
+          }
+        },
+        {
+          "score": 0.4846479501480508,
+          "disease": {
+            "id": "MONDO_0100096",
+            "name": "COVID-19"
+          }
+        },
+        {
+          "score": 0.4798458545351478,
+          "disease": {
+            "id": "MONDO_0005502",
+            "name": "dengue disease"
+          }
+        },
+        {
+          "score": 0.47227328662260903,
+          "disease": {
+            "id": "MONDO_0005420",
+            "name": "hypothyroidism"
+          }
+        },
+        {
+          "score": 0.3790670836223145,
+          "disease": {
+            "id": "MONDO_0005091",
+            "name": "severe acute respiratory syndrome"
+          }
+        },
+        {
+          "score": 0.37159445188330886,
+          "disease": {
+            "id": "MONDO_0018827",
+            "name": "familial chilblain lupus"
+          }
+        },
+        {
+          "score": 0.3325061111675312,
+          "disease": {
+            "id": "EFO_1001898",
+            "name": "mucositis"
+          }
+        },
+        {
+          "score": 0.3320441363491753,
+          "disease": {
+            "id": "GO_0009314",
+            "name": "response to radiation"
+          }
+        },
+        {
+          "score": 0.19343787816365932,
+          "disease": {
+            "id": "MONDO_0003847",
+            "name": "hereditary disease"
+          }
+        },
+        {
+          "score": 0.19328012774542452,
+          "disease": {
+            "id": "MONDO_0019751",
+            "name": "autoinflammatory syndrome"
+          }
+        },
+        {
+          "score": 0.1680174742925929,
+          "disease": {
+            "id": "MONDO_0002898",
+            "name": "skin cancer"
+          }
+        },
+        {
+          "score": 0.16141693653179495,
+          "disease": {
+            "id": "MONDO_0005012",
+            "name": "cutaneous melanoma"
+          }
+        },
+        {
+          "score": 0.14703446287540742,
+          "disease": {
+            "id": "MONDO_0005580",
+            "name": "esophageal squamous cell carcinoma"
+          }
+        },
+        {
+          "score": 0.13432280452783227,
+          "disease": {
+            "id": "MONDO_0005096",
+            "name": "squamous cell carcinoma"
+          }
+        },
+        {
+          "score": 0.12281675017561673,
+          "disease": {
+            "id": "MONDO_0010150",
+            "name": "head and neck squamous cell carcinoma"
+          }
+        },
+        {
+          "score": 0.12137004367955642,
+          "disease": {
+            "id": "MONDO_0005070",
+            "name": "neoplasm"
+          }
+        },
+        {
+          "score": 0.12125185756246416,
+          "disease": {
+            "id": "MONDO_0002531",
+            "name": "skin neoplasm"
+          }
+        },
+        {
+          "score": 0.12036076826903683,
+          "disease": {
+            "id": "MONDO_0004992",
+            "name": "cancer"
+          }
+        },
+        {
+          "score": 0.1197704844119217,
+          "disease": {
+            "id": "MONDO_0015796",
+            "name": "acute lung injury"
+          }
+        },
+        {
+          "score": 0.11843666166002359,
+          "disease": {
+            "id": "EFO_0000544",
+            "name": "infection"
+          }
+        },
+        {
+          "score": 0.11803033418002369,
+          "disease": {
+            "id": "MONDO_0005138",
+            "name": "lung carcinoma"
+          }
+        },
+        {
+          "score": 0.11662634301024302,
+          "disease": {
+            "id": "MONDO_0007256",
+            "name": "hepatocellular carcinoma"
+          }
+        },
+        {
+          "score": 0.11657700438415328,
+          "disease": {
+            "id": "MONDO_0007915",
+            "name": "systemic lupus erythematosus"
+          }
+        },
+        {
+          "score": 0.11593971871888452,
+          "disease": {
+            "id": "MONDO_0024331",
+            "name": "colorectal carcinoma"
+          }
+        },
+        {
+          "score": 0.11498022855039779,
+          "disease": {
+            "id": "MONDO_0005292",
+            "name": "colitis"
+          }
+        }
+      ]
+    }
+  }
+}

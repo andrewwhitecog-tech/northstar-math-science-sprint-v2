@@ -1,0 +1,339 @@
+{
+  "timestamp_utc": "2026-12-21T02:18:06Z",
+  "wave": 12,
+  "method": "Truth-First Non-Redundant Cube Audit + 125k-Conflict/Cube CaDiCaL 1.9.5 Branch B Deep Push",
+  "conflict_budget_per_cube": 125000,
+  "truth_first_cube_audit": {
+    "branch_A_valid_cubes": 32,
+    "branch_A_algebraic_unsat": 8,
+    "branch_A_unsat_pct": 25.0,
+    "branch_B_raw_cubes": 32,
+    "branch_B_structural_mp_excluded": 8,
+    "branch_B_valid_cubes": 24,
+    "branch_B_algebraic_unsat": 6,
+    "branch_B_cdcl_new_unsat": 0,
+    "branch_B_valid_unsat_total": 6,
+    "branch_B_valid_unsat_pct": 25.0,
+    "combined_valid_cubes": 56,
+    "combined_valid_unsat": 14,
+    "combined_valid_unsat_pct": 25.0,
+    "raw_64cube_unsat_wave11_plus_12": 22
+  },
+  "total_sat_found": 0,
+  "wave12_open_cubes_pushed": 18,
+  "wave12_conflicts": 2250020,
+  "wave12_propagations": 674494185,
+  "cumulative_conflicts_wave11_plus_12": 5400067,
+  "wave12_wall_time_sec": 333.361,
+  "top_independent_non_xor_lookahead_vars": [
+    {
+      "var": 602,
+      "prop_pos": 30,
+      "prop_neg": 101,
+      "product": 3030
+    },
+    {
+      "var": 482,
+      "prop_pos": 28,
+      "prop_neg": 99,
+      "product": 2772
+    },
+    {
+      "var": 241,
+      "prop_pos": 224,
+      "prop_neg": 7,
+      "product": 1568
+    },
+    {
+      "var": 244,
+      "prop_pos": 224,
+      "prop_neg": 6,
+      "product": 1344
+    },
+    {
+      "var": 242,
+      "prop_pos": 110,
+      "prop_neg": 9,
+      "product": 990
+    }
+  ],
+  "branch_B_meta": {
+    "branch": "B",
+    "vars": 13020,
+    "clauses": 30071,
+    "cube_vars": 5
+  },
+  "pushed_cube_results": [
+    {
+      "branch": "B",
+      "cube_id": 0,
+      "assumptions": [
+        -243,
+        -481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 76.193,
+      "conflicts": 125002,
+      "propagations": 35371870
+    },
+    {
+      "branch": "B",
+      "cube_id": 1,
+      "assumptions": [
+        243,
+        -481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 91.404,
+      "conflicts": 125003,
+      "propagations": 37220622
+    },
+    {
+      "branch": "B",
+      "cube_id": 2,
+      "assumptions": [
+        -243,
+        481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 89.948,
+      "conflicts": 125000,
+      "propagations": 37398060
+    },
+    {
+      "branch": "B",
+      "cube_id": 3,
+      "assumptions": [
+        243,
+        481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 95.716,
+      "conflicts": 125002,
+      "propagations": 39966312
+    },
+    {
+      "branch": "B",
+      "cube_id": 4,
+      "assumptions": [
+        -243,
+        -481,
+        601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 73.035,
+      "conflicts": 125002,
+      "propagations": 37679378
+    },
+    {
+      "branch": "B",
+      "cube_id": 5,
+      "assumptions": [
+        243,
+        -481,
+        601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 84.031,
+      "conflicts": 125001,
+      "propagations": 39921176
+    },
+    {
+      "branch": "B",
+      "cube_id": 8,
+      "assumptions": [
+        -243,
+        -481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 75.652,
+      "conflicts": 125000,
+      "propagations": 36391085
+    },
+    {
+      "branch": "B",
+      "cube_id": 9,
+      "assumptions": [
+        243,
+        -481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 74.71,
+      "conflicts": 125000,
+      "propagations": 39004989
+    },
+    {
+      "branch": "B",
+      "cube_id": 10,
+      "assumptions": [
+        -243,
+        481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 52.848,
+      "conflicts": 125000,
+      "propagations": 36517209
+    },
+    {
+      "branch": "B",
+      "cube_id": 11,
+      "assumptions": [
+        243,
+        481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 63.029,
+      "conflicts": 125000,
+      "propagations": 37019194
+    },
+    {
+      "branch": "B",
+      "cube_id": 12,
+      "assumptions": [
+        -243,
+        -481,
+        601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 62.781,
+      "conflicts": 125002,
+      "propagations": 39684278
+    },
+    {
+      "branch": "B",
+      "cube_id": 13,
+      "assumptions": [
+        243,
+        -481,
+        601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 60.716,
+      "conflicts": 125001,
+      "propagations": 37928243
+    },
+    {
+      "branch": "B",
+      "cube_id": 24,
+      "assumptions": [
+        -243,
+        -481,
+        -601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 75.344,
+      "conflicts": 125000,
+      "propagations": 39211230
+    },
+    {
+      "branch": "B",
+      "cube_id": 25,
+      "assumptions": [
+        243,
+        -481,
+        -601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 53.101,
+      "conflicts": 125002,
+      "propagations": 36658459
+    },
+    {
+      "branch": "B",
+      "cube_id": 26,
+      "assumptions": [
+        -243,
+        481,
+        -601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 50.969,
+      "conflicts": 125001,
+      "propagations": 36452064
+    },
+    {
+      "branch": "B",
+      "cube_id": 27,
+      "assumptions": [
+        243,
+        481,
+        -601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 48.52,
+      "conflicts": 125001,
+      "propagations": 35132316
+    },
+    {
+      "branch": "B",
+      "cube_id": 28,
+      "assumptions": [
+        -243,
+        -481,
+        601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 28.302,
+      "conflicts": 125002,
+      "propagations": 35091349
+    },
+    {
+      "branch": "B",
+      "cube_id": 29,
+      "assumptions": [
+        243,
+        -481,
+        601,
+        123,
+        121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 30.203,
+      "conflicts": 125001,
+      "propagations": 37846351
+    }
+  ],
+  "payload_sha256": "8c71620fd9bcb41d6c167ff904b052476f1fc18ead08a7b05b4b04fc0148925a"
+}

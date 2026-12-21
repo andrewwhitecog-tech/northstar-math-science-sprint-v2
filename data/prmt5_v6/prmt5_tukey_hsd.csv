@@ -1,0 +1,11 @@
+Target,Model_Key,Mean_Abs_Error,Tier,p_vs_Best,Distinguishable_From_Best
+pActivity,Morgan Circular FP__SVR (RBF),0.5488,Tier A,,
+pActivity,Morgan Circular FP__RidgeCV,0.5738,Tier A,0.5996,False
+pActivity,Morgan Circular FP__ElasticNetCV,0.5969,Tier B,0.0047,True
+pActivity,2D Descriptors__SVR (RBF),0.6138,Tier B,0.0,True
+pActivity,Morgan Circular FP__Random Forest,0.6837,Tier C,0.0,True
+pActivity,2D Descriptors__Random Forest,0.6956,Tier C,0.0,True
+pActivity,Morgan Circular FP__Gradient Boosting,0.6996,Tier C,0.0,True
+pActivity,2D Descriptors__RidgeCV,0.7266,Tier D,0.0,True
+pActivity,2D Descriptors__Gradient Boosting,0.7362,Tier D,0.0,True
+pActivity,2D Descriptors__ElasticNetCV,0.7401,Tier D,0.0,True

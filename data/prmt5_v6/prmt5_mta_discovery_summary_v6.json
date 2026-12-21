@@ -1,0 +1,294 @@
+{
+  "generated_utc": "2026-12-21T02:18:56.312079+00:00",
+  "target": {
+    "symbol": "PRMT5",
+    "uniprot": "O14744",
+    "chembl_single_protein_id": "CHEMBL1795116",
+    "chembl_version": "ChEMBL_37 (2026-05-01)",
+    "ensembl_id_verified": "ENSG00000100462",
+    "ensembl_audit_note": "Verified live: ENSG00000100461 is neighboring chr14q11.2 gene RBM23; true human PRMT5 (UniProt O14744) is ENSG00000100462",
+    "biology": "MTA-cooperative synthetic lethality in MTAP-deleted (9p21 co-deleted) cancers"
+  },
+  "curated_series": {
+    "raw_exact_nM_records": 1194,
+    "unique_compounds": 1068,
+    "unique_murcko_scaffolds": 565,
+    "standard_type_counts": {
+      "IC50": 1051,
+      "Ki": 10,
+      "Kd": 7
+    },
+    "mechanism_tag_counts": {
+      "SAM/Substrate-Mode": 630,
+      "PRMT5 Inhibitor": 240,
+      "MTA-Cooperative": 180,
+      "Direct Binder": 18
+    },
+    "pActivity_min": 3.2351,
+    "pActivity_median": 6.6738,
+    "pActivity_max": 10.699,
+    "pains_clean_count": 1033,
+    "brenk_clean_count": 908,
+    "nih_clean_count": 976,
+    "all_3_filters_clean_count": 885,
+    "pains_clean_pareto_front_count": 31
+  },
+  "qsar_benchmark": {
+    "split_protocol": "0%-overlap balanced Bemis-Murcko scaffold split",
+    "n_train": 855,
+    "train_scaffolds": 451,
+    "n_test": 213,
+    "test_scaffolds": 114,
+    "models_evaluated": 10,
+    "champion_model": "Morgan Circular FP__SVR (RBF)",
+    "champion_cv_q2": 0.652,
+    "champion_test_r2": 0.585,
+    "champion_test_rmse": 0.756,
+    "champion_test_pearson_r": 0.778,
+    "champion_test_spearman_rho": 0.795,
+    "tukey_alpha": 0.05,
+    "tukey_tier_a_models": [
+      "Morgan Circular FP__SVR (RBF)",
+      "Morgan Circular FP__RidgeCV"
+    ],
+    "tier_a_ensemble_scaffold_test_metrics": {
+      "test_r2": 0.5796,
+      "test_rmse": 0.7602,
+      "test_mae": 0.5887,
+      "test_pearson_r": 0.7759,
+      "test_spearman_rho": 0.779
+    },
+    "top_2d_standardized_betas": [
+      {
+        "Feature": "RotB",
+        "Standardized_Beta": -0.53623,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Feature": "TPSA",
+        "Standardized_Beta": 0.46612,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Feature": "Num_Heavy_Atoms",
+        "Standardized_Beta": 0.39912,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Feature": "Fsp3",
+        "Standardized_Beta": 0.24758,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Feature": "Num_Rings",
+        "Standardized_Beta": 0.22667,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Feature": "MW",
+        "Standardized_Beta": -0.22612,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Feature": "HBD",
+        "Standardized_Beta": -0.21613,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Feature": "HBA",
+        "Standardized_Beta": 0.14231,
+        "Direction": "Increases Potency (+)"
+      }
+    ]
+  },
+  "mmpa_and_sali": {
+    "hussain_rea_mmpa_pairs": 5773,
+    "sali_cliffs_sim_ge_0_60": 7885,
+    "max_sali": 108.47,
+    "max_sali_pair": "CHEMBL5186617 / CHEMBL5170047",
+    "top_mta_coop_cliff": {
+      "pair": "CHEMBL5589904 / CHEMBL5591780",
+      "similarity": 0.704,
+      "delta_pActivity": 3.204,
+      "fold_change": 1600,
+      "mechanism": "2-NH2 warhead installation anchoring Glu444 + direct MTA pocket cooperativity"
+    }
+  },
+  "translational_axis": {
+    "clinical_trials_verified": 56,
+    "clinical_trials_phases": {
+      "PHASE1": 26,
+      "PHASE2": 23,
+      "NA": 3,
+      "EARLY_PHASE1": 2,
+      "PHASE3": 2
+    },
+    "clinical_trials_status": {
+      "COMPLETED": 8,
+      "TERMINATED": 3,
+      "RECRUITING": 32,
+      "ACTIVE_NOT_RECRUITING": 5,
+      "NOT_YET_RECRUITING": 6,
+      "ENROLLING_BY_INVITATION": 2
+    },
+    "clinical_trials_generation_classes": {
+      "Gen-1 Non-Cooperative (SAM/Substrate)": 8,
+      "Gen-2 MTA-Cooperative (MTAP-del)": 44,
+      "Other PRMT5 / Biomarker": 4
+    },
+    "open_targets_ensembl_id": "ENSG00000100462",
+    "open_targets_diseases_total": 430,
+    "open_targets_gnomad_lof_oe": 0.1787,
+    "open_targets_gnomad_loeuf": 0.2751,
+    "open_targets_safety_liabilities": 0,
+    "crystals": {
+      "7S1S": {
+        "ligand": "MRTX1719 (BMS-986504)",
+        "resolution_A": 2.62,
+        "ligand_mta_min_dist_A": 3.637,
+        "ligand_mta_pair": "N12(Lig)-S5'(MTA)",
+        "pocket_residues_le_4A": 18
+      },
+      "9ZL4": {
+        "ligand": "TNG456 (Next-Gen MTA-Coop)",
+        "resolution_A": 1.95,
+        "ligand_mta_min_dist_A": 3.519,
+        "ligand_mta_pair": "N4(Lig)-S5'(MTA)",
+        "pocket_residues_le_4A": 16
+      }
+    }
+  },
+  "prospective_leads": {
+    "count": 8,
+    "all_novel_exact": true,
+    "all_pains_brenk_nih_clean": true,
+    "all_zero_ro5": true,
+    "all_in_ad": true,
+    "leads": [
+      {
+        "Lead_ID": "NSP-PRMT5-01",
+        "Series": "2-Aminoquinoline Indazole",
+        "Predicted_pActivity": 8.782,
+        "Ensemble_SD": 0.1736,
+        "Pred_IC50_nM": 1.652,
+        "Pred_LipE": 4.947,
+        "QED": 0.4998,
+        "SA_Score": 3.484,
+        "CNS_MPO": 2.61,
+        "Max_Tanimoto_to_Train": 0.7692,
+        "Canonical_SMILES": "Cc1cc2cc(C(=O)N(Cc3ccc(C#N)cn3)[C@@H]3CCCc4cn[nH]c43)ccc2nc1N",
+        "InChIKey": "ZSRDFGBDPVTMDX-JOCHJYFZSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-02",
+        "Series": "2-Aminoquinoline Indazole",
+        "Predicted_pActivity": 8.7562,
+        "Ensemble_SD": 0.0081,
+        "Pred_IC50_nM": 1.753,
+        "Pred_LipE": 4.394,
+        "QED": 0.446,
+        "SA_Score": 3.413,
+        "CNS_MPO": 2.46,
+        "Max_Tanimoto_to_Train": 0.7692,
+        "Canonical_SMILES": "CCOc1ccc(CN(C(=O)c2ccc3nc(N)c(C)cc3c2)[C@@H]2CCCc3cn[nH]c32)nc1",
+        "InChIKey": "MGRIAXCBDXXPIB-HSZRJFAPSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-03",
+        "Series": "2-Aminoquinoline Oxazolone",
+        "Predicted_pActivity": 8.3778,
+        "Ensemble_SD": 0.0922,
+        "Pred_IC50_nM": 4.19,
+        "Pred_LipE": 5.301,
+        "QED": 0.5492,
+        "SA_Score": 2.958,
+        "CNS_MPO": 3.94,
+        "Max_Tanimoto_to_Train": 0.7969,
+        "Canonical_SMILES": "Cc1cc2ccc(Cn3c(C(=O)N(C)c4cccc(C#N)c4)coc3=O)cc2nc1N",
+        "InChIKey": "DQCXSZWYPJJQNN-UHFFFAOYSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-04",
+        "Series": "2-Aminoquinoline Oxazolone",
+        "Predicted_pActivity": 8.3719,
+        "Ensemble_SD": 0.2368,
+        "Pred_IC50_nM": 4.247,
+        "Pred_LipE": 4.768,
+        "QED": 0.4993,
+        "SA_Score": 2.861,
+        "CNS_MPO": 3.76,
+        "Max_Tanimoto_to_Train": 0.7727,
+        "Canonical_SMILES": "CCOc1cccc(N(C)C(=O)c2coc(=O)n2Cc2ccc3cc(C)c(N)nc3c2)c1",
+        "InChIKey": "DWKJHHOKWWVHON-UHFFFAOYSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-05",
+        "Series": "2-Aminoquinoline Imidazolone",
+        "Predicted_pActivity": 7.609,
+        "Ensemble_SD": 0.0851,
+        "Pred_IC50_nM": 24.602,
+        "Pred_LipE": 4.327,
+        "QED": 0.5073,
+        "SA_Score": 3.023,
+        "CNS_MPO": 4.13,
+        "Max_Tanimoto_to_Train": 0.6667,
+        "Canonical_SMILES": "Cc1cc2ccc(Cn3c(C(=O)N(C)c4ncccc4F)cn(C4CC4)c3=O)cc2nc1N",
+        "InChIKey": "MUOBBEKHGINPHC-UHFFFAOYSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-06",
+        "Series": "Phthalazinone-Pyrazole (7S1S)",
+        "Predicted_pActivity": 7.5693,
+        "Ensemble_SD": 0.1528,
+        "Pred_IC50_nM": 26.959,
+        "Pred_LipE": 3.777,
+        "QED": 0.4532,
+        "SA_Score": 3.232,
+        "CNS_MPO": 2.65,
+        "Max_Tanimoto_to_Train": 0.6829,
+        "Canonical_SMILES": "CCn1ncc(-c2ccc3c(=O)[nH]nc(CN)c3c2)c1-c1c(F)cc(OC2CC2)c(C#N)c1C",
+        "InChIKey": "DZPFWLICOBQXIM-UHFFFAOYSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-07",
+        "Series": "Quinazolin-2-one (High-QED)",
+        "Predicted_pActivity": 7.4358,
+        "Ensemble_SD": 0.0269,
+        "Pred_IC50_nM": 36.658,
+        "Pred_LipE": 4.147,
+        "QED": 0.7,
+        "SA_Score": 2.718,
+        "CNS_MPO": 5.21,
+        "Max_Tanimoto_to_Train": 0.6441,
+        "Canonical_SMILES": "CCOc1ncccc1-n1c(=O)nc(N(C)CC)c2ccc(Cl)cc21",
+        "InChIKey": "KBLFHSSAMRCCLA-UHFFFAOYSA-N"
+      },
+      {
+        "Lead_ID": "NSP-PRMT5-08",
+        "Series": "Dihydrofuro-Aminoquinoline",
+        "Predicted_pActivity": 7.4068,
+        "Ensemble_SD": 0.4428,
+        "Pred_IC50_nM": 39.191,
+        "Pred_LipE": 5.085,
+        "QED": 0.5415,
+        "SA_Score": 3.235,
+        "CNS_MPO": 4.38,
+        "Max_Tanimoto_to_Train": 0.5526,
+        "Canonical_SMILES": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+        "InChIKey": "LZFUCGVTCDAWEF-UHFFFAOYSA-N"
+      }
+    ]
+  },
+  "deliverables": {
+    "editorial_plate_local": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\prmt5_mta_discovery\\figures\\prmt5_mta_discovery_v6.png",
+    "editorial_plate_artifact": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\prmt5_mta_discovery_v6.png",
+    "editorial_plate_sharepack": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\SHARE_PACK_V2\\figures\\prmt5_mta_discovery_v6.png",
+    "crystals_copied_to_artifacts": [
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\7S1S.cif",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\9ZL4.cif"
+    ],
+    "curated_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\prmt5_mta_discovery\\data\\prmt5_curated.csv",
+    "prospective_leads_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\prmt5_mta_discovery\\data\\nsp_prmt5_prospective_leads.csv",
+    "report_md": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\prmt5_mta_discovery\\PRMT5_MTA_DISCOVERY_REPORT_V6.md"
+  }
+}

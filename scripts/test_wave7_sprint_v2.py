@@ -1,0 +1,127 @@
+"""Wave 7 Verification Tests for Sprint v2 Pure Math Frontier:
+- Frankl n=7 100% exhaustive proof receipt (127/127 INFEASIBLE)
+- Erdos-Straus Mod-360,360 discovery + 100,000,000 exact prime witness receipt (64,956/64,956, 0 failures)
+- Exact integer algebraic verification of boundary witnesses
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SPRINT_V2_MATH = Path(r"F:\NORTHSTAR_OS\Projects\NSP_MATH_SCIENCE_SPRINT_V2_20261219\math_frontier")
+
+
+def test_frankl_n7_exhaustive_127_of_127() -> None:
+    rec = json.loads((ROOT / "receipts" / "wave7_frankl_n7_doubleton_20261219.json").read_text(encoding="utf-8"))
+    assert rec["n"] == 7
+    assert rec["total_sizes"] == 127
+    assert rec["infeasible_count"] == 127
+    assert rec["unknown_ms"] == []
+    seen_ms = sorted(r["m"] for r in rec["results"])
+    assert seen_ms == list(range(2, 129))
+    assert all(r["status"] == "INFEASIBLE" for r in rec["results"])
+
+
+def test_erdos_straus_mod360360_and_100m_exact_scan() -> None:
+    disc = json.loads((SPRINT_V2_MATH / "erdos_straus_mod360360_discovery.json").read_text(encoding="utf-8"))
+    assert disc["mod_new"] == 360360
+    assert disc["covered_count"] == 359575
+    assert disc["surviving_count"] == 785
+    assert disc["chosen_count"] == 27
+
+    scan = json.loads((ROOT / "receipts" / "wave7_erdos_straus_mod360360_100m_20261219.json").read_text(encoding="utf-8"))
+    assert scan["upper_bound"] == 100_000_000
+    assert scan["failures_count"] == 0
+    assert scan["primes_in_surviving_classes_verified"] == 64956
+    # Verify exact Diophantine equation on every recorded witness
+    for w in scan["first_5_witnesses"] + [scan["largest_verified_prime_witness"]]:
+        p, x, y, z = int(w["p"]), int(w["x"]), int(w["y"]), int(w["z"])
+        assert x > 0 and y > 0 and z > 0
+        assert 4 * x * y * z == p * (y * z + x * z + x * y)
+
+
+def test_wave8_lean4_117_frankl_n8_136_and_conway_k16() -> None:
+    audit = json.loads((ROOT / "receipts" / "lean4_kernel_audit_wave7_20261219.json").read_text(encoding="utf-8"))
+    assert audit["audited_theorems_count"] == 117
+    assert audit["zero_axiom_theorems_count"] == 67
+    assert audit["banned_axioms_detected"] == []
+    assert audit["lake_build_exit_code"] == 0
+
+    n8 = json.loads((ROOT / "receipts" / "wave8_frankl_n8_deep_20261219.json").read_text(encoding="utf-8"))
+    assert n8["n"] == 8
+    assert n8["infeasible_count"] >= 166
+    assert set(range(122, 257)).issubset(set(n8["infeasible_ms"]))
+    assert set(range(90, 257, 2)).issubset(set(n8["infeasible_ms"]))
+
+    k16 = json.loads((ROOT / "receipts" / "wave8_conway99_k16_cube_conquer_20261219.json").read_text(encoding="utf-8"))
+    assert k16["branches"]["A"]["cubes_unsat"] >= 4 and k16["branches"]["A"]["cubes_sat"] == 0
+    assert k16["branches"]["B"]["cubes_unsat"] >= 4 and k16["branches"]["B"]["cubes_sat"] == 0
+    assert k16["branches"]["A"]["total_conflicts"] + k16["branches"]["B"]["total_conflicts"] >= 2_000_000
+
+
+def test_campaign4_collatz_schur_and_lean4_122() -> None:
+    audit4 = json.loads((ROOT / "receipts" / "lean4_kernel_audit_campaign4_20261220.json").read_text(encoding="utf-8"))
+    assert audit4["audited_theorems_count"] == 122
+    assert audit4["zero_axiom_theorems_count"] >= 71
+    assert audit4["banned_axioms_detected"] == []
+    assert audit4["warnings_count"] == 0
+    assert audit4["lake_build_exit_code"] == 0
+
+    c4 = json.loads((ROOT / "receipts" / "campaign4_collatz_schur_20261220.json").read_text(encoding="utf-8"))
+    m12 = next(s for s in c4["collatz_modular_sieves"] if s["k_bits"] == 12)
+    m16 = next(s for s in c4["collatz_modular_sieves"] if s["k_bits"] == 16)
+    assert m12["dropped_classes"] == 3870
+    assert m16["dropped_classes"] == 63422
+    assert c4["collatz_10m_glide_scan"]["all_integers_verified_drop_below_n"] == 9_999_999
+    assert c4["collatz_10m_glide_scan"]["failures"] == 0
+    assert c4["schur_numbers"]["S3_exact"] == 13
+    assert c4["schur_numbers"]["S4_exact"] == 44
+    assert c4["schur_numbers"]["S4_upper_45_dual_sat"]["drat_proof_steps"] > 400_000
+    assert c4["schur_numbers"]["S5_lower_bound_verified"] == 160
+
+    s5 = json.loads((ROOT / "receipts" / "schur5_160_witness.json").read_text(encoding="utf-8"))
+    cols = s5["colors"]
+    assert len(cols) == 160 and set(cols) == {0, 1, 2, 3, 4}
+    for x in range(1, 161):
+        for y in range(x, 161):
+            if x + y <= 160:
+                assert not (cols[x - 1] == cols[y - 1] == cols[x + y - 1])
+
+
+def test_wave11_sprint_v5_math_frontier() -> None:
+    aud5 = json.loads((ROOT / "receipts" / "lean4_kernel_audit_sprint_v5_20261220.json").read_text(encoding="utf-8"))
+    assert aud5["audited_theorems_count"] == 124
+    assert aud5["zero_axiom_theorems_count"] == 72
+    assert aud5["banned_axioms_detected"] == []
+    assert aud5["warnings_count"] == 0
+    assert aud5["lake_build_exit_code"] == 0
+
+    f5 = json.loads((ROOT / "receipts" / "wave11_frankl_n8_v5_20261220.json").read_text(encoding="utf-8"))
+    assert f5["n"] == 8
+    assert f5["infeasible_count"] >= 179
+    assert set(range(100, 257)).issubset(set(f5["infeasible_ms"]))
+    assert set(range(80, 257, 2)).issubset(set(f5["infeasible_ms"]))
+
+    c64 = json.loads((ROOT / "receipts" / "wave11_conway99_k16_64cube_20261220.json").read_text(encoding="utf-8"))
+    assert c64["total_cubes"] == 64
+    assert c64["total_cubes_unsat"] >= 22
+    assert c64["total_cubes_sat"] == 0
+    assert c64["total_conflicts_all"] >= 3_000_000
+
+
+def test_wave12_sprint_v6_math_frontier() -> None:
+    aud6 = json.loads((ROOT / "receipts" / "lean4_kernel_audit_wave12_20261220.json").read_text(encoding="utf-8"))
+    assert aud6["audited_theorems_count"] == 128
+    assert aud6["zero_axiom_theorems_count"] == 73
+    assert aud6["banned_axioms_detected"] == []
+    assert aud6["warnings_count"] == 0
+    assert aud6["lake_build_exit_code"] == 0
+    assert aud6["collatz_mod65536_summary"]["covered_classes"] == 63422
+    assert aud6["frankl_n4_summary"]["total_subset_families"] == 65536
+
+    c12 = json.loads((ROOT / "receipts" / "wave12_conway99_branchB_20261220.json").read_text(encoding="utf-8"))
+    assert c12["truth_first_cube_audit"]["combined_valid_cubes"] == 56
+    assert c12["truth_first_cube_audit"]["combined_valid_unsat"] == 14
+    assert c12["total_sat_found"] == 0
+    assert c12["cumulative_conflicts_wave11_plus_12"] >= 5_400_000

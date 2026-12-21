@@ -1,7 +1,9 @@
 import NorthStarProofs
 import NorthStarProofs.Campaign3Mod360360
+import NorthStarProofs.Campaign3FranklN4
 import NorthStarProofs.Campaign4CollatzAndSchur
 import NorthStarProofs.Campaign4Mod16384
+import NorthStarProofs.Campaign4Mod65536
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -136,3 +138,9 @@ import NorthStarProofs.Campaign4Mod16384
 #print axioms NorthStarProofs.Campaign4.schur5_lower_bound_160
 #print axioms NorthStarProofs.Campaign4.collatz_mod16384_drop_count_verified
 #print axioms NorthStarProofs.Campaign4.collatz_mod16384_universal_drop
+
+-- Wave 12 (Sprint v6): Frankl n = 4 (65,536 families) + Collatz Mod-65,536 (96.7743%)
+#print axioms NorthStarProofs.Campaign3.frankl_all_families_n4_exhaustive
+#print axioms NorthStarProofs.Campaign3.frankl_n4_high_weight_subspace_rfl
+#print axioms NorthStarProofs.Campaign4.collatz_mod65536_drop_count_verified
+#print axioms NorthStarProofs.Campaign4.collatz_mod65536_universal_drop

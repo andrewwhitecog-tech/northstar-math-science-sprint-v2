@@ -1,0 +1,1981 @@
+{
+  "generated_utc": "2026-12-21T13:54:11.682242+00:00",
+  "total_validated_champions": 7,
+  "total_validated_synthesis_steps": 37,
+  "all_steps_atom_balanced_delta0": true,
+  "pubchem_audit_disclosure": "All CIDs, Mod-10 verified CAS numbers, and Chemical Vendor counts were fetched LIVE via NCBI PubChem PUG-REST + PUG-View API. Batch tiers are explicitly labeled ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED; zero catalog dollar prices were fabricated.",
+  "vendor_census": {
+    "total_distinct_building_blocks_audited": 33,
+    "commodity_ge_20_vendors": 28,
+    "catalog_5_to_19_vendors": 3,
+    "specialty_1_to_4_vendors": 1,
+    "custom_0_vendors_with_commercial_precursor": 1,
+    "custom_0_vendors_no_fallback": 0,
+    "pubchem_resolved_count": 32,
+    "cas_verified_count": 31
+  },
+  "building_blocks": [
+    {
+      "name": "3-Chloro-2-fluoro-4-methoxy-6-nitrobenzaldehyde",
+      "canonical_smiles": "COc1cc([N+](=O)[O-])c(C=O)c(F)c1Cl",
+      "inchikey": "MFLOIEAERONJGJ-UHFFFAOYSA-N",
+      "formula": "C8H5ClFNO4",
+      "mw_Da": 233.58,
+      "pubchem_cid": null,
+      "resolved_via": "NOT_INDEXED",
+      "iupac_name": "",
+      "primary_cas": "NOT_LISTED",
+      "all_cas": [],
+      "live_chemical_vendor_count": 0,
+      "pubchem_total_depositor_sources": 0,
+      "matched_major_vendors": [],
+      "sample_chemical_vendors": [],
+      "availability_class": "CUSTOM / QUOTE (0 live vendors)",
+      "batch_cost_tier_est": "TIER-4 CUSTOM PREP (1-step from commodity precursor; QUOTE REQUIRED)",
+      "commercial_precursor_fallback": {
+        "note": "3-Chloro-2-fluoro-4-methoxybenzaldehyde (1-step nitration)",
+        "pubchem_cid": 84038507,
+        "primary_cas": "1557177-77-1",
+        "live_chemical_vendor_count": 23,
+        "availability_class": "COMMODITY (>=20 vendors)",
+        "matched_major_vendors": [
+          "MolPort",
+          "Fluorochem",
+          "BLD Pharm",
+          "AA BLOCKS",
+          "AstaTech",
+          "ChemScene"
+        ]
+      },
+      "used_in_routes": [
+        "NSP-STING-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Methyl 2-mercaptoacetate",
+      "canonical_smiles": "COC(=O)CS",
+      "inchikey": "MKIJJIMOAABWGF-UHFFFAOYSA-N",
+      "formula": "C3H6O2S",
+      "mw_Da": 106.15,
+      "pubchem_cid": 16907,
+      "resolved_via": "inchikey",
+      "iupac_name": "methyl 2-sulfanylacetate",
+      "primary_cas": "2365-48-2",
+      "all_cas": [
+        "2365-48-2"
+      ],
+      "live_chemical_vendor_count": 55,
+      "pubchem_total_depositor_sources": 164,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "BOC Sciences",
+        "AstaTech"
+      ],
+      "sample_chemical_vendors": [
+        "SynQuest Laboratories",
+        "Thermo Fisher Scientific",
+        "BOC Sciences",
+        "CymitQuimica",
+        "Hairui Chemical",
+        "Angene Chemical",
+        "eMolecules",
+        "MolCore"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-STING-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Methyl (1R,2S)-2-(chlorocarbonyl)cyclopropane-1-carboxylate",
+      "canonical_smiles": "COC(=O)[C@@H]1C[C@@H]1C(=O)Cl",
+      "inchikey": "VOUXEEDGGBGRHN-IUYQGCFVSA-N",
+      "formula": "C6H7ClO3",
+      "mw_Da": 162.57,
+      "pubchem_cid": 129388684,
+      "resolved_via": "inchikey",
+      "iupac_name": "cis-methyl (1R,2S)-2-carbonochloridoylcyclopropane-1-carboxylate",
+      "primary_cas": "53229-56-4",
+      "all_cas": [
+        "53229-56-4"
+      ],
+      "live_chemical_vendor_count": 17,
+      "pubchem_total_depositor_sources": 22,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "AA BLOCKS",
+        "AstaTech"
+      ],
+      "sample_chemical_vendors": [
+        "eMolecules",
+        "EvitaChem",
+        "Mcule",
+        "Smolecule",
+        "Molport",
+        "10X CHEM",
+        "eNovation Chemicals",
+        "BenchChem"
+      ],
+      "availability_class": "CATALOG (5-19 vendors)",
+      "batch_cost_tier_est": "TIER-2 CATALOG (~$250-$1,200 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-STING-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "tert-Butyl 7-formyl-3,4-dihydroisoquinoline-2(1H)-carboxylate",
+      "canonical_smiles": "CC(C)(C)OC(=O)N1CCc2ccc(C=O)cc2C1",
+      "inchikey": "RGDRYXCSOMYMKK-UHFFFAOYSA-N",
+      "formula": "C15H19NO3",
+      "mw_Da": 261.32,
+      "pubchem_cid": 21250549,
+      "resolved_via": "inchikey",
+      "iupac_name": "tert-butyl 7-formyl-3,4-dihydro-1H-isoquinoline-2-carboxylate",
+      "primary_cas": "253801-24-0",
+      "all_cas": [
+        "253801-24-0"
+      ],
+      "live_chemical_vendor_count": 48,
+      "pubchem_total_depositor_sources": 84,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Fluorochem",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Synthonix",
+        "AstaTech",
+        "ChemScene",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "10X CHEM",
+        "Ambinter",
+        "AbaChemScene",
+        "Accel Scientific",
+        "AstaTech, Inc.",
+        "Acmec Biochemical",
+        "DSL Chemicals",
+        "AA BLOCKS"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-KEAP-03"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Triethyl phosphonoacetate",
+      "canonical_smiles": "CCOC(=O)CP(=O)(OCC)OCC",
+      "inchikey": "GGUBFICZYGKNTD-UHFFFAOYSA-N",
+      "formula": "C8H17O5P",
+      "mw_Da": 224.19,
+      "pubchem_cid": 13345,
+      "resolved_via": "inchikey",
+      "iupac_name": "ethyl 2-diethoxyphosphorylacetate",
+      "primary_cas": "867-13-0",
+      "all_cas": [
+        "867-13-0"
+      ],
+      "live_chemical_vendor_count": 72,
+      "pubchem_total_depositor_sources": 227,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "LGC Standards",
+        "Xianglong Pharmaceutical Standards (XL Standards)",
+        "AbaChemScene",
+        "Thermo Fisher Scientific",
+        "Sigma-Aldrich",
+        "TCI (Tokyo Chemical Industry)",
+        "MedChemexpress MCE",
+        "CAPOT"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-KEAP-03"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "(1,4-Dimethyl-1H-benzo[d][1,2,3]triazol-5-yl)boronic acid",
+      "canonical_smiles": "Cc1c(B(O)O)ccc2c1nnn2C",
+      "inchikey": "GMTYCYFWVMODDD-UHFFFAOYSA-N",
+      "formula": "C8H10BN3O2",
+      "mw_Da": 191.0,
+      "pubchem_cid": 121230961,
+      "resolved_via": "inchikey",
+      "iupac_name": "(1,4-dimethylbenzotriazol-5-yl)boronic acid",
+      "primary_cas": "NOT_LISTED",
+      "all_cas": [],
+      "live_chemical_vendor_count": 4,
+      "pubchem_total_depositor_sources": 5,
+      "matched_major_vendors": [
+        "BLD Pharm",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "LGC Standards",
+        "CHIRALEN",
+        "BLD Pharm",
+        "BOC Sciences"
+      ],
+      "availability_class": "SPECIALTY (1-4 vendors)",
+      "batch_cost_tier_est": "TIER-3 SPECIALTY (~$800-$2,500 / 1 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-KEAP-03"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Iodomethane",
+      "canonical_smiles": "CI",
+      "inchikey": "INQOMBQAUSQDDS-UHFFFAOYSA-N",
+      "formula": "CH3I",
+      "mw_Da": 141.94,
+      "pubchem_cid": 6328,
+      "resolved_via": "inchikey",
+      "iupac_name": "iodomethane",
+      "primary_cas": "74-88-4",
+      "all_cas": [
+        "74-88-4"
+      ],
+      "live_chemical_vendor_count": 35,
+      "pubchem_total_depositor_sources": 192,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "MolPort",
+        "Oakwood",
+        "AA BLOCKS",
+        "Thermo Fisher"
+      ],
+      "sample_chemical_vendors": [
+        "Shenghe Chemical",
+        "RR Scientific",
+        "Oakwood Products",
+        "Win-Win Chemical",
+        "Thermo Fisher Scientific",
+        "Chem-Impex",
+        "Sigma-Aldrich",
+        "Quality Control Solutions (QCS Standards)"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-KEAP-03"
+      ],
+      "role": "Reagent"
+    },
+    {
+      "name": "4-Fluoro-2,6-dimethylbenzoyl chloride",
+      "canonical_smiles": "Cc1cc(F)cc(C)c1C(=O)Cl",
+      "inchikey": "RIJZJWFWYZXZML-UHFFFAOYSA-N",
+      "formula": "C9H8ClFO",
+      "mw_Da": 186.61,
+      "pubchem_cid": 40427122,
+      "resolved_via": "inchikey",
+      "iupac_name": "4-fluoro-2,6-dimethylbenzoyl chloride",
+      "primary_cas": "896120-69-7",
+      "all_cas": [
+        "896120-69-7"
+      ],
+      "live_chemical_vendor_count": 24,
+      "pubchem_total_depositor_sources": 41,
+      "matched_major_vendors": [
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "Angene Chemical",
+        "abcr GmbH",
+        "A2B Chem",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Amfluoro",
+        "Starshine Chemical",
+        "Molport"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-KEAP-03"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "4-Amino-3-formylbenzoic acid",
+      "canonical_smiles": "Nc1ccc(C(=O)O)cc1C=O",
+      "inchikey": "RPJOUCYOYZTFET-UHFFFAOYSA-N",
+      "formula": "C8H7NO3",
+      "mw_Da": 165.15,
+      "pubchem_cid": 130769599,
+      "resolved_via": "inchikey",
+      "iupac_name": "4-amino-3-formylbenzoic acid",
+      "primary_cas": "1288992-76-6",
+      "all_cas": [
+        "1288992-76-6"
+      ],
+      "live_chemical_vendor_count": 8,
+      "pubchem_total_depositor_sources": 10,
+      "matched_major_vendors": [
+        "Enamine",
+        "AA BLOCKS"
+      ],
+      "sample_chemical_vendors": [
+        "eNovation Chemicals",
+        "Accela ChemBio Inc.",
+        "Enamine",
+        "AA BLOCKS",
+        "CHIRALEN",
+        "A2B Chem",
+        "AppChem",
+        "Angene Chemical"
+      ],
+      "availability_class": "CATALOG (5-19 vendors)",
+      "batch_cost_tier_est": "TIER-2 CATALOG (~$250-$1,200 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Propionitrile",
+      "canonical_smiles": "CCC#N",
+      "inchikey": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+      "formula": "C3H5N",
+      "mw_Da": 55.08,
+      "pubchem_cid": 7854,
+      "resolved_via": "inchikey",
+      "iupac_name": "propanenitrile",
+      "primary_cas": "107-12-0",
+      "all_cas": [
+        "107-12-0"
+      ],
+      "live_chemical_vendor_count": 31,
+      "pubchem_total_depositor_sources": 198,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "001Chemical",
+        "Sigma-Aldrich",
+        "VladaChem",
+        "Clinivex",
+        "Mcule",
+        "Thermo Fisher Scientific",
+        "ChemoSapiens",
+        "CATO Research Chemicals Inc."
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "6,7-Dihydro-1H-indazol-4(5H)-one",
+      "canonical_smiles": "O=C1CCCc2[nH]ncc21",
+      "inchikey": "FUVZDXDCPRQZSQ-UHFFFAOYSA-N",
+      "formula": "C7H8N2O",
+      "mw_Da": 136.15,
+      "pubchem_cid": 10171247,
+      "resolved_via": "inchikey",
+      "iupac_name": "1,5,6,7-tetrahydroindazol-4-one",
+      "primary_cas": "499206-33-6",
+      "all_cas": [
+        "499206-33-6",
+        "912259-10-0"
+      ],
+      "live_chemical_vendor_count": 63,
+      "pubchem_total_depositor_sources": 174,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "Synthonix",
+        "AstaTech"
+      ],
+      "sample_chemical_vendors": [
+        "Angene Chemical",
+        "AbaChemScene",
+        "RR Scientific",
+        "Accel Scientific",
+        "Alfa Chemistry",
+        "AChemBlock",
+        "AppChem",
+        "TimTec"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "(R)-tert-Butanesulfinamide",
+      "canonical_smiles": "CC(C)(C)[S@](N)=O",
+      "inchikey": "CESUXLKAADQNTB-SSDOTTSWSA-N",
+      "formula": "C4H11NOS",
+      "mw_Da": 121.2,
+      "pubchem_cid": 10964479,
+      "resolved_via": "inchikey",
+      "iupac_name": "(R)-2-methylpropane-2-sulfinamide",
+      "primary_cas": "196929-78-9",
+      "all_cas": [
+        "196929-78-9",
+        "907200-18-4"
+      ],
+      "live_chemical_vendor_count": 65,
+      "pubchem_total_depositor_sources": 173,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "BLD Pharm",
+        "TCI",
+        "Matrix Scientific",
+        "BOC Sciences",
+        "Synthonix"
+      ],
+      "sample_chemical_vendors": [
+        "Aladdin Scientific",
+        "001Chemical",
+        "Hairui Chemical",
+        "AiFChem, an XtalPi Company",
+        "SynQuest Laboratories",
+        "TimTec",
+        "AKos Consulting & Solutions",
+        "ChemShuttle"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "6-Formylnicotinonitrile",
+      "canonical_smiles": "N#Cc1ccc(C=O)nc1",
+      "inchikey": "DMDMMMFMXWZSLM-UHFFFAOYSA-N",
+      "formula": "C7H4N2O",
+      "mw_Da": 132.12,
+      "pubchem_cid": 21364144,
+      "resolved_via": "inchikey",
+      "iupac_name": "6-formylpyridine-3-carbonitrile",
+      "primary_cas": "206201-64-1",
+      "all_cas": [
+        "206201-64-1"
+      ],
+      "live_chemical_vendor_count": 55,
+      "pubchem_total_depositor_sources": 121,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "BOC Sciences",
+        "Synthonix"
+      ],
+      "sample_chemical_vendors": [
+        "Angene Chemical",
+        "Enamine",
+        "CATO Research Chemicals Inc.",
+        "Win-Win Chemical",
+        "Activate Scientific",
+        "AChemBlock",
+        "Finetech Industry Limited",
+        "MuseChem"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Methyl 2-bromo-4-chlorobenzoate",
+      "canonical_smiles": "COC(=O)c1ccc(Cl)cc1Br",
+      "inchikey": "BIFARHLBYAKSSN-UHFFFAOYSA-N",
+      "formula": "C8H6BrClO2",
+      "mw_Da": 249.49,
+      "pubchem_cid": 15110995,
+      "resolved_via": "inchikey",
+      "iupac_name": "methyl 2-bromo-4-chlorobenzoate",
+      "primary_cas": "57381-62-1",
+      "all_cas": [
+        "57381-62-1"
+      ],
+      "live_chemical_vendor_count": 58,
+      "pubchem_total_depositor_sources": 125,
+      "matched_major_vendors": [
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "TCI",
+        "Matrix Scientific",
+        "BOC Sciences",
+        "Synthonix"
+      ],
+      "sample_chemical_vendors": [
+        "Chemenu Inc.",
+        "AiFChem, an XtalPi Company",
+        "DSL Chemicals",
+        "Mcule",
+        "abcr GmbH",
+        "Key Organics/BIONET",
+        "Chem-Space.com Database",
+        "MolCore"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-07"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "2-Ethoxypyridin-3-amine",
+      "canonical_smiles": "CCOc1ncccc1N",
+      "inchikey": "OKSTUZYCGUDGOA-UHFFFAOYSA-N",
+      "formula": "C7H10N2O",
+      "mw_Da": 138.17,
+      "pubchem_cid": 16791595,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-ethoxypyridin-3-amine",
+      "primary_cas": "51468-01-0",
+      "all_cas": [
+        "51468-01-0"
+      ],
+      "live_chemical_vendor_count": 48,
+      "pubchem_total_depositor_sources": 81,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "AstaTech",
+        "ChemScene",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Ambinter",
+        "Molport",
+        "Activate Scientific",
+        "TimTec",
+        "AppChem",
+        "AstaTech, Inc.",
+        "Hairui Chemical",
+        "Ambeed"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-07"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Urea",
+      "canonical_smiles": "NC(N)=O",
+      "inchikey": "XSQUKJJJFZCRTK-UHFFFAOYSA-N",
+      "formula": "CH4N2O",
+      "mw_Da": 60.06,
+      "pubchem_cid": 1176,
+      "resolved_via": "inchikey",
+      "iupac_name": "urea",
+      "primary_cas": "57-13-6",
+      "all_cas": [
+        "57-13-6",
+        "37955-36-5",
+        "4744-36-9"
+      ],
+      "live_chemical_vendor_count": 70,
+      "pubchem_total_depositor_sources": 582,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "Thermo Fisher Scientific",
+        "LGC Standards",
+        "Protheragen",
+        "Chem-Impex",
+        "abcr GmbH",
+        "Hairui Chemical",
+        "Sigma-Aldrich",
+        "Key Organics/BIONET"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-07"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "POCl3",
+      "canonical_smiles": "O=P(Cl)(Cl)Cl",
+      "inchikey": "XHXFXVLFKHQFAL-UHFFFAOYSA-N",
+      "formula": "Cl3OP",
+      "mw_Da": 153.33,
+      "pubchem_cid": 24813,
+      "resolved_via": "inchikey",
+      "iupac_name": "phosphoryl trichloride",
+      "primary_cas": "10025-87-3",
+      "all_cas": [
+        "10025-87-3"
+      ],
+      "live_chemical_vendor_count": 26,
+      "pubchem_total_depositor_sources": 105,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Oakwood",
+        "AA BLOCKS",
+        "Thermo Fisher"
+      ],
+      "sample_chemical_vendors": [
+        "Sigma-Aldrich",
+        "Quality Control Solutions (QCS Standards)",
+        "AppChem",
+        "BenchChem",
+        "CATO Research Chemicals Inc.",
+        "AEZ Kimya",
+        "Thermo Fisher Scientific",
+        "AA BLOCKS"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-07",
+        "NSP-PRMT5-08"
+      ],
+      "role": "Reagent"
+    },
+    {
+      "name": "N-Ethylmethylamine",
+      "canonical_smiles": "CCNC",
+      "inchikey": "LIWAQLJGPBVORC-UHFFFAOYSA-N",
+      "formula": "C3H9N",
+      "mw_Da": 59.11,
+      "pubchem_cid": 12219,
+      "resolved_via": "inchikey",
+      "iupac_name": "N-methylethanamine",
+      "primary_cas": "624-78-2",
+      "all_cas": [
+        "624-78-2"
+      ],
+      "live_chemical_vendor_count": 54,
+      "pubchem_total_depositor_sources": 214,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "BOC Sciences",
+        "AstaTech"
+      ],
+      "sample_chemical_vendors": [
+        "LGC Standards",
+        "Smolecule",
+        "BOC Sciences",
+        "Key Organics/BIONET",
+        "J&H Chemical Co.,ltd",
+        "Shenghe Chemical",
+        "Sinfoo Biotech",
+        "CAPOT"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-07"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Methyl 4-amino-3-bromobenzoate",
+      "canonical_smiles": "COC(=O)c1ccc(N)c(Br)c1",
+      "inchikey": "AIUWAOALZYWQBX-UHFFFAOYSA-N",
+      "formula": "C8H8BrNO2",
+      "mw_Da": 230.06,
+      "pubchem_cid": 1515280,
+      "resolved_via": "inchikey",
+      "iupac_name": "methyl 4-amino-3-bromobenzoate",
+      "primary_cas": "106896-49-5",
+      "all_cas": [
+        "106896-49-5"
+      ],
+      "live_chemical_vendor_count": 70,
+      "pubchem_total_depositor_sources": 167,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "Enamine",
+        "abcr GmbH",
+        "Activate Scientific",
+        "Oakwood Products",
+        "Starshine Chemical",
+        "Key Organics/BIONET",
+        "Mcule",
+        "DSL Chemicals"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-08"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "2,5-Dihydrofuran-3-carboxylic acid",
+      "canonical_smiles": "O=C(O)C1=CCOC1",
+      "inchikey": "VGPHHRYBFDWNMV-UHFFFAOYSA-N",
+      "formula": "C5H6O3",
+      "mw_Da": 114.1,
+      "pubchem_cid": 55302555,
+      "resolved_via": "inchikey",
+      "iupac_name": "2,5-dihydrofuran-3-carboxylic acid",
+      "primary_cas": "1002728-73-5",
+      "all_cas": [
+        "1002728-73-5"
+      ],
+      "live_chemical_vendor_count": 42,
+      "pubchem_total_depositor_sources": 57,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "AstaTech",
+        "ChemScene",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "SynHet - Synthetic Heterocycles",
+        "J&H Chemical Co.,ltd",
+        "Mcule",
+        "Smolecule",
+        "BenchChem",
+        "Ambinter",
+        "10X CHEM",
+        "BLD Pharm"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-08"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "SOCl2",
+      "canonical_smiles": "O=S(Cl)Cl",
+      "inchikey": "FYSNRJHAOHDILO-UHFFFAOYSA-N",
+      "formula": "Cl2OS",
+      "mw_Da": 118.97,
+      "pubchem_cid": 24386,
+      "resolved_via": "inchikey",
+      "iupac_name": "thionyl dichloride",
+      "primary_cas": "7719-09-7",
+      "all_cas": [
+        "7719-09-7"
+      ],
+      "live_chemical_vendor_count": 25,
+      "pubchem_total_depositor_sources": 110,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Oakwood",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "BroadPharm",
+        "Sigma-Aldrich",
+        "Molekula Group",
+        "abcr GmbH",
+        "Smolecule",
+        "SynQuest Laboratories",
+        "Thermo Fisher Scientific",
+        "Angene Chemical"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-08"
+      ],
+      "role": "Reagent"
+    },
+    {
+      "name": "2-Oxo-2,3-dihydrooxazole-4-carboxylic acid",
+      "canonical_smiles": "O=C(O)c1coc(=O)[nH]1",
+      "inchikey": "XHYQBDHOMXIQON-UHFFFAOYSA-N",
+      "formula": "C4H3NO4",
+      "mw_Da": 129.07,
+      "pubchem_cid": 11789234,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-oxo-3H-1,3-oxazole-4-carboxylic acid",
+      "primary_cas": "406183-40-2",
+      "all_cas": [
+        "406183-40-2"
+      ],
+      "live_chemical_vendor_count": 25,
+      "pubchem_total_depositor_sources": 47,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "BLD Pharm",
+        "AA BLOCKS"
+      ],
+      "sample_chemical_vendors": [
+        "10X CHEM",
+        "AA BLOCKS",
+        "RR Scientific",
+        "Biosynth",
+        "EvitaChem",
+        "Mcule",
+        "Chemenu Inc.",
+        "AiFChem, an XtalPi Company"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-08"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "N-Methylpyridin-2-amine",
+      "canonical_smiles": "CNc1ccccn1",
+      "inchikey": "SVEUVITYHIHZQE-UHFFFAOYSA-N",
+      "formula": "C6H8N2",
+      "mw_Da": 108.14,
+      "pubchem_cid": 20727,
+      "resolved_via": "inchikey",
+      "iupac_name": "N-methylpyridin-2-amine",
+      "primary_cas": "4597-87-9",
+      "all_cas": [
+        "4597-87-9"
+      ],
+      "live_chemical_vendor_count": 57,
+      "pubchem_total_depositor_sources": 172,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "RR Scientific",
+        "Smolecule",
+        "10X CHEM",
+        "Aladdin Scientific",
+        "Allbio Pharm Co., Ltd",
+        "J&H Chemical Co.,ltd",
+        "Molport",
+        "TCI (Tokyo Chemical Industry)"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-08"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "4-Acetylbenzonitrile",
+      "canonical_smiles": "CC(=O)c1ccc(C#N)cc1",
+      "inchikey": "NLPHXWGWBKZSJC-UHFFFAOYSA-N",
+      "formula": "C9H7NO",
+      "mw_Da": 145.16,
+      "pubchem_cid": 74044,
+      "resolved_via": "inchikey",
+      "iupac_name": "4-acetylbenzonitrile",
+      "primary_cas": "1443-80-7",
+      "all_cas": [
+        "1443-80-7"
+      ],
+      "live_chemical_vendor_count": 78,
+      "pubchem_total_depositor_sources": 210,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "TCI (Tokyo Chemical Industry)",
+        "Thermo Fisher Scientific",
+        "Hairui Chemical",
+        "Protheragen",
+        "Mcule",
+        "DSL Chemicals",
+        "Specs",
+        "Win-Win Chemical"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Ethyl trifluoroacetate",
+      "canonical_smiles": "CCOC(=O)C(F)(F)F",
+      "inchikey": "STSCVKRWJPWALQ-UHFFFAOYSA-N",
+      "formula": "C4H5F3O2",
+      "mw_Da": 142.08,
+      "pubchem_cid": 9794,
+      "resolved_via": "inchikey",
+      "iupac_name": "ethyl 2,2,2-trifluoroacetate",
+      "primary_cas": "383-63-1",
+      "all_cas": [
+        "383-63-1"
+      ],
+      "live_chemical_vendor_count": 62,
+      "pubchem_total_depositor_sources": 203,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "Matrix Scientific",
+        "AstaTech"
+      ],
+      "sample_chemical_vendors": [
+        "AbaChemScene",
+        "Oakwood Products",
+        "RR Scientific",
+        "AKos Consulting & Solutions",
+        "Hairui Chemical",
+        "Chem-Impex",
+        "001Chemical",
+        "Clinivex"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Thiourea",
+      "canonical_smiles": "NC(N)=S",
+      "inchikey": "UMGDCJDMYOKAJW-UHFFFAOYSA-N",
+      "formula": "CH4N2S",
+      "mw_Da": 76.12,
+      "pubchem_cid": 2723790,
+      "resolved_via": "name_inchikey_verified",
+      "iupac_name": "thiourea",
+      "primary_cas": "62-56-6",
+      "all_cas": [
+        "62-56-6",
+        "17356-08-0",
+        "53754-90-8"
+      ],
+      "live_chemical_vendor_count": 54,
+      "pubchem_total_depositor_sources": 0,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "AstaTech",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Hairui Chemical",
+        "Thermo Fisher Scientific",
+        "abcr GmbH",
+        "BenchChem",
+        "VladaChem",
+        "AA BLOCKS",
+        "CymitQuimica",
+        "LGC Standards"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Glycine",
+      "canonical_smiles": "NCC(=O)O",
+      "inchikey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+      "formula": "C2H5NO2",
+      "mw_Da": 75.07,
+      "pubchem_cid": 750,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-aminoacetic acid",
+      "primary_cas": "56-40-6",
+      "all_cas": [
+        "56-40-6",
+        "25718-94-9",
+        "18875-39-3"
+      ],
+      "live_chemical_vendor_count": 74,
+      "pubchem_total_depositor_sources": 923,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "Chem-Impex",
+        "Biosynth",
+        "VladaChem",
+        "Thermo Fisher Scientific",
+        "Hello Bio",
+        "AppChem",
+        "Molekula Group",
+        "A2B Chem"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "p-Toluidine",
+      "canonical_smiles": "Cc1ccc(N)cc1",
+      "inchikey": "RZXMPPFPUUCRFN-UHFFFAOYSA-N",
+      "formula": "C7H9N",
+      "mw_Da": 107.16,
+      "pubchem_cid": 7813,
+      "resolved_via": "inchikey",
+      "iupac_name": "4-methylaniline",
+      "primary_cas": "106-49-0",
+      "all_cas": [
+        "106-49-0",
+        "12221-03-3",
+        "26915-12-8"
+      ],
+      "live_chemical_vendor_count": 57,
+      "pubchem_total_depositor_sources": 289,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI",
+        "BOC Sciences",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "LGC Standards",
+        "Sigma-Aldrich",
+        "SynHet - Synthetic Heterocycles",
+        "Innovapharm",
+        "Thermo Fisher Scientific",
+        "Enamine",
+        "RR Scientific",
+        "Molekula Group"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Ethyl 2-bromo-3-oxopentanoate",
+      "canonical_smiles": "CCOC(=O)C(Br)C(=O)CC",
+      "inchikey": "LQCVYVLCWYFSKY-UHFFFAOYSA-N",
+      "formula": "C7H11BrO3",
+      "mw_Da": 223.07,
+      "pubchem_cid": 13048353,
+      "resolved_via": "inchikey",
+      "iupac_name": "ethyl 2-bromo-3-oxopentanoate",
+      "primary_cas": "87943-99-5",
+      "all_cas": [
+        "87943-99-5"
+      ],
+      "live_chemical_vendor_count": 8,
+      "pubchem_total_depositor_sources": 15,
+      "matched_major_vendors": [
+        "BLD Pharm"
+      ],
+      "sample_chemical_vendors": [
+        "BLD Pharm",
+        "Accela ChemBio Inc.",
+        "CATO Research Chemicals Inc.",
+        "ChemShuttle",
+        "eNovation Chemicals",
+        "Debye Scientific Co., Ltd",
+        "CHIRALEN",
+        "AiFChem, an XtalPi Company"
+      ],
+      "availability_class": "CATALOG (5-19 vendors)",
+      "batch_cost_tier_est": "TIER-2 CATALOG (~$250-$1,200 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-06"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "Morpholine",
+      "canonical_smiles": "C1COCCN1",
+      "inchikey": "YNAVUWVOSKDBBP-UHFFFAOYSA-N",
+      "formula": "C4H9NO",
+      "mw_Da": 87.12,
+      "pubchem_cid": 8083,
+      "resolved_via": "inchikey",
+      "iupac_name": "morpholine",
+      "primary_cas": "110-91-8",
+      "all_cas": [
+        "110-91-8",
+        "138048-80-3"
+      ],
+      "live_chemical_vendor_count": 55,
+      "pubchem_total_depositor_sources": 519,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "BOC Sciences",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Aladdin Scientific",
+        "Thermo Fisher Scientific",
+        "AKos Consulting & Solutions",
+        "LGC Standards",
+        "Chem-Space.com Database",
+        "DempoChem",
+        "Oakwood Products",
+        "DC Chemicals"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-06"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "5-Methyl-1H-1,2,4-triazol-3-amine",
+      "canonical_smiles": "Cc1n[nH]c(N)n1",
+      "inchikey": "FJRZOOICEHBAED-UHFFFAOYSA-N",
+      "formula": "C3H6N4",
+      "mw_Da": 98.11,
+      "pubchem_cid": 234610,
+      "resolved_via": "inchikey",
+      "iupac_name": "5-methyl-1H-1,2,4-triazol-3-amine",
+      "primary_cas": "4923-01-7",
+      "all_cas": [
+        "4923-01-7",
+        "53741-81-4",
+        "26092-56-8"
+      ],
+      "live_chemical_vendor_count": 61,
+      "pubchem_total_depositor_sources": 218,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "AA BLOCKS",
+        "BOC Sciences",
+        "Molport",
+        "J&H Chemical Co.,ltd",
+        "Ambinter",
+        "Alfa Chemistry",
+        "Hairui Chemical",
+        "Chem-Space.com Database"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-06"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "2-Chloro-4-(trifluoromethyl)aniline",
+      "canonical_smiles": "Nc1ccc(C(F)(F)F)cc1Cl",
+      "inchikey": "MBBUTABXEITVNY-UHFFFAOYSA-N",
+      "formula": "C7H5ClF3N",
+      "mw_Da": 195.57,
+      "pubchem_cid": 162001,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-chloro-4-(trifluoromethyl)aniline",
+      "primary_cas": "39885-50-2",
+      "all_cas": [
+        "39885-50-2"
+      ],
+      "live_chemical_vendor_count": 74,
+      "pubchem_total_depositor_sources": 197,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "Alfa Chemistry",
+        "ChemoSapiens",
+        "Life Chemicals",
+        "Smolecule",
+        "Pharmacore Co., Limited",
+        "Ambeed",
+        "Fluorochem",
+        "Chemenu Inc."
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-06"
+      ],
+      "role": "Building Block"
+    },
+    {
+      "name": "2-Chloroacetyl chloride",
+      "canonical_smiles": "O=C(Cl)CCl",
+      "inchikey": "VGCXGMAHQTYDJK-UHFFFAOYSA-N",
+      "formula": "C2H2Cl2O",
+      "mw_Da": 112.94,
+      "pubchem_cid": 6577,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-chloroacetyl chloride",
+      "primary_cas": "79-04-9",
+      "all_cas": [
+        "79-04-9"
+      ],
+      "live_chemical_vendor_count": 37,
+      "pubchem_total_depositor_sources": 159,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Smolecule",
+        "Molport",
+        "Clinivex",
+        "001Chemical",
+        "Sigma-Aldrich",
+        "Thermo Fisher Scientific",
+        "Veeprho",
+        "BenchChem"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-06"
+      ],
+      "role": "Reagent"
+    }
+  ],
+  "commercial_shortcut_intermediates": [
+    {
+      "name": "2-Amino-3-methylquinoline-6-carboxylic acid (PRMT5-01 Shortcut Frag A)",
+      "canonical_smiles": "Cc1cc2cc(C(=O)O)ccc2nc1N",
+      "inchikey": "OSANVGRUYYSHAG-UHFFFAOYSA-N",
+      "formula": "C11H10N2O2",
+      "mw_Da": 202.21,
+      "pubchem_cid": 156831015,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-amino-3-methylquinoline-6-carboxylic acid",
+      "primary_cas": "2691878-18-7",
+      "all_cas": [
+        "2691878-18-7"
+      ],
+      "live_chemical_vendor_count": 17,
+      "pubchem_total_depositor_sources": 22,
+      "matched_major_vendors": [
+        "MolPort",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "ChemScene"
+      ],
+      "sample_chemical_vendors": [
+        "CHIRALEN",
+        "Starshine Chemical",
+        "Chemenu Inc.",
+        "A2B Chem",
+        "Debye Scientific Co., Ltd",
+        "AiFChem, an XtalPi Company",
+        "Molport",
+        "BLD Pharm"
+      ],
+      "availability_class": "CATALOG (5-19 vendors)",
+      "batch_cost_tier_est": "TIER-2 CATALOG (~$250-$1,200 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-PRMT5-01"
+      ],
+      "role": "Commercial Shortcut Intermediate"
+    },
+    {
+      "name": "2-Amino-N-(p-tolyl)acetamide (WRN-02 Shortcut Frag B)",
+      "canonical_smiles": "Cc1ccc(NC(=O)CN)cc1",
+      "inchikey": "GLNSGCFQUWUWLB-UHFFFAOYSA-N",
+      "formula": "C9H12N2O",
+      "mw_Da": 164.21,
+      "pubchem_cid": 16637284,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-amino-N-(4-methylphenyl)acetamide",
+      "primary_cas": "64642-18-8",
+      "all_cas": [
+        "64642-18-8"
+      ],
+      "live_chemical_vendor_count": 30,
+      "pubchem_total_depositor_sources": 53,
+      "matched_major_vendors": [
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "AstaTech",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Mcule",
+        "Accela ChemBio Inc.",
+        "BenchChem",
+        "Angene Chemical",
+        "CATO Research Chemicals Inc.",
+        "Molport",
+        "10X CHEM",
+        "A2B Chem"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Commercial Shortcut Intermediate"
+    },
+    {
+      "name": "N-Boc-Glycine (WRN-02 Step 4 Protected Form)",
+      "canonical_smiles": "CC(C)(C)OC(=O)NCC(=O)O",
+      "inchikey": "VRPJIFMKZZEXLR-UHFFFAOYSA-N",
+      "formula": "C7H13NO4",
+      "mw_Da": 175.18,
+      "pubchem_cid": 78288,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-[(2-methylpropan-2-yl)oxycarbonylamino]acetic acid",
+      "primary_cas": "4530-20-5",
+      "all_cas": [
+        "4530-20-5"
+      ],
+      "live_chemical_vendor_count": 84,
+      "pubchem_total_depositor_sources": 265,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "TCI"
+      ],
+      "sample_chemical_vendors": [
+        "Finetech Industry Limited",
+        "Hairui Chemical",
+        "LGC Standards",
+        "Mcule",
+        "VladaChem",
+        "Alfa Chemistry",
+        "Sinfoo Biotech",
+        "AgroIntelBioScan.com"
+      ],
+      "availability_class": "COMMODITY (>=20 vendors)",
+      "batch_cost_tier_est": "TIER-1 COMMODITY (~$50-$300 / 1-5 g; ORDER-OF-MAGNITUDE ESTIMATE \u2014 QUOTE REQUIRED)",
+      "used_in_routes": [
+        "NSP-WRN-02"
+      ],
+      "role": "Commercial Shortcut Intermediate"
+    }
+  ],
+  "analytical_release_specs": [
+    {
+      "compound_id": "NSP-WRN-06",
+      "target_axis": "WRN Helicase (8PFO)",
+      "canonical_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+      "inchikey": "CEGPXBOWYRPMMO-UHFFFAOYSA-N",
+      "formula": "C21H22ClF3N6O3",
+      "avg_mw_Da": 498.89,
+      "exact_monoisotopic_mass_Da": 498.1394,
+      "hrms_M_plus_H": 499.1467,
+      "hrms_M_plus_Na": 521.1286,
+      "hrms_M_minus_H": 497.1321,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 3,
+        "Cl": 1,
+        "Br": 0,
+        "S": 0
+      },
+      "m_plus_2_ratio_pct": 35.0,
+      "isotope_signature": "1x Cl diagnostic M+2 = 35.0% of M0 (+1.9970 Da)",
+      "nmr_1H_total": 22,
+      "nmr_1H_non_exchangeable": 21,
+      "nmr_1H_exchangeable": 1,
+      "nmr_1H_unique_topological": 10,
+      "nmr_13C_total": 21,
+      "nmr_13C_unique_topological": 19,
+      "nmr_19F_total": 3,
+      "nmr_19F_unique_topological": 1,
+      "nmr_19F_required": true,
+      "n_chiral_centers": 0,
+      "cip_assignment": "Achiral",
+      "stereochemical_release_gate": "Achiral (0 stereocenters) \u2014 no chiral separation required; standard achiral QC",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Metal-free synthesis (no transition-metal catalyst; routine ROI < 0.1%)",
+      "uses_pd_catalyst": false,
+      "n_steps_total": 4,
+      "n_steps_lls": 3,
+      "est_overall_yield_pct": 61.3,
+      "sa_score": 2.94,
+      "qed": 0.581,
+      "clogp": 2.91,
+      "tpsa": 93.76,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-PRMT5-08",
+      "target_axis": "PRMT5\u00b7MTA (9ZL4)",
+      "canonical_smiles": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+      "inchikey": "LZFUCGVTCDAWEF-UHFFFAOYSA-N",
+      "formula": "C22H19N5O4",
+      "avg_mw_Da": 417.43,
+      "exact_monoisotopic_mass_Da": 417.1437,
+      "hrms_M_plus_H": 418.151,
+      "hrms_M_plus_Na": 440.1329,
+      "hrms_M_minus_H": 416.1364,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 0,
+        "Cl": 0,
+        "Br": 0,
+        "S": 0
+      },
+      "m_plus_2_ratio_pct": 3.5,
+      "isotope_signature": "Non-Cl/Br (C22H19): M+2 = 3.5% of M0 (13C2 + 18O)",
+      "nmr_1H_total": 19,
+      "nmr_1H_non_exchangeable": 17,
+      "nmr_1H_exchangeable": 2,
+      "nmr_1H_unique_topological": 13,
+      "nmr_13C_total": 22,
+      "nmr_13C_unique_topological": 22,
+      "nmr_19F_total": 0,
+      "nmr_19F_unique_topological": 0,
+      "nmr_19F_required": false,
+      "n_chiral_centers": 0,
+      "cip_assignment": "Achiral",
+      "stereochemical_release_gate": "Achiral (0 stereocenters) \u2014 no chiral separation required; standard achiral QC",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU scavenger)",
+      "uses_pd_catalyst": true,
+      "n_steps_total": 7,
+      "n_steps_lls": 6,
+      "est_overall_yield_pct": 37.1,
+      "sa_score": 3.23,
+      "qed": 0.542,
+      "clogp": 2.32,
+      "tpsa": 116.48,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-PRMT5-07",
+      "target_axis": "PRMT5\u00b7MTA (9ZL4 BBB+)",
+      "canonical_smiles": "CCOc1ncccc1-n1c(=O)nc(N(C)CC)c2ccc(Cl)cc21",
+      "inchikey": "KBLFHSSAMRCCLA-UHFFFAOYSA-N",
+      "formula": "C18H19ClN4O2",
+      "avg_mw_Da": 358.83,
+      "exact_monoisotopic_mass_Da": 358.1197,
+      "hrms_M_plus_H": 359.1269,
+      "hrms_M_plus_Na": 381.1089,
+      "hrms_M_minus_H": 357.1124,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 0,
+        "Cl": 1,
+        "Br": 0,
+        "S": 0
+      },
+      "m_plus_2_ratio_pct": 34.2,
+      "isotope_signature": "1x Cl diagnostic M+2 = 34.2% of M0 (+1.9970 Da)",
+      "nmr_1H_total": 19,
+      "nmr_1H_non_exchangeable": 19,
+      "nmr_1H_exchangeable": 0,
+      "nmr_1H_unique_topological": 11,
+      "nmr_13C_total": 18,
+      "nmr_13C_unique_topological": 18,
+      "nmr_19F_total": 0,
+      "nmr_19F_unique_topological": 0,
+      "nmr_19F_required": false,
+      "n_chiral_centers": 0,
+      "cip_assignment": "Achiral",
+      "stereochemical_release_gate": "Achiral (0 stereocenters) \u2014 no chiral separation required; standard achiral QC",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU scavenger)",
+      "uses_pd_catalyst": true,
+      "n_steps_total": 4,
+      "n_steps_lls": 4,
+      "est_overall_yield_pct": 60.6,
+      "sa_score": 2.72,
+      "qed": 0.7,
+      "clogp": 3.29,
+      "tpsa": 60.25,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-STING-02",
+      "target_axis": "STING1 (6UKM)",
+      "canonical_smiles": "COc1cc2sc(C(=O)[C@H]3C[C@H]3C(=O)O)cc2c(F)c1Cl",
+      "inchikey": "VKCKCXVXFIMFCE-NTSWFWBYSA-N",
+      "formula": "C14H10ClFO4S",
+      "avg_mw_Da": 328.75,
+      "exact_monoisotopic_mass_Da": 327.9972,
+      "hrms_M_plus_H": 329.0045,
+      "hrms_M_plus_Na": 350.9865,
+      "hrms_M_minus_H": 326.99,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 1,
+        "Cl": 1,
+        "Br": 0,
+        "S": 1
+      },
+      "m_plus_2_ratio_pct": 38.3,
+      "isotope_signature": "1x Cl diagnostic M+2 = 38.3% of M0 (+1.9970 Da)",
+      "nmr_1H_total": 10,
+      "nmr_1H_non_exchangeable": 9,
+      "nmr_1H_exchangeable": 1,
+      "nmr_1H_unique_topological": 7,
+      "nmr_13C_total": 14,
+      "nmr_13C_unique_topological": 14,
+      "nmr_19F_total": 1,
+      "nmr_19F_unique_topological": 1,
+      "nmr_19F_required": true,
+      "n_chiral_centers": 2,
+      "cip_assignment": "S, R",
+      "stereochemical_release_gate": "Chiral SFC/HPLC: ee >= 98.0%, dr >= 98:2 (S, R); 2D NOESY + optical rotation",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Cu < 50 ppm (ICP-MS; aq. EDTA/NH4OH wash); Sn < 10 ppm (ICP-MS if Me3SnOH used; alt. LiOH 0 C avoids Sn entirely)",
+      "uses_pd_catalyst": false,
+      "n_steps_total": 5,
+      "n_steps_lls": 5,
+      "est_overall_yield_pct": 51.6,
+      "sa_score": 3.58,
+      "qed": 0.871,
+      "clogp": 3.61,
+      "tpsa": 63.6,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-WRN-02",
+      "target_axis": "WRN Helicase (8PFO)",
+      "canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+      "inchikey": "UEORKGXVPCQWMW-UHFFFAOYSA-N",
+      "formula": "C21H16F3N5O3S",
+      "avg_mw_Da": 475.45,
+      "exact_monoisotopic_mass_Da": 475.0926,
+      "hrms_M_plus_H": 476.0999,
+      "hrms_M_plus_Na": 498.0818,
+      "hrms_M_minus_H": 474.0853,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 3,
+        "Cl": 0,
+        "Br": 0,
+        "S": 1
+      },
+      "m_plus_2_ratio_pct": 7.5,
+      "isotope_signature": "0x Cl/Br, 1x S: M+2 = 7.5% of M0 (34S + 13C2)",
+      "nmr_1H_total": 16,
+      "nmr_1H_non_exchangeable": 14,
+      "nmr_1H_exchangeable": 2,
+      "nmr_1H_unique_topological": 9,
+      "nmr_13C_total": 21,
+      "nmr_13C_unique_topological": 17,
+      "nmr_19F_total": 3,
+      "nmr_19F_unique_topological": 1,
+      "nmr_19F_required": true,
+      "n_chiral_centers": 0,
+      "cip_assignment": "Achiral",
+      "stereochemical_release_gate": "Achiral (0 stereocenters) \u2014 no chiral separation required; standard achiral QC",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Metal-free synthesis (no transition-metal catalyst; routine ROI < 0.1%)",
+      "uses_pd_catalyst": false,
+      "n_steps_total": 5,
+      "n_steps_lls": 4,
+      "est_overall_yield_pct": 54.0,
+      "sa_score": 2.55,
+      "qed": 0.528,
+      "clogp": 3.26,
+      "tpsa": 124.84,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-PRMT5-01",
+      "target_axis": "PRMT5\u00b7MTA (9ZL4)",
+      "canonical_smiles": "Cc1cc2cc(C(=O)N(Cc3ccc(C#N)cn3)[C@@H]3CCCc4cn[nH]c43)ccc2nc1N",
+      "inchikey": "ZSRDFGBDPVTMDX-JOCHJYFZSA-N",
+      "formula": "C25H23N7O",
+      "avg_mw_Da": 437.51,
+      "exact_monoisotopic_mass_Da": 437.1964,
+      "hrms_M_plus_H": 438.2037,
+      "hrms_M_plus_Na": 460.1856,
+      "hrms_M_minus_H": 436.1891,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 0,
+        "Cl": 0,
+        "Br": 0,
+        "S": 0
+      },
+      "m_plus_2_ratio_pct": 3.7,
+      "isotope_signature": "Non-Cl/Br (C25H23): M+2 = 3.7% of M0 (13C2 + 18O)",
+      "nmr_1H_total": 23,
+      "nmr_1H_non_exchangeable": 20,
+      "nmr_1H_exchangeable": 3,
+      "nmr_1H_unique_topological": 16,
+      "nmr_13C_total": 25,
+      "nmr_13C_unique_topological": 25,
+      "nmr_19F_total": 0,
+      "nmr_19F_unique_topological": 0,
+      "nmr_19F_required": false,
+      "n_chiral_centers": 1,
+      "cip_assignment": "R",
+      "stereochemical_release_gate": "Chiral SFC/HPLC: ee >= 98.0% (R); Mosher/VCD or crystal confirmation",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Metal-free synthesis (no transition-metal catalyst; routine ROI < 0.1%)",
+      "uses_pd_catalyst": false,
+      "n_steps_total": 6,
+      "n_steps_lls": 5,
+      "est_overall_yield_pct": 46.6,
+      "sa_score": 3.48,
+      "qed": 0.5,
+      "clogp": 3.84,
+      "tpsa": 124.58,
+      "ro5_violations": 0
+    },
+    {
+      "compound_id": "NSP-KEAP-03",
+      "target_axis": "KEAP1 Kelch (4L7B)",
+      "canonical_smiles": "Cc1cc(F)cc(C)c1C(=O)N1CCc2ccc([C@@H](c3ccc4c(nnn4C)c3C)[C@H](C)C(=O)O)cc2C1",
+      "inchikey": "MWLXCTXQXRSJCL-PPHZAIPVSA-N",
+      "formula": "C30H31FN4O3",
+      "avg_mw_Da": 514.6,
+      "exact_monoisotopic_mass_Da": 514.238,
+      "hrms_M_plus_H": 515.2453,
+      "hrms_M_plus_Na": 537.2272,
+      "hrms_M_minus_H": 513.2307,
+      "hrms_tolerance_ppm": 5.0,
+      "halogen_counts": {
+        "F": 1,
+        "Cl": 0,
+        "Br": 0,
+        "S": 0
+      },
+      "m_plus_2_ratio_pct": 5.7,
+      "isotope_signature": "Non-Cl/Br (C30H31): M+2 = 5.7% of M0 (13C2 + 18O)",
+      "nmr_1H_total": 31,
+      "nmr_1H_non_exchangeable": 30,
+      "nmr_1H_exchangeable": 1,
+      "nmr_1H_unique_topological": 16,
+      "nmr_13C_total": 30,
+      "nmr_13C_unique_topological": 27,
+      "nmr_19F_total": 1,
+      "nmr_19F_unique_topological": 1,
+      "nmr_19F_required": true,
+      "n_chiral_centers": 2,
+      "cip_assignment": "S, S",
+      "stereochemical_release_gate": "Chiral SFC/HPLC: ee >= 98.0%, dr >= 98:2 (S, S); 2D NOESY + optical rotation",
+      "lcms_purity_gate": "HPLC/UPLC-UV (254 nm & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Rh < 10 ppm (ICP-MS; SiliaMetS DMT scavenger)",
+      "uses_pd_catalyst": false,
+      "n_steps_total": 6,
+      "n_steps_lls": 6,
+      "est_overall_yield_pct": 46.6,
+      "sa_score": 3.8,
+      "qed": 0.401,
+      "clogp": 5.08,
+      "tpsa": 88.32,
+      "ro5_violations": 2
+    }
+  ],
+  "batch_plans_100mg": {
+    "NSP-WRN-06": {
+      "priority_rank": 1,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 0.65,
+      "route_steps_lls": "3 LLS (4 total)",
+      "est_overall_yield_pct": 61.3,
+      "key_purification": "Flash SiO2 (DCM/MeOH 0-5%) -> Prep-HPLC (MeCN/H2O + 0.1% FA) -> lyophilization",
+      "process_safety_hazards": "2-Chloroacetyl chloride (lachrymator/corrosive, dispense @ 0 C under N2); DMF/K2CO3/KI 60 C (mild, monitor gas evolution); metal-free (0 Pd/Rh/Cu).",
+      "cro_turnaround_weeks": "3-4 weeks (Fastest: 3 LLS, 0 chiral centers, 0 Pd steps!)"
+    },
+    "NSP-PRMT5-08": {
+      "priority_rank": 2,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 1.3,
+      "route_steps_lls": "6 LLS (7 total)",
+      "est_overall_yield_pct": 37.1,
+      "key_purification": "SiliaMetS Thiol Pd-scavenging after Step 2 & Step 4; C18 Prep-HPLC (NH4HCO3 buffer) final polish",
+      "process_safety_hazards": "POCl3 chlorination (exothermic HCl/H3PO4 quench into ice/NaHCO3); SOCl2 (SO2/HCl scrubber); LiBH4 (H2 evolution); Pd(OAc)2/Pd2(dba)3 (ICP-MS Pd < 10 ppm mandatory).",
+      "cro_turnaround_weeks": "5-6 weeks (Convergent Frag A + Frag B parallelized)"
+    },
+    "NSP-PRMT5-07": {
+      "priority_rank": 3,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 0.95,
+      "route_steps_lls": "4 LLS (4 total)",
+      "est_overall_yield_pct": 60.6,
+      "key_purification": "SiliaMetS Thiol Pd-scavenger after Step 1; silica plug + EtOAc/hexanes trituration + C18 polish",
+      "process_safety_hazards": "POCl3 activation @ 80 C (quench carefully over ice); N-Ethylmethylamine (bp 36 C volatile/flammable, use sealed pressure tube @ 50 C); Pd2(dba)3 (ICP-MS Pd < 10 ppm).",
+      "cro_turnaround_weeks": "3-4 weeks (High-yield 4-step linear, achiral, BBB+ CNS lead)"
+    },
+    "NSP-STING-02": {
+      "priority_rank": 4,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 1.2,
+      "route_steps_lls": "5 LLS (5 total)",
+      "est_overall_yield_pct": 51.6,
+      "key_purification": "RP-HPLC (MeCN/H2O + 0.1% TFA) + chiral SFC verification (ee >= 98%, dr >= 98:2)",
+      "process_safety_hazards": "n-BuLi @ -78 C (pyrophoric, strictly anhydrous N2); Cu2O/NMP @ 160 C (CO2 evolution); Step 5: use cold LiOH (0 C, 1 h) FIRST to avoid toxic Me3SnOH (only use Me3SnOH if >2% trans-epimerization observed -> then Sn < 10 ppm ICP-MS).",
+      "cro_turnaround_weeks": "5-6 weeks (Chiral cPr acyl chloride prepared via Bolm quinine desymmetrization of commercial meso anhydride)"
+    },
+    "NSP-WRN-02": {
+      "priority_rank": 5,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 0.8,
+      "route_steps_lls": "4 LLS (5 total)",
+      "est_overall_yield_pct": 54.0,
+      "key_purification": "Flash SiO2 (EtOAc/hexanes) + MeCN/H2O recrystallization (metal-free route)",
+      "process_safety_hazards": "CRITICAL: Step 3 NaOCl / 2 M HCl oxidative chlorination generates Cl2 in situ & exotherms \u2014 MUST maintain internal T <= 0 C with slow bleach addition & caustic scrubber (or use safer NCS / 2 M HCl in MeCN @ 0 C!).",
+      "cro_turnaround_weeks": "3-4 weeks (Shortcut: 2-Amino-N-(p-tolyl)acetamide Fragment B is commercially available!)"
+    },
+    "NSP-PRMT5-01": {
+      "priority_rank": 6,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 1.0,
+      "route_steps_lls": "5 LLS (6 total)",
+      "est_overall_yield_pct": 46.6,
+      "key_purification": "Single diastereomeric recrystallization of (4R,R_S)-sulfinamide (>99:1 dr); final C18 Prep-HPLC + Chiral SFC (ee >= 98%)",
+      "process_safety_hazards": "Ti(OEt)4 moisture-sensitive; NaBH4/MeOH @ -40 C (H2 evolution); HATU (potential sensitizer/energetic, handle <35 C). Shortcut: Fragment A (2-AQ-6-COOH) is commercially available!",
+      "cro_turnaround_weeks": "5-6 weeks (Ellman chiral auxiliary well-precedented)"
+    },
+    "NSP-KEAP-03": {
+      "priority_rank": 7,
+      "target_batch_mg": 100,
+      "starting_scale_mmol": 0.9,
+      "route_steps_lls": "6 LLS (6 total)",
+      "est_overall_yield_pct": 46.6,
+      "key_purification": "SiliaMetS DMT Rh-scavenger after Step 2; diastereomeric crystallization after Step 3 (>98:2 dr); retain 20 mg of ethyl ester KEAP-Int5 as cell-permeable prodrug control!",
+      "process_safety_hazards": "NaH (H2 evolution); MeI (carcinogen/alkylator, fume hood & closed transfer); LiHMDS @ -78 C; [Rh(cod)Cl]2 (ICP-MS Rh < 10 ppm).",
+      "cro_turnaround_weeks": "6-7 weeks (Most complex: 2 contiguous chiral centers + Rh asymmetric catalysis)"
+    }
+  },
+  "assay_cascade_go_nogo": {
+    "WRN": {
+      "leads": [
+        "NSP-WRN-06 (#1 Priority)",
+        "NSP-WRN-02 (#5 Priority)"
+      ],
+      "tier1_biochemical": "WRN D1-D2 ATPase (ADP-Glo) + Forked-DNA Helicase Unwinding (Cy3/BHQ2 FRET) + SPR Reversible Kinetics (confirming non-covalent k_off vs covalent VVD-133214)",
+      "tier1_go_gate": "Helicase IC50 <= 200 nM (WRN-06) / <= 300 nM (WRN-02); reversible SPR (no time-dependent covalent shift); >50x selectivity vs BLM & RECQ1",
+      "tier2_isogenic_cellular": "Isogenic MSI-H (SW48 / HCT116) vs MSS (SW620 / DLD1-corrected) 7-day CellTiter-Glo viability + gamma-H2AX/p-CHK1 DNA-damage PD",
+      "tier2_go_gate": "MSI-H GI50 <= 500 nM; MSS/MSI-H selectivity window >= 30x; dose-dependent gamma-H2AX induction only in MSI-H",
+      "tier3_admet_counterscreen": "FaSSIF kinetic solubility (>= 50 uM), hERG QPatch (IC50 > 30 uM), CYP3A4/2D6/2C9 TDI, human/mouse hepatocyte CL_int, Caco-2 Papp/ER"
+    },
+    "PRMT5_MTA": {
+      "leads": [
+        "NSP-PRMT5-08 (#2 Priority)",
+        "NSP-PRMT5-07 (#3 BBB+ Priority)",
+        "NSP-PRMT5-01 (#6 Potency Backup)"
+      ],
+      "tier1_biochemical": "PRMT5/MEP50 H4R3me2s TR-FRET enzymatic assay +/- 20 uM MTA (measuring exact MTA cooperativity ratio IC50(-MTA)/IC50(+MTA)) + DSF/SPR ternary lock",
+      "tier1_go_gate": "IC50(+MTA) <= 50 nM (PRMT5-08/07) / <= 10 nM (PRMT5-01); MTA cooperativity ratio >= 10x; >100x vs PRMT1/PRMT7",
+      "tier2_isogenic_cellular": "Isogenic HCT116 MTAP-/- vs MTAP+/+ 7-day CellTiter-Glo viability + SDMA (Symmetric Dimethylarginine) In-Cell Western PD",
+      "tier2_go_gate": "MTAP-/- GI50 <= 100 nM; MTAP+/+ / MTAP-/- selectivity window >= 20x; SDMA IC50 <= 50 nM in MTAP-/-",
+      "tier3_admet_counterscreen": "MDR1-MDCK efflux (CRITICAL for BBB+ NSP-PRMT5-07: target ER < 2.0, K_p,uu >= 0.3), hERG QPatch (IC50 > 30 uM; watch PRMT5-01), mouse brain/plasma PK"
+    },
+    "STING1": {
+      "leads": [
+        "NSP-STING-02 (#4 Priority)"
+      ],
+      "tier1_biochemical": "hSTING HTRF/FP competitive binding across human alleles (R232 WT & H232 major variant) + DSF thermal shift (dTm vs MSA-2) + mSTING cross-species check",
+      "tier1_go_gate": "hSTING R232 Ki <= 1.0 uM (and H232 <= 3.0 uM); dTm >= +6 C; confirmed mSTING cross-reactivity for syngeneic in vivo",
+      "tier2_isogenic_cellular": "THP1-Dual IRF3-Luciferase & IFN-beta ELISA (WT vs STING-KO isogenic THP-1) at physiological pH 7.4 vs tumor-acidic pH 6.5 (MSA-2 selectivity check!)",
+      "tier2_go_gate": "THP1-Dual EC50 <= 2.0 uM; 0 activity in STING-KO (on-target); pH 6.5/7.4 potency enhancement preserved",
+      "tier3_admet_counterscreen": "pH 6.5 & 7.4 kinetic solubility, plasma protein binding (PPB), mouse oral PK (F% & tumor/plasma ratio), hERG (>30 uM; anionic low risk)"
+    },
+    "KEAP1": {
+      "leads": [
+        "NSP-KEAP-03 (#7 Priority)"
+      ],
+      "tier1_biochemical": "KEAP1 Kelch-domain FP displacement of FITC-9mer NRF2 ETGE peptide + SPR kinetics (confirming non-covalent PPI inhibition)",
+      "tier1_go_gate": "FP Ki <= 30 nM; SPR Kd <= 50 nM; zero Cys151 covalent adduct formation by intact-protein MS",
+      "tier2_isogenic_cellular": "HepG2 ARE-Luciferase reporter + endogenous NQO1 / HMOX1 mRNA & protein induction (with & without ethyl-ester prodrug KEAP-Int5 comparison!)",
+      "tier2_go_gate": "ARE EC50 <= 500 nM; >= 5x NQO1 induction; cellular/biochemical shift <= 20x (if >20x due to COO- permeability, deploy ethyl-ester prodrug KEAP-Int5!)",
+      "tier3_admet_counterscreen": "PAMPA / Caco-2 permeability (flagging monocarboxylate polarity & ester prodrug backup), OATP1B1/1B3 hepatic uptake, hepatocyte stability, hERG (>30 uM)"
+    }
+  },
+  "roadmap_8week": [
+    {
+      "weeks": "Wk 1-2",
+      "phase": "Procurement & Quote Lock",
+      "tasks": "Order 100% of verified commodity/catalog building blocks; launch parallel synthesis of Priority #1-#5 (WRN-06, PRMT5-08, PRMT5-07, STING-02, WRN-02) + KEAP-03/PRMT5-01 chiral intermediates."
+    },
+    {
+      "weeks": "Wk 3-4",
+      "phase": "Wave-1 Delivery (Achiral Fast Track)",
+      "tasks": "Deliver 100 mg QC-released batches of NSP-WRN-06, NSP-PRMT5-07 (BBB+), and NSP-WRN-02 (HRMS <=5 ppm, 1H/13C/19F NMR, >=95% HPLC, Pd <10 ppm). Initiate Tier-1 WRN & PRMT5\u00b7MTA biochemical assays."
+    },
+    {
+      "weeks": "Wk 5-6",
+      "phase": "Wave-2 Delivery (PRMT5-08 & Chiral Leads)",
+      "tasks": "Deliver 100 mg QC-released NSP-PRMT5-08, NSP-STING-02 (ee >=98%), NSP-PRMT5-01 (ee >=98%), and NSP-KEAP-03 (+ KEAP-Int5 ester backup). Execute Tier-1 STING1 & KEAP1 assays + Tier-2 MSI-H & MTAP-/- isogenic screens."
+    },
+    {
+      "weeks": "Wk 7-8",
+      "phase": "Tier-2/3 Go/No-Go & In Vivo Selection",
+      "tasks": "Complete Tier-2 cellular selectivity windows (MSI-H >=30x, MTAP-/- >=20x, THP1-Dual, HepG2 ARE), Tier-3 ADME-Tox (hERG, FaSSIF, MDR1-MDCK for PRMT5-07), and lock Lead Candidate for mouse PK/PD."
+    }
+  ]
+}

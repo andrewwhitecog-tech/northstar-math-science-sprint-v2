@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-12-21T14:36:44Z",
+  "modulus": 6126120,
+  "surviving_classes_count": 7694,
+  "upper_bound": 2500000000,
+  "base_1B_primes_verified": 352610,
+  "incremental_1B_to_2_5B_primes_verified": 490183,
+  "primes_in_surviving_classes_verified": 842793,
+  "failures_count": 0,
+  "incremental_wall_time_sec": 272.551,
+  "cumulative_wall_time_sec": 499.99,
+  "first_5_witnesses": [
+    {
+      "p": 2521,
+      "x": 636,
+      "y": 69748,
+      "z": 131876031
+    },
+    {
+      "p": 5881,
+      "x": 1473,
+      "y": 787564,
+      "z": 13894991652
+    },
+    {
+      "p": 7561,
+      "x": 1895,
+      "y": 754210,
+      "z": 5702581810
+    },
+    {
+      "p": 6126481,
+      "x": 1531622,
+      "y": 1340493297558,
+      "z": 17373557962175314853469
+    },
+    {
+      "p": 6126649,
+      "x": 1531668,
+      "y": 407999661767,
+      "z": 35125372954139589658716
+    }
+  ],
+  "largest_verified_prime_witness": {
+    "p": 2499997369,
+    "x": 624999343,
+    "y": 520832237708909568,
+    "z": 5940136200807373532456229610841088
+  },
+  "payload_sha256": "8111d3cb8d8454e02b21863afb6c9f6c29980d805a2d128ef3e1792c1be4e624"
+}

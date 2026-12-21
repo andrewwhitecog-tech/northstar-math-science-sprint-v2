@@ -3,11 +3,13 @@ import NorthStarProofs.Campaign3Mod360360
 import NorthStarProofs.Campaign3Mod6126120
 import NorthStarProofs.Campaign3FranklN4
 import NorthStarProofs.Campaign3FranklN5
+import NorthStarProofs.Campaign3FranklW15
 import NorthStarProofs.Campaign4CollatzAndSchur
 import NorthStarProofs.Campaign4Mod16384
 import NorthStarProofs.Campaign4Mod65536
 import NorthStarProofs.Campaign4Mod262144
 import NorthStarProofs.Campaign4Mod1048576
+import NorthStarProofs.Campaign4Mod4194304
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -165,3 +167,15 @@ import NorthStarProofs.Campaign4Mod1048576
 #print axioms NorthStarProofs.Campaign4.collatz_mod1048576_shards_pairwise_disjoint
 #print axioms NorthStarProofs.Campaign4.collatz_mod1048576_drop_count_verified
 #print axioms NorthStarProofs.Campaign4.collatz_mod1048576_universal_drop
+
+-- Wave 15 (Sprint v9): Frankl General Injection + Quintupleton + Universal n=6,7,8 High-Weight + Collatz Mod-4,194,304 (2^22 = 97.7774%)
+#print axioms NorthStarProofs.Campaign3.frankl_general_subset_absent_le_present
+#print axioms NorthStarProofs.Campaign3.frankl_quintupleton_frequency_sum_ge_length
+#print axioms NorthStarProofs.Campaign3.frankl_universal_high_weight_criterion
+#print axioms NorthStarProofs.Campaign3.frankl_n6_high_weight_exhaustive
+#print axioms NorthStarProofs.Campaign3.frankl_n7_high_weight_exhaustive
+#print axioms NorthStarProofs.Campaign3.frankl_n8_high_weight_exhaustive
+#print axioms NorthStarProofs.Campaign3.wave15_frontier_scale_identities
+#print axioms NorthStarProofs.Campaign4.collatz_mod4194304_shards_pairwise_disjoint
+#print axioms NorthStarProofs.Campaign4.collatz_mod4194304_drop_count_verified
+#print axioms NorthStarProofs.Campaign4.collatz_mod4194304_universal_drop

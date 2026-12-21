@@ -180,3 +180,30 @@ def test_wave14_sprint_v8_math_frontier() -> None:
     assert c14["total_sat_found"] == 0
     assert c14["cumulative_conflicts_waves11_12_14"] >= 8_400_000
     assert c14["cumulative_propagations_waves12_14"] >= 1_600_000_000
+
+
+def test_wave15_sprint_v9_math_frontier() -> None:
+    aud9 = json.loads((ROOT / "receipts" / "lean4_kernel_audit_wave15_20261221.json").read_text(encoding="utf-8"))
+    assert aud9["audited_theorems_count"] == 151
+    assert aud9["zero_axiom_theorems_count"] == 83
+    assert aud9["banned_axioms_found"] == 0
+    assert aud9["warnings_count"] == 0
+    assert aud9["lake_jobs_completed"] == 114
+    assert aud9["collatz_mod4194304_summary"]["total_covered_classes"] == 4101082
+    assert aud9["collatz_mod4194304_summary"]["count_theorem_axioms"] == []
+    assert aud9["collatz_mod4194304_summary"]["disjoint_theorem_axioms"] == []
+
+    es25b = json.loads((ROOT / "receipts" / "wave15_erdos_straus_mod6126120_2_5B_20261221.json").read_text(encoding="utf-8"))
+    assert es25b["upper_bound"] == 2_500_000_000
+    assert es25b["failures_count"] == 0
+    assert es25b["primes_in_surviving_classes_verified"] == 842793
+    for w in es25b["first_5_witnesses"] + [es25b["largest_verified_prime_witness"]]:
+        p, x, y, z = int(w["p"]), int(w["x"]), int(w["y"]), int(w["z"])
+        assert x > 0 and y > 0 and z > 0
+        assert 4 * x * y * z == p * (y * z + x * z + x * y)
+
+    f15 = json.loads((ROOT / "receipts" / "wave15_frankl_n8_20261221.json").read_text(encoding="utf-8"))
+    assert f15["n"] == 8
+    assert f15["infeasible_count"] >= 193
+    assert set(range(2, 13)).issubset(set(f15["infeasible_ms"]))
+    assert set(range(86, 257)).issubset(set(f15["infeasible_ms"]))

@@ -108,8 +108,6 @@ def build_v24_html() -> str:
         )
 
     v7_sections = f"""
-<div class="page-break"></div>
-
 <h2>10. Sprint v7 <code>PRMT5&middot;MTA</code> 3D Biophysics: <code>9ZL4</code> Holo OBC2 MM/GBSA, Dual 1.0 ns Explicit TIP3P MD &amp; Retrosynthesis</h2>
 
 <p>Advancing our Sprint v6 <code>PRMT5&middot;MTA</code> leads directly into 3D all-atom physics inside the 1.95 &Aring; cooperative crystal <b><code>9ZL4</code></b> (catalytic domain residues 293&ndash;637 + bound <code>MTA</code>; Open Babel pH 7.4 verified neutral <code>q = 0</code> across all 6 compounds, eliminating cross-charge bias), we executed exact single-trajectory NoCutoff OBC2 MM/GBSA (OpenMM 8.6.1, <code>amber14/ff14SB</code> + OpenFF Sage 2.2.0 + disclosed RDKit MMFF94 partial charges, <code>|&Delta;E<sub>bonded</sub>| &le; 2.56&times;10<sup>&minus;12</sup> kcal/mol</code>; Table 8), followed by <b>dual 1.0 ns (1,000 ps) unrestrained explicit TIP3P + 150 mM NaCl NPT MD</b> (GPU 1 OpenCL, <code>HMR = 3.0 amu / dt = 4.0 fs</code>, retaining 18&ndash;29 conserved <code>9ZL4</code> buried waters) and <b>10/10 RDKit atom-balanced (&Delta;Atom = 0) asymmetric synthesis routes</b> (Figure 16).</p>

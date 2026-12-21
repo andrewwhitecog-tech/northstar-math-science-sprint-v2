@@ -1,6 +1,6 @@
 # NorthStar Math & Science Research Frontier (`v2.5.0` — Sprints v2–v7)
 
-Reproducible open-science release bundle spanning **Pure Mathematics (Lean 4 `v4.37.1` `133 / 133` Audited Kernel + CP-SAT + Dual-SAT DRAT)**, **Four Human Drug Discovery Axes (`KEAP1`, `STING1`, `PRMT5·MTA`, `WRN` — `2,840` curated bioactives, `32` novel PAINS/Brenk/NIH-clean leads, four `1.0 ns` explicit TIP3P NPT MD stress-tests, & RDKit atom-balanced asymmetric retrosynthesis)**, **Live Primary Literature Curation (`28` papers)**, and **Cross-Disciplinary TDA / Spectral Graph Theory** — anchored by **18 unified 3600px 2× Retina vector editorial plates**, an **Interactive Observatory Studio (`v7`)**, a **35-page Letter Preprint PDF (`v2.4`)**, and full SHA-256 checksums (`SHA256SUMS.txt`).
+Reproducible open-science release bundle spanning **Pure Mathematics (Lean 4 `v4.37.1` `133 / 133` Audited Kernel + CP-SAT + Dual-SAT DRAT)**, **Four Human Drug Discovery Axes (`KEAP1`, `STING1`, `PRMT5·MTA`, `WRN` — `2,840` curated bioactives, `32` novel PAINS/Brenk/NIH-clean leads, four `1.0 ns` explicit TIP3P NPT MD stress-tests, & RDKit atom-balanced asymmetric retrosynthesis)**, **Live Primary Literature Curation (`28` papers)**, and **Cross-Disciplinary TDA / Spectral Graph Theory** — anchored by **18 unified 3600px 2× Retina vector editorial plates**, an **Interactive Observatory Studio (`v7`)**, a **34-page Letter Preprint PDF (`v2.4`)**, and full SHA-256 checksums (`SHA256SUMS.txt`).
 
 ---
 
@@ -24,8 +24,8 @@ Reproducible open-science release bundle spanning **Pure Mathematics (Lean 4 `v4
    - **Collatz Mod-262,144 (`2^{18}`, `lean_proofs/Campaign4Mod262144.lean` + `Mod262144S0..S3.lean`):** **`254,649 / 262,144 = 97.1409%`** universally proved $\forall n \ge 262,144$ within $\le 18$ compressed steps (0 axioms on count & disjointness).
    - **Frankl `n = 8` (`2^{256}` Space):** Advanced to **`189 / 255 = 74.12%` INFEASIBLE** (`+6` Wave 13 sizes: `76, 78, 93, 95, 97, 99`; `m = 92..256` 100% solid & all even `76..256`).
 
-4. **Standalone Interactive Studio v7 & 35-Page Master Preprint PDF `v2.4`:**
+4. **Standalone Interactive Studio v7 & 34-Page Master Preprint PDF `v2.4`:**
    - [`NORTHSTAR_MATH_SCIENCE_STUDIO_V7.html`](NORTHSTAR_MATH_SCIENCE_STUDIO_V7.html) — 4-axis target switchboard, 32-lead explorer, 18-plate Retina lightbox, and 133-theorem Lean 4 ledger.
-   - [`NorthStar_Math_Science_Sprint_V7_Preprint_20261220.pdf`](NorthStar_Math_Science_Sprint_V7_Preprint_20261220.pdf) — Complete 35-page Letter manuscript embedding all **18 unified 3600px Editorial Plates (Figures 1–18)** and 28 live-verified primary citations.
+   - [`NorthStar_Math_Science_Sprint_V7_Preprint_20261220.pdf`](NorthStar_Math_Science_Sprint_V7_Preprint_20261220.pdf) — Complete 34-page Letter manuscript embedding all **18 unified 3600px Editorial Plates (Figures 1–18)** and 28 live-verified primary citations.
 
 All files are SHA-256 checksummed in [`SHA256SUMS.txt`](SHA256SUMS.txt) with **0 secrets**.

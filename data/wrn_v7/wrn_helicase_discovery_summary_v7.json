@@ -1,0 +1,986 @@
+{
+  "generated_utc": "2026-12-21T06:12:02.091064+00:00",
+  "sprint": "NorthStar Sprint v7 \u2014 Target Axis #4",
+  "hardware_mode": "100% CPU-ONLY (n_jobs <= 4, zero GPU/CUDA/OpenCL)",
+  "target": {
+    "gene_symbol": "WRN",
+    "name": "Werner syndrome ATP-dependent helicase",
+    "uniprot": "Q14191",
+    "chembl_target_id": "CHEMBL2146312",
+    "chembl_db_version": "ChEMBL_37",
+    "opentargets_ensembl_id": "ENSG00000165392",
+    "synthetic_lethality_biomarker": "MSI-H / dMMR"
+  },
+  "pillar_1_chembl_curation": {
+    "curated_utc": "2026-12-21T05:59:52.204976+00:00",
+    "target_chembl_id": "CHEMBL2146312",
+    "chembl_db_version": "ChEMBL_37",
+    "total_raw_all_activities": 9075,
+    "total_raw_exact_eq_nm_ic50_ki_kd_ec50": 198,
+    "n_unique_compounds": 149,
+    "n_unique_scaffolds": 79,
+    "pActivity_min": 3.8233,
+    "pActivity_median": 6.5686,
+    "pActivity_max": 9.6421,
+    "activity_nM_min": 0.228,
+    "activity_nM_median": 270.0,
+    "n_pains_clean": 148,
+    "n_all_filters_clean": 134,
+    "n_ro5_zero": 15,
+    "n_pareto_front": 18,
+    "mechanism_counts": {
+      "Allosteric Helicase": 71,
+      "ATPase/ATP-Site": 40,
+      "Cellular MSI-H": 28,
+      "WRN Helicase Inhibitor": 10
+    },
+    "year_counts": {
+      "2013": 7,
+      "2014": 1,
+      "2024": 34,
+      "2025": 107
+    },
+    "top_10_potent": [
+      {
+        "compound_id": "CHEMBL6191148",
+        "activity_nM": 0.228,
+        "pActivity": 9.6421,
+        "MW": 648.78,
+        "cLogP": 2.944,
+        "QED": 0.2528,
+        "SA_Score": 3.8887,
+        "LipE": 6.6976,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6193303",
+        "activity_nM": 1.5,
+        "pActivity": 8.8239,
+        "MW": 705.603,
+        "cLogP": 3.941,
+        "QED": 0.3023,
+        "SA_Score": 4.2343,
+        "LipE": 4.8832,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6192394",
+        "activity_nM": 1.9,
+        "pActivity": 8.7212,
+        "MW": 701.106,
+        "cLogP": 3.82,
+        "QED": 0.3173,
+        "SA_Score": 4.3943,
+        "LipE": 4.9009,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6190576",
+        "activity_nM": 1.9,
+        "pActivity": 8.7212,
+        "MW": 686.095,
+        "cLogP": 3.992,
+        "QED": 0.2838,
+        "SA_Score": 4.7146,
+        "LipE": 4.7291,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6189893",
+        "activity_nM": 1.9,
+        "pActivity": 8.7212,
+        "MW": 663.657,
+        "cLogP": 4.134,
+        "QED": 0.3246,
+        "SA_Score": 4.5028,
+        "LipE": 4.5872,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6192876",
+        "activity_nM": 2.0,
+        "pActivity": 8.699,
+        "MW": 739.155,
+        "cLogP": 4.619,
+        "QED": 0.3009,
+        "SA_Score": 4.5718,
+        "LipE": 4.0797,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6192214",
+        "activity_nM": 2.0,
+        "pActivity": 8.699,
+        "MW": 672.142,
+        "cLogP": 3.669,
+        "QED": 0.3127,
+        "SA_Score": 4.1434,
+        "LipE": 5.03,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6193169",
+        "activity_nM": 2.7203,
+        "pActivity": 8.5654,
+        "MW": 788.884,
+        "cLogP": 4.31,
+        "QED": 0.1894,
+        "SA_Score": 4.3691,
+        "LipE": 4.255,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6190279",
+        "activity_nM": 5.0,
+        "pActivity": 8.301,
+        "MW": 684.76,
+        "cLogP": 3.516,
+        "QED": 0.2445,
+        "SA_Score": 3.9167,
+        "LipE": 4.7853,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      },
+      {
+        "compound_id": "CHEMBL6189544",
+        "activity_nM": 5.0,
+        "pActivity": 8.301,
+        "MW": 730.804,
+        "cLogP": 4.305,
+        "QED": 0.253,
+        "SA_Score": 4.1327,
+        "LipE": 3.9956,
+        "PAINS_Clean": true,
+        "All_Filters_Clean": true,
+        "document_year": 2025,
+        "mechanism_class": "Allosteric Helicase"
+      }
+    ]
+  },
+  "pillar_2_qsar_mmpa_sali": {
+    "scaffold_split": {
+      "strategy": "balanced_bemis_murcko_0pct_overlap",
+      "train_n": 120,
+      "train_scaffolds": 62,
+      "test_n": 29,
+      "test_scaffolds": 16
+    },
+    "best_single_model": {
+      "model": "Morgan Circular FP | RidgeCV",
+      "train_cv_r2": 0.646,
+      "train_cv_rmse": 0.781,
+      "test_r2": 0.577,
+      "test_rmse": 0.906,
+      "test_spearman_rho": 0.654
+    },
+    "tukey_hsd_alpha": 0.05,
+    "n_tier_a_models": 6,
+    "tier_a_ensemble_verification": {
+      "FP_RidgeCV": {
+        "test_r2": 0.5766,
+        "test_rmse": 0.9063,
+        "test_mae": 0.6593,
+        "test_pearson_r": 0.7709,
+        "test_spearman_rho": 0.6537
+      },
+      "2D_SVR_RBF": {
+        "test_r2": 0.5664,
+        "test_rmse": 0.9171,
+        "test_mae": 0.7,
+        "test_pearson_r": 0.7722,
+        "test_spearman_rho": 0.7146
+      },
+      "FP_SVR_RBF": {
+        "test_r2": 0.5562,
+        "test_rmse": 0.9279,
+        "test_mae": 0.678,
+        "test_pearson_r": 0.749,
+        "test_spearman_rho": 0.6665
+      },
+      "FP_RF": {
+        "test_r2": 0.4576,
+        "test_rmse": 1.0258,
+        "test_mae": 0.655,
+        "test_pearson_r": 0.7228,
+        "test_spearman_rho": 0.6338
+      },
+      "FP_ElasticNetCV": {
+        "test_r2": 0.513,
+        "test_rmse": 0.972,
+        "test_mae": 0.6819,
+        "test_pearson_r": 0.7292,
+        "test_spearman_rho": 0.6405
+      },
+      "2D_RF": {
+        "test_r2": 0.5181,
+        "test_rmse": 0.9669,
+        "test_mae": 0.7535,
+        "test_pearson_r": 0.7923,
+        "test_spearman_rho": 0.7758
+      },
+      "TierA_6Model_Ensemble": {
+        "test_r2": 0.5617,
+        "test_rmse": 0.9221,
+        "test_mae": 0.6605,
+        "test_pearson_r": 0.7692,
+        "test_spearman_rho": 0.6852
+      },
+      "TierA_Top3_Ensemble": {
+        "test_r2": 0.5821,
+        "test_rmse": 0.9004,
+        "test_mae": 0.6595,
+        "test_pearson_r": 0.7741,
+        "test_spearman_rho": 0.7202
+      }
+    },
+    "top_2d_standardized_betas": [
+      {
+        "Rank": 1,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "cLogP",
+        "Standardized_Beta": -0.36388,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 2,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "TPSA",
+        "Standardized_Beta": 0.29235,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 3,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Rings",
+        "Standardized_Beta": 0.18385,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 4,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "MW",
+        "Standardized_Beta": 0.17695,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 5,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Num_Heavy_Atoms",
+        "Standardized_Beta": 0.1591,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 6,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBA",
+        "Standardized_Beta": -0.15815,
+        "Direction": "Decreases Potency (-)"
+      },
+      {
+        "Rank": 7,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "HBD",
+        "Standardized_Beta": 0.12634,
+        "Direction": "Increases Potency (+)"
+      },
+      {
+        "Rank": 8,
+        "Target": "pActivity",
+        "Linear_Model": "2D Descriptors__RidgeCV",
+        "Feature": "Fsp3",
+        "Standardized_Beta": 0.02769,
+        "Direction": "Increases Potency (+)"
+      }
+    ],
+    "n_mmpa_pairs": 1061,
+    "n_unique_mmpa_transforms": 1027,
+    "n_sali_cliffs_tc_ge_060": 2008,
+    "max_sali": 42.46,
+    "top_5_sali_cliffs": [
+      {
+        "Compound_1": "CHEMBL6189789",
+        "Compound_2": "CHEMBL6190495",
+        "Similarity": 0.943,
+        "Delta_Activity": 2.41,
+        "SALI": 42.46
+      },
+      {
+        "Compound_1": "CHEMBL6190364",
+        "Compound_2": "CHEMBL6190495",
+        "Similarity": 0.857,
+        "Delta_Activity": 2.97,
+        "SALI": 20.8
+      },
+      {
+        "Compound_1": "CHEMBL6190738",
+        "Compound_2": "CHEMBL6192852",
+        "Similarity": 0.846,
+        "Delta_Activity": 3.19,
+        "SALI": 20.72
+      },
+      {
+        "Compound_1": "CHEMBL6191148",
+        "Compound_2": "CHEMBL6190495",
+        "Similarity": 0.781,
+        "Delta_Activity": 4.52,
+        "SALI": 20.65
+      },
+      {
+        "Compound_1": "CHEMBL6189870",
+        "Compound_2": "CHEMBL6192852",
+        "Similarity": 0.865,
+        "Delta_Activity": 2.71,
+        "SALI": 20.1
+      }
+    ]
+  },
+  "pillar_3_translational_and_crystals": {
+    "clinical_trials_gov": {
+      "n_verified_wrn_oncology_trials": 7,
+      "n_msih_dmmr_targeted": 7,
+      "total_planned_enrollment": 983,
+      "trials": [
+        {
+          "nct_id": "NCT05838768",
+          "brief_title": "Study of HRO761 Alone or in Combination in Cancer Patients With Specific DNA Alterations Called Microsatellite Instability or Mismatch Repair Deficiency.",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "start_date": "2023-06-27",
+          "enrollment": 123,
+          "sponsor": "Novartis Pharmaceuticals",
+          "conditions": [
+            "MSIhi or dMMR Advanced Unresectable or Metastatic Solid Tumors, Including Colorectal Cancers"
+          ],
+          "interventions": [
+            "HRO761",
+            "pembrolizumab",
+            "irinotecan"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT06004245",
+          "brief_title": "A Study to Evaluate the Safety, Pharmacokinetics, and Anti-Tumor Activity of VVD-133214 as Monotherapy and in Combination in Participants With Advanced Solid Tumors",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "start_date": "2024-01-25",
+          "enrollment": 280,
+          "sponsor": "Vividion Therapeutics, Inc.",
+          "conditions": [
+            "Advanced Solid Tumors",
+            "Colorectal Cancer"
+          ],
+          "interventions": [
+            "VVD-133214",
+            "Pembrolizumab",
+            "Bevacizumab"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT06710847",
+          "brief_title": "A Study to Investigate the Safety, Pharmacokinetics, and Preliminary Effectiveness of GSK4418959 Alone or in Combination With Other Anti-cancer Agents in Participants With Solid Tumors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "start_date": "2024-12-13",
+          "enrollment": 14,
+          "sponsor": "GlaxoSmithKline",
+          "conditions": [
+            "Neoplasms, Colorectal",
+            "Solid Tumor",
+            "Colon Cancer",
+            "Rectal Cancer",
+            "Endometrial Cancer"
+          ],
+          "interventions": [
+            "GSK4418959",
+            "PD-1 inhibitor"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT06898450",
+          "brief_title": "A Study to Assess the Safety, Tolerability, and Efficacy of NDI-219216 in Patients With Advanced Solid Tumors.",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "start_date": "2025-03-31",
+          "enrollment": 134,
+          "sponsor": "Nimbus Wadjet, Inc.",
+          "conditions": [
+            "Advanced Solid Tumors Cancer",
+            "MSI-H Cancer"
+          ],
+          "interventions": [
+            "NDI-219216"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT06974110",
+          "brief_title": "Study of Orally Administered MOMA-341 in Participants With Advanced or Metastatic Solid Tumors",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "phases": [
+            "PHASE1"
+          ],
+          "start_date": "2025-07-16",
+          "enrollment": 132,
+          "sponsor": "MOMA Therapeutics",
+          "conditions": [
+            "Advanced Solid Tumor",
+            "Metastatic Solid Tumor",
+            "Endometrial Cancer",
+            "MSI-H Cancer",
+            "Colorectal Cancer",
+            "Gastric Cancer",
+            "dMMR Cancer"
+          ],
+          "interventions": [
+            "MOMA-341",
+            "Irinotecan",
+            "Immunotherapy"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT07262619",
+          "brief_title": "EIK1005-002: A Clinical Research Study Evaluating EIK1005, a Werner Helicase Inhibitor, as Monotherapy and in Combination With Pembrolizumab in Participants With Advanced Solid Tumors Including Microsatellite Instability High (MSI-H) Tumors",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "start_date": "2026-01-20",
+          "enrollment": 160,
+          "sponsor": "Eikon Therapeutics",
+          "conditions": [
+            "Advanced Solid Tumors",
+            "MSI-H or dMMR Advanced Solid Tumors",
+            "MSI-H/dMMR Gastric Cancer",
+            "MSI-H/dMMR Colorectal Cancer",
+            "MSI-H/dMMR Gastroesophageal-junction Cancer",
+            "Endometrial Cancer",
+            "Mismatch Repair Deficient or MSI-High Solid Tumors"
+          ],
+          "interventions": [
+            "EIK1005",
+            "pembrolizumab (KEYTRUDA\u00ae )"
+          ],
+          "msi_h_dmmr_targeted": true
+        },
+        {
+          "nct_id": "NCT07811193",
+          "brief_title": "A Study to Evaluate the Efficacy of VVD-133214 in Combination With Pembrolizumab Compared With Pembrolizumab Alone in Participants With Advanced Cancer of the Colon or Rectum",
+          "status": "RECRUITING",
+          "phases": [
+            "PHASE2"
+          ],
+          "start_date": "2026-09-11",
+          "enrollment": 140,
+          "sponsor": "Vividion Therapeutics, Inc.",
+          "conditions": [
+            "Colorectal Adenocarcinoma"
+          ],
+          "interventions": [
+            "VVD-133214",
+            "Pembrolizumab"
+          ],
+          "msi_h_dmmr_targeted": true
+        }
+      ]
+    },
+    "open_targets_v4": {
+      "ensembl_id": "ENSG00000165392",
+      "associated_diseases_total": 905,
+      "top_10_diseases": [
+        {
+          "id": "MONDO_0010196",
+          "name": "Werner syndrome",
+          "score": 0.8287
+        },
+        {
+          "id": "MONDO_0004992",
+          "name": "cancer",
+          "score": 0.5551
+        },
+        {
+          "id": "MONDO_0005105",
+          "name": "melanoma",
+          "score": 0.4444
+        },
+        {
+          "id": "MONDO_0015075",
+          "name": "thyroid gland carcinoma",
+          "score": 0.44
+        },
+        {
+          "id": "MONDO_0004950",
+          "name": "gastric carcinoma",
+          "score": 0.4384
+        },
+        {
+          "id": "EFO_0004337",
+          "name": "intelligence",
+          "score": 0.4135
+        },
+        {
+          "id": "MONDO_0008170",
+          "name": "ovarian cancer",
+          "score": 0.3836
+        },
+        {
+          "id": "MONDO_0005159",
+          "name": "prostate carcinoma",
+          "score": 0.3752
+        },
+        {
+          "id": "MONDO_0005138",
+          "name": "lung carcinoma",
+          "score": 0.3722
+        },
+        {
+          "id": "MONDO_0002108",
+          "name": "thyroid cancer",
+          "score": 0.372
+        }
+      ],
+      "gnomad_lof_oe": 0.8245,
+      "gnomad_loeuf": 0.9446,
+      "gnomad_pli": 2.8338458844040776e-41,
+      "gnomad_mis_oe": 0.977,
+      "tractability_positive": [
+        "SM: Structure with Ligand",
+        "SM: High-Quality Ligand",
+        "PR: UniProt Ubiquitination",
+        "PR: Database Ubiquitination",
+        "PR: Half-life Data",
+        "PR: Small Molecule Binder"
+      ],
+      "safety_liabilities_count": 0,
+      "known_drugs_count_in_ot": 0
+    },
+    "rcsb_pdb_crystals": {
+      "total_human_wrn_entries": 55,
+      "7GQU": {
+        "resolution_A": 1.54,
+        "ligand": "X1L",
+        "mechanism": "Covalent Cys727 allosteric inhibitor (VVD-133214) + ADP",
+        "cys727_SG_min_dist_A": 1.82,
+        "adp_min_dist_A": 10.425,
+        "n_contacts_le_4A": 16,
+        "d1_d2_split": [
+          7,
+          9
+        ]
+      },
+      "8PFO": {
+        "resolution_A": 1.9,
+        "ligand": "YHC",
+        "mechanism": "Non-covalent allosteric D1-D2 cleft inhibitor (HRO761)",
+        "cys727_SG_min_dist_A": 3.448,
+        "n_contacts_le_4A": 22,
+        "d1_d2_split": [
+          6,
+          16
+        ]
+      },
+      "shared_pocket_residues_le_4A": [
+        "ALA706",
+        "ARG711",
+        "CYS727",
+        "TYR849",
+        "GLU918"
+      ]
+    }
+  },
+  "pillar_4_prospective_leads": {
+    "n_leads": 8,
+    "novel_inchikey_count": 8,
+    "all_filters_clean_count": 8,
+    "ro5_zero_count": 8,
+    "in_ad_count": 8,
+    "leads": [
+      {
+        "lead_id": "NSP-WRN-01",
+        "key": "S1_F_F",
+        "series": "Pyrimidine-Sulfonamide",
+        "parent": "CHEMBL6143539 (12 nM)",
+        "rationale": "Dual fluoro-metabolic shield (OCF3->F, Et->F; Cl->F MMPA +0.28) compacting to MW 472",
+        "canonical_smiles": "O=C(CNS(=O)(=O)c1nc(-c2ccc(F)cc2)cc(C(F)(F)F)n1)Nc1ccc(F)cc1",
+        "inchikey": "LEFIGCHPXIYVPH-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(CNS(=O)(=O)c1nccc(-c2ccccc2)n1)Nc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.7049,
+        "NN_ChEMBL_ID": "CHEMBL6143539",
+        "NN_pActivity": 7.921,
+        "pred_pActivity_TierA": 6.6427,
+        "pred_SD_TierA": 0.6658,
+        "pred_pActivity_Top3": 6.6195,
+        "pred_IC50_nM": 227.66,
+        "pred_FP_RidgeCV": 6.843,
+        "pred_2D_SVR": 6.1948,
+        "pred_FP_SVR": 6.8207,
+        "MW": 472.4,
+        "cLogP": 3.358,
+        "TPSA": 101.05,
+        "HBD": 2,
+        "HBA": 5,
+        "RotB": 6,
+        "Fsp3": 0.105,
+        "QED": 0.4234,
+        "SA_Score": 2.451,
+        "CNS_MPO": 3.47,
+        "LipE_pred": 3.285,
+        "MPO_Rank_Score": 11.0405
+      },
+      {
+        "lead_id": "NSP-WRN-02",
+        "key": "S1_CN_Me",
+        "series": "Pyrimidine-Sulfonamide",
+        "parent": "CHEMBL6143539 (12 nM)",
+        "rationale": "OCF3->CN dipole (+23.8 A2 TPSA beta +0.29) & Et->Me for Arg854/Lys898 polar vector (MW 475)",
+        "canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+        "inchikey": "UEORKGXVPCQWMW-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(CNS(=O)(=O)c1nccc(-c2ccccc2)n1)Nc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.6377,
+        "NN_ChEMBL_ID": "CHEMBL6143539",
+        "NN_pActivity": 7.921,
+        "pred_pActivity_TierA": 6.6365,
+        "pred_SD_TierA": 0.6273,
+        "pred_pActivity_Top3": 6.566,
+        "pred_IC50_nM": 230.92,
+        "pred_FP_RidgeCV": 6.789,
+        "pred_2D_SVR": 6.1332,
+        "pred_FP_SVR": 6.776,
+        "MW": 475.45,
+        "cLogP": 3.26,
+        "TPSA": 124.84,
+        "HBD": 2,
+        "HBA": 6,
+        "RotB": 6,
+        "Fsp3": 0.143,
+        "QED": 0.5275,
+        "SA_Score": 2.551,
+        "CNS_MPO": 2.92,
+        "LipE_pred": 3.377,
+        "MPO_Rank_Score": 11.1675
+      },
+      {
+        "lead_id": "NSP-WRN-03",
+        "key": "S1_F_Me",
+        "series": "Pyrimidine-Sulfonamide",
+        "parent": "CHEMBL6143539 (12 nM)",
+        "rationale": "Trim OCF3->F (-66 Da, Cl->F MMPA +0.28) & Et->Me to enter strict Ro5 (MW 468, -cLogP beta)",
+        "canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(F)cc3)cc(C(F)(F)F)n2)cc1",
+        "inchikey": "RLZARWVHIYFTQK-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(CNS(=O)(=O)c1nccc(-c2ccccc2)n1)Nc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.6769,
+        "NN_ChEMBL_ID": "CHEMBL6143539",
+        "NN_pActivity": 7.921,
+        "pred_pActivity_TierA": 6.6249,
+        "pred_SD_TierA": 0.6486,
+        "pred_pActivity_Top3": 6.5866,
+        "pred_IC50_nM": 237.2,
+        "pred_FP_RidgeCV": 6.7807,
+        "pred_2D_SVR": 6.238,
+        "pred_FP_SVR": 6.741,
+        "MW": 468.43,
+        "cLogP": 3.527,
+        "TPSA": 101.05,
+        "HBD": 2,
+        "HBA": 5,
+        "RotB": 6,
+        "Fsp3": 0.15,
+        "QED": 0.4259,
+        "SA_Score": 2.435,
+        "CNS_MPO": 3.33,
+        "LipE_pred": 3.098,
+        "MPO_Rank_Score": 10.9367
+      },
+      {
+        "lead_id": "NSP-WRN-04",
+        "key": "S2_4F_Phenoxy",
+        "series": "Cys727-Pocket Pyrimidine",
+        "parent": "CHEMBL6166922 / 7GQU X1L",
+        "rationale": "4-F-phenoxy metabolic shield engaging 7GQU Met845/Tyr849 hydrophobic wall (MW 461, QED >0.65)",
+        "canonical_smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+        "inchikey": "ZZUGPARVUMFJNO-OAHLLOKOSA-N",
+        "scaffold_smiles": "O=C(NCC1CC1)c1cncnc1Oc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.8571,
+        "NN_ChEMBL_ID": "CHEMBL6166922",
+        "NN_pActivity": 6.854,
+        "pred_pActivity_TierA": 6.4879,
+        "pred_SD_TierA": 0.2644,
+        "pred_pActivity_Top3": 6.6071,
+        "pred_IC50_nM": 325.14,
+        "pred_FP_RidgeCV": 6.4675,
+        "pred_2D_SVR": 6.8182,
+        "pred_FP_SVR": 6.5355,
+        "MW": 461.44,
+        "cLogP": 3.37,
+        "TPSA": 98.25,
+        "HBD": 1,
+        "HBA": 6,
+        "RotB": 8,
+        "Fsp3": 0.421,
+        "QED": 0.6057,
+        "SA_Score": 3.195,
+        "CNS_MPO": 3.96,
+        "LipE_pred": 3.118,
+        "MPO_Rank_Score": 10.9918
+      },
+      {
+        "lead_id": "NSP-WRN-05",
+        "key": "S2_2F4F_Phenoxy",
+        "series": "Cys727-Pocket Pyrimidine",
+        "parent": "CHEMBL6166922 / 7GQU X1L",
+        "rationale": "2,4-diF-phenoxy blocks CYP oxidation & reinforces 7GQU Glu846/Met845 F-contacts (MW 479)",
+        "canonical_smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1F)C1CC1",
+        "inchikey": "IFDCHFFFASNUMX-CQSZACIVSA-N",
+        "scaffold_smiles": "O=C(NCC1CC1)c1cncnc1Oc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.7391,
+        "NN_ChEMBL_ID": "CHEMBL6166922",
+        "NN_pActivity": 6.854,
+        "pred_pActivity_TierA": 6.4495,
+        "pred_SD_TierA": 0.3119,
+        "pred_pActivity_Top3": 6.5527,
+        "pred_IC50_nM": 355.23,
+        "pred_FP_RidgeCV": 6.3893,
+        "pred_2D_SVR": 6.8788,
+        "pred_FP_SVR": 6.3899,
+        "MW": 479.43,
+        "cLogP": 3.509,
+        "TPSA": 98.25,
+        "HBD": 1,
+        "HBA": 6,
+        "RotB": 8,
+        "Fsp3": 0.421,
+        "QED": 0.5823,
+        "SA_Score": 3.296,
+        "CNS_MPO": 3.7,
+        "LipE_pred": 2.94,
+        "MPO_Rank_Score": 10.709
+      },
+      {
+        "lead_id": "NSP-WRN-06",
+        "key": "S3_HRO_CompactMorph",
+        "series": "Right-Sized HRO761 Core",
+        "parent": "8PFO YHC / CHEMBL6190298",
+        "rationale": "Truncated 8PFO triazolo-pyrimidinone retaining 4-CF3-2-Cl-anilide + morpholine D2 cap (MW 499)",
+        "canonical_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "inchikey": "CEGPXBOWYRPMMO-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(Cn1cc(N2CCOCC2)c(=O)n2ncnc12)Nc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.6061,
+        "NN_ChEMBL_ID": "CHEMBL6068555",
+        "NN_pActivity": 7.273,
+        "pred_pActivity_TierA": 6.1447,
+        "pred_SD_TierA": 0.413,
+        "pred_pActivity_Top3": 6.4595,
+        "pred_IC50_nM": 716.6,
+        "pred_FP_RidgeCV": 6.4245,
+        "pred_2D_SVR": 6.6644,
+        "pred_FP_SVR": 6.2897,
+        "MW": 498.89,
+        "cLogP": 2.909,
+        "TPSA": 93.76,
+        "HBD": 1,
+        "HBA": 6,
+        "RotB": 5,
+        "Fsp3": 0.429,
+        "QED": 0.5812,
+        "SA_Score": 2.936,
+        "CNS_MPO": 4.26,
+        "LipE_pred": 3.235,
+        "MPO_Rank_Score": 10.3851
+      },
+      {
+        "lead_id": "NSP-WRN-07",
+        "key": "S3_HRO_CompactAzetCN",
+        "series": "Right-Sized HRO761 Core",
+        "parent": "8PFO YHC / CHEMBL6164786",
+        "rationale": "Compact 8PFO core with 3-CN-azetidine + cyclopropyl + 4-CF3-anilide (Arg732/Gly827 H-bond, MW 485)",
+        "canonical_smiles": "CCc1c(N2CC(C#N)C2)c(=O)n2nc(C3CC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1",
+        "inchikey": "IPDLNBWBULNYIY-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(Cn1cc(N2CCC2)c(=O)n2nc(C3CC3)nc12)Nc1ccccc1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.53,
+        "NN_ChEMBL_ID": "CHEMBL6120646",
+        "NN_pActivity": 6.018,
+        "pred_pActivity_TierA": 6.1074,
+        "pred_SD_TierA": 0.4259,
+        "pred_pActivity_Top3": 6.4099,
+        "pred_IC50_nM": 780.89,
+        "pred_FP_RidgeCV": 6.4155,
+        "pred_2D_SVR": 6.7178,
+        "pred_FP_SVR": 6.0964,
+        "MW": 485.47,
+        "cLogP": 2.948,
+        "TPSA": 108.32,
+        "HBD": 1,
+        "HBA": 6,
+        "RotB": 6,
+        "Fsp3": 0.435,
+        "QED": 0.5753,
+        "SA_Score": 3.183,
+        "CNS_MPO": 3.85,
+        "LipE_pred": 3.159,
+        "MPO_Rank_Score": 10.1607
+      },
+      {
+        "lead_id": "NSP-WRN-08",
+        "key": "S4_Thiadiaz_Pyrim_CF3",
+        "series": "Thiadiazole-Pyridyl Urea",
+        "parent": "CHEMBL2426164 (1.1 uM)",
+        "rationale": "Pyridin-4-yl -> 2-NH2-pyrimidin-4-yl (+39 A2 TPSA, +HBD beta) + 4-CF3-3-CN-Ph (MW 406)",
+        "canonical_smiles": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+        "inchikey": "UIQOWQOBNSKMRK-UHFFFAOYSA-N",
+        "scaffold_smiles": "O=C(Nc1ccccc1)Nc1nnc(-c2ccncn2)s1",
+        "novel_vs_chembl_and_pdb": true,
+        "PAINS_Clean": true,
+        "Brenk_Clean": true,
+        "NIH_Clean": true,
+        "All_Filters_Clean": true,
+        "alerts": NaN,
+        "Ro5_Violations": 0,
+        "in_AD": true,
+        "NN_Tanimoto": 0.5075,
+        "NN_ChEMBL_ID": "CHEMBL2426169",
+        "NN_pActivity": 5.658,
+        "pred_pActivity_TierA": 6.0814,
+        "pred_SD_TierA": 0.3847,
+        "pred_pActivity_Top3": 6.1044,
+        "pred_IC50_nM": 829.13,
+        "pred_FP_RidgeCV": 6.4807,
+        "pred_2D_SVR": 5.6243,
+        "pred_FP_SVR": 6.2083,
+        "MW": 406.35,
+        "cLogP": 3.112,
+        "TPSA": 142.5,
+        "HBD": 3,
+        "HBA": 8,
+        "RotB": 3,
+        "Fsp3": 0.067,
+        "QED": 0.6063,
+        "SA_Score": 2.707,
+        "CNS_MPO": 3.22,
+        "LipE_pred": 2.97,
+        "MPO_Rank_Score": 10.2385
+      }
+    ]
+  },
+  "deliverables": {
+    "plate_xvii_wrn_dir": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\figures\\wrn_helicase_discovery_v7.png",
+    "plate_xvii_brain": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\wrn_helicase_discovery_v7.png",
+    "plate_xvii_share_pack": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\SHARE_PACK_V2\\figures\\wrn_helicase_discovery_v7.png",
+    "curated_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\data\\wrn_curated.csv",
+    "leads_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\data\\nsp_wrn_prospective_leads.csv",
+    "mmpa_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\ml\\mmpa_pairs.csv",
+    "sali_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\ml\\sali_cliffs.csv",
+    "crystals_wrn_dir": [
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\structures\\7GQU.cif",
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\structures\\8PFO.cif"
+    ],
+    "crystals_brain": [
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\7GQU.cif",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\8PFO.cif"
+    ],
+    "report_md": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\WRN_HELICASE_DISCOVERY_REPORT_V7.md",
+    "summary_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\wrn_helicase_discovery\\wrn_helicase_discovery_summary_v7.json"
+  }
+}

@@ -1,9 +1,11 @@
 import NorthStarProofs
 import NorthStarProofs.Campaign3Mod360360
+import NorthStarProofs.Campaign3Mod6126120
 import NorthStarProofs.Campaign3FranklN4
 import NorthStarProofs.Campaign4CollatzAndSchur
 import NorthStarProofs.Campaign4Mod16384
 import NorthStarProofs.Campaign4Mod65536
+import NorthStarProofs.Campaign4Mod262144
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -144,3 +146,10 @@ import NorthStarProofs.Campaign4Mod65536
 #print axioms NorthStarProofs.Campaign3.frankl_n4_high_weight_subspace_rfl
 #print axioms NorthStarProofs.Campaign4.collatz_mod65536_drop_count_verified
 #print axioms NorthStarProofs.Campaign4.collatz_mod65536_universal_drop
+
+-- Wave 13 (Sprint v7): Erdos-Straus Mod-6,126,120 (99.8744%) + Collatz Mod-262,144 (97.1409%)
+#print axioms NorthStarProofs.Mod6126120.uncoveredMod6126120List_length
+#print axioms NorthStarProofs.Mod6126120.erdos_straus_reduction_mod6126120
+#print axioms NorthStarProofs.Campaign4.collatz_mod262144_shards_pairwise_disjoint
+#print axioms NorthStarProofs.Campaign4.collatz_mod262144_drop_count_verified
+#print axioms NorthStarProofs.Campaign4.collatz_mod262144_universal_drop

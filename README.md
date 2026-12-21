@@ -1,10 +1,39 @@
-# NorthStar Math & Science Research Frontier (`v2.7.0` — Sprints v2–v9)
+# NorthStar Math & Science Research Frontier (`v2.8.0` — Sprints v2–v10)
 
-Reproducible open-science release bundle spanning **Pure Mathematics (Lean 4 `v4.37.1` `151 / 151` Audited Kernel, `114 / 114` Lake Jobs + CP-SAT + Dual-SAT DRAT)**, **Five Human Oncology & Immunotherapy Drug Discovery Axes (`KEAP1`, `STING1`, `PRMT5·MTA`, `WRN`, `KRAS G12D` — `3,600` curated bioactives, `40` novel `0/0/0` PAINS/Brenk/NIH-clean leads, `7` champions validated by full `1.0 ns` explicit TIP3P NPT MD + `37/37 ΔAtom = 0` synthesis routes + complete Wet-Lab CRO Readiness Dossier)**, **Live Primary Literature Curation (`28` papers)**, and **Cross-Disciplinary TDA / Spectral Graph Theory** — anchored by **24 unified 3600px 2× Retina vector editorial plates**, an **Interactive Observatory Studio (`v9`)**, a **Master Letter Preprint PDF (`v2.6`)**, and full SHA-256 checksums (`SHA256SUMS.txt`).
+Reproducible open-science release bundle spanning **Pure Mathematics & Cryptanalytic Math (Lean 4 `v4.37.1` `170 / 170` Audited Kernel, `90` Zero-Axiom, `122 / 122` Lake Jobs + CP-SAT + Dual-SAT DRAT + Campaign #5 Synthetic RSA & MPQS Lab, `pytest 11 / 11 PASS`)**, **Six Human Oncology & Immunotherapy Drug Discovery Axes (`KEAP1`, `STING1`, `PRMT5·MTA`, `WRN`, `KRAS G12D`, `USP1` — `4,311` curated bioactives, `48` novel `0/0/0` PAINS/Brenk/NIH-clean leads, `7` champions validated by full `1.0 ns` explicit TIP3P NPT MD + `54/54` strict `ΔAtom = 0` synthesis routes + Live PubChem Wet-Lab CRO Readiness Dossiers)**, **Live Primary Literature Curation (`28` papers)**, and **Cross-Disciplinary TDA / Spectral Graph Theory** — anchored by **28 unified 3600px 2× Retina vector editorial plates**, an **Interactive Observatory Studio (`v10`)**, a **Master Letter Preprint PDF (`v2.7`)**, and full SHA-256 checksums (`SHA256SUMS.txt`).
 
 ---
 
-## Release `v2.7.0` Highlights (Sprint v9 Expansion — `2026-12-21`)
+## Release `v2.8.0` Highlights (Sprint v10 + Campaign #5 Phase 1 — `2026-12-21`)
+
+1. **Sixth Drug Discovery Axis — Human `USP1–UAF1` BRCA/HRD Synthetic Lethality (`O94782` / `ENSG00000162607`; `figures/usp1_synthetic_lethality_v10.png` — Plate XXVI):**
+   - **Live `ChEMBL_37` Dual-Target Curation (`CHEMBL1795087` + `CHEMBL3430885`, `2,033` raw -> `N = 711` unique exact-`=` nM inhibitors across `323` scaffolds):** Exposed severe bRo5/DILI bottleneck (10/10 top public ligands violate Ro5, MW `492–606 Da`, cLogP up to `7.36`).
+   - **0%-Overlap Scaffold-Split QSAR & MMPA/SALI:** `Combined__SVR_RBF` Test $R^2 = 0.5918$ ($r = 0.7732$, $\rho = 0.7480$); Top-3 Tier-A Diverse Ensemble CV $Q^2 = 0.4451$ / Test $R^2 = 0.5696$; **`18,768` Hussain–Rea MMPs** (`Ph → 3-Pyridyl` `+0.851 LipE`, `-0.605 cLogP`; `+1,2,3-triazole` `+0.680 LipE`) & **`152` SALI cliffs** (max `15.27`).
+   - **Translational Pipeline & Cryo-EM Allosteric Pocket:** `5` deduplicated clinical trials (`808` pts, exposing **`TNG348` `NCT06065059` safety/DILI termination at `N = 7`**); Open Targets v4 `LOEUF = 0.3695`, `pLI = 1.000`; **`9DI1` (`2.70 Å` `KSQ-4279`)**, **`8A9K` (`2.85 Å` `ML323`)**, and **`9EBS` (`3.30 Å` `TNG348`)** confirm deep allosteric pocket (`Cys90 Sγ 11.6–12.7 Å`) and `TNG348`'s reactive exocyclic `purin-8-imine` liability.
+   - **8 Novel DILI-Safe `0`-Ro5 Leads (`NSP-USP1-01..08`):** `100%` InChIKey/conn14-novel, `0/0/0` clean, `MW 425.5–493.5 Da`, `LipE` up to **`5.35`**, `QED` up to **`0.603`**, zero `purin-8-imine`/`CF3CH2` liability.
+
+2. **`KRAS G12D` Convergent 4-LLS Oral Retrosynthesis & Live PubChem CRO Packet (`figures/kras_g12d_retrosynthesis_and_cro_v10.png` — Plate XXVII):**
+   - **`17 / 17 ΔAtom = 0` (including H) Convergent 4-LLS Routes (`52.0%–56.3%` est. yield):** Cuts `MRTX1133`'s `~12 LLS` & TIPS-alkyne/fluoropyrrolizidine sequence cleanly to 4 telescoped steps.
+   - **RDKit `rdCIPLabeler` Meso Catch:** Confirmed bridged C4 ring is **meso `(1R,5S)-3,6-diazabicyclo[3.1.1]heptane`** (`CID 66676870`, `66v`), rendering monobasic LipE champion **`NSP-KRAS-03`** and QED/MPO champion **`NSP-KRAS-05`** **meso achiral (`0` optical enantiomers, `0` chiral SFC!)**.
+   - **Live NCBI PubChem PUG-View Census:** **`7/8` Commodity (`27–90v`) + `1/8` Catalog (`5v`) primary blocks**, `11/11` Mod-10 CAS, `0` dead ends, zero fabricated dollar prices, plus deterministic RDKit HRMS/NMR/ICP-MS release specs.
+
+3. **Pure Mathematics Wave 16 — Classical Ramsey/vdW in Lean 4, `5.0 Billion` Erdős–Straus & `10.08M` Conway 99 (`figures/math_frontier_wave16_v10.png` — Plate XXVIII):**
+   - **9 Classical Ramsey & Van der Waerden Bounds (`lean_proofs/Campaign4RamseyAndVdwW16.lean`):** Machine-checked `R(3,3)>5`, `R(3,4)>8`, `R(3,5)>13`, `R(4,4)>17` (Paley-17, 0 ax), `R(3,6)>17`, **`R(4,5)>24` (McKay–Radziszowski `Circ(24;{1,2,4,8,9})`, 0 ax)**, multicolor **`R(3,3,3)>16` (`GF(16)` Greenwood–Gleason)**, **`W(3;3)>26`**, and **`W(2;4)>34`**.
+   - **Exact `5.0 Billion` (`5.0 × 10⁹`) Erdős–Straus Scan:** **`1,631,437 / 1,631,437`** surviving Mod-6,126,120 primes $\le 5{,}000{,}000{,}000$ verified exact (`0` failures, largest `p = 4,999,995,529`).
+   - **Conway 99 `K_{1,6}` `10.0M+` Milestone:** **`10,080,104` cumulative CDCL conflicts**, **`2,131,332,819` (`2.13B`) unit propagations**, **`0` SAT**.
+
+4. **Campaign #5 (Phase 1) — Integer Factorization & RSA Cryptanalytic Mathematics (`figures/campaign5_rsa_factorization_v10.png` — Plate XXIX; 100% Synthetic Public Test Moduli Only):**
+   - **9 Formal Lean 4 Cryptanalytic Theorems (`lean_proofs/Campaign5RsaCryptanalysis.lean`):** Sealed inside the **`170 / 170` Lean 4 `v4.37.1` Kernel Audit (`90` zero-axiom, `122/122` lake jobs, `0` warnings, `0` banned; `pytest 11/11 PASS`)** — proving Fermat difference-of-squares, Batch-GCD shared-prime, Wiener key equation, quadratic recovery, unpadded `e=3`/Hastad cube-root, Pollard `p-1`, Bellcore CRT fault, Coppersmith zero-forcing, and zero-axiom witnesses.
+   - **Exact Synthetic Factorization Lab (`scripts/campaign5_rsa_factorization_lab.py`):** **5/5 structural weak-key attacks** (`2048`-bit Wiener `1.59 ms` & Fermat `34 µs`; `256 × 1024`-bit Batch-GCD `0.440 s`; `1024`-bit Pollard `p-1` `21.92 ms`; `1023`-bit exact `gmpy2.mpq` Coppersmith LLL `140`-bit LSB exposure `0.469 s`) + **general zero-trapdoor balanced semiprimes `64 → 144`-bit (`44` digits)** demonstrating vectorized MPQS (`1-LP + GF(2)`) beating Brent-Rho (`96`-bit `0.194 s` < `80`-bit Rho `1.046 s`; `144`-bit in `2.60 s`).
+
+5. **Standalone Interactive Studio v10 & Master Preprint PDF `v2.7`:**
+   - [`NORTHSTAR_MATH_SCIENCE_STUDIO_V10.html`](NORTHSTAR_MATH_SCIENCE_STUDIO_V10.html) — 6-axis switchboard, 48-lead explorer, 28-plate Retina lightbox, and 170-theorem Lean 4 ledger.
+   - [`NorthStar_Math_Science_Sprint_V10_Preprint_20261221.pdf`](NorthStar_Math_Science_Sprint_V10_Preprint_20261221.pdf) — Complete Letter manuscript embedding all **28 verified 3600px Editorial Plates (Figures 1–28)** and 28 live-verified primary citations.
+   - *(Note: Uncompromised extended `2 × 10.0 ns` [`20.0 ns` total] explicit TIP3P NPT MD on `NSP-WRN-06` & `NSP-PRMT5-08` continues uninterrupted on GPU 1 for supplemental release `v2.8.1` / Plate XXII.)*
+
+---
+
+## Prior Release `v2.7.0` Highlights (Sprint v9 — `2026-12-21`)
 
 1. **Fifth Drug Discovery Axis — Human `KRAS G12D` / Switch-II Pocket (`P01116` / `CHEMBL2189121` / `ENSG00000133703`; `figures/kras_g12d_discovery_v9.png` — Plate XXIV):**
    - **Live `ChEMBL_37` Full Pagination (`17,042` raw -> `5,135` exact-`=` nM -> `N = 760` curated non-covalent Switch-II inhibitors across `311` scaffolds, strictly excluding `1,705` covalent `G12C` warheads; `82.6%` explicitly assayed on `G12D`):** Exposes public bRo5 trap (`84.6%` >500 Da, median `560.7 Da`, only `14.2%` 0-Ro5).

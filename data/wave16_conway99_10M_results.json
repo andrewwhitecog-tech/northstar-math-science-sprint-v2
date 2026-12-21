@@ -1,0 +1,274 @@
+{
+  "timestamp_utc": "2026-12-21T17:00:37Z",
+  "wave": 16,
+  "method": "10.0M-Conflict Milestone Deep CaDiCaL 1.9.5 Push (8 Branch A + 8 Branch B Open K_{1,6} Cubes @ 105k/cube)",
+  "conflict_budget_per_cube": 105000,
+  "truth_first_cube_audit": {
+    "branch_A_valid_cubes": 32,
+    "branch_A_algebraic_unsat": 8,
+    "branch_A_unsat_pct": 25.0,
+    "branch_B_raw_cubes": 32,
+    "branch_B_structural_mp_excluded": 8,
+    "branch_B_valid_cubes": 24,
+    "branch_B_algebraic_unsat": 6,
+    "branch_B_cdcl_new_unsat": 0,
+    "branch_B_valid_unsat_total": 6,
+    "branch_B_valid_unsat_pct": 25.0,
+    "combined_valid_cubes": 56,
+    "combined_valid_unsat": 14,
+    "combined_valid_unsat_pct": 25.0,
+    "raw_64cube_unsat_wave11_plus_12": 22,
+    "branch_A_cdcl_new_unsat": 0
+  },
+  "total_sat_found": 0,
+  "wave16_cubes_pushed": 16,
+  "wave16_new_unsat": 0,
+  "wave16_conflicts": 1680015,
+  "wave16_propagations": 522488342,
+  "cumulative_conflicts_waves11_12_14_16": 10080104,
+  "cumulative_propagations_waves12_14_16": 2131332819,
+  "wave16_wall_time_sec": 1046.329,
+  "pushed_cube_results": [
+    {
+      "branch": "A",
+      "cube_id": 0,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 62.79,
+      "conflicts": 105000,
+      "propagations": 32864643
+    },
+    {
+      "branch": "A",
+      "cube_id": 1,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 63.875,
+      "conflicts": 105000,
+      "propagations": 33126856
+    },
+    {
+      "branch": "A",
+      "cube_id": 2,
+      "assumptions": [
+        -363,
+        481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 159.634,
+      "conflicts": 105000,
+      "propagations": 32438943
+    },
+    {
+      "branch": "A",
+      "cube_id": 3,
+      "assumptions": [
+        363,
+        481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 165.063,
+      "conflicts": 105001,
+      "propagations": 32537883
+    },
+    {
+      "branch": "A",
+      "cube_id": 4,
+      "assumptions": [
+        -363,
+        -481,
+        601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 160.412,
+      "conflicts": 105002,
+      "propagations": 33897962
+    },
+    {
+      "branch": "A",
+      "cube_id": 5,
+      "assumptions": [
+        363,
+        -481,
+        601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 127.512,
+      "conflicts": 105001,
+      "propagations": 31765818
+    },
+    {
+      "branch": "A",
+      "cube_id": 8,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 250.257,
+      "conflicts": 105000,
+      "propagations": 32471961
+    },
+    {
+      "branch": "A",
+      "cube_id": 9,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 244.534,
+      "conflicts": 105002,
+      "propagations": 32945615
+    },
+    {
+      "branch": "B",
+      "cube_id": 0,
+      "assumptions": [
+        -243,
+        -481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 293.29,
+      "conflicts": 105001,
+      "propagations": 30627637
+    },
+    {
+      "branch": "B",
+      "cube_id": 1,
+      "assumptions": [
+        243,
+        -481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 292.588,
+      "conflicts": 105002,
+      "propagations": 32117635
+    },
+    {
+      "branch": "B",
+      "cube_id": 2,
+      "assumptions": [
+        -243,
+        481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 57.195,
+      "conflicts": 105001,
+      "propagations": 32449888
+    },
+    {
+      "branch": "B",
+      "cube_id": 3,
+      "assumptions": [
+        243,
+        481,
+        -601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 46.251,
+      "conflicts": 105003,
+      "propagations": 33233741
+    },
+    {
+      "branch": "B",
+      "cube_id": 4,
+      "assumptions": [
+        -243,
+        -481,
+        601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 30.094,
+      "conflicts": 105001,
+      "propagations": 33289717
+    },
+    {
+      "branch": "B",
+      "cube_id": 5,
+      "assumptions": [
+        243,
+        -481,
+        601,
+        -123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 27.637,
+      "conflicts": 105000,
+      "propagations": 33288906
+    },
+    {
+      "branch": "B",
+      "cube_id": 8,
+      "assumptions": [
+        -243,
+        -481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 40.214,
+      "conflicts": 105001,
+      "propagations": 31340848
+    },
+    {
+      "branch": "B",
+      "cube_id": 9,
+      "assumptions": [
+        243,
+        -481,
+        -601,
+        123,
+        -121
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 51.015,
+      "conflicts": 105000,
+      "propagations": 34090289
+    }
+  ],
+  "payload_sha256": "801506b603cf885ade0600efa79a4ebecbe528d6c52c286b6691463946b8f1c8"
+}

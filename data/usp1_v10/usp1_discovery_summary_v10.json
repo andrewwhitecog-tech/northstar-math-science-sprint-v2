@@ -1,0 +1,2293 @@
+{
+  "axis": "Target Axis #6 \u2014 Human USP1 (BRCA1/2-Mutant & HRD Synthetic Lethality)",
+  "sprint_version": "NorthStar Math & Science Sprint v10",
+  "generated_utc": "2026-12-21T17:46:20Z",
+  "target_identifiers": {
+    "gene_symbol": "USP1",
+    "uniprot": "O94782",
+    "ensembl_id": "ENSG00000162607",
+    "chembl_single_protein_id": "CHEMBL1795087",
+    "chembl_usp1_uaf1_complex_id": "CHEMBL3430885",
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01"
+  },
+  "open_targets_v4": {
+    "total_associated_diseases": 404,
+    "gnomad_lof_oe": 0.2492,
+    "gnomad_lof_loeuf": 0.3695,
+    "gnomad_lof_pli": 1.0,
+    "gnomad_lof_obs_exp": "18/72.2",
+    "gnomad_mis_oe": 0.8577,
+    "tractability_true_buckets": [
+      "SM:Structure with Ligand",
+      "SM:High-Quality Ligand",
+      "PR:UniProt Ubiquitination",
+      "PR:Database Ubiquitination",
+      "PR:Small Molecule Binder"
+    ],
+    "safety_liabilities_count": 0,
+    "top_oncology_indications": [
+      {
+        "id": "MONDO_0044925",
+        "name": "oral cavity carcinoma",
+        "score": 0.1534
+      },
+      {
+        "id": "MONDO_0007256",
+        "name": "hepatocellular carcinoma",
+        "score": 0.1122
+      },
+      {
+        "id": "MONDO_0005070",
+        "name": "neoplasm",
+        "score": 0.1066
+      },
+      {
+        "id": "MONDO_0019496",
+        "name": "neuroendocrine neoplasm",
+        "score": 0.1021
+      },
+      {
+        "id": "MONDO_0004992",
+        "name": "cancer",
+        "score": 0.0982
+      },
+      {
+        "id": "MONDO_0009807",
+        "name": "osteosarcoma",
+        "score": 0.0979
+      },
+      {
+        "id": "MONDO_0004967",
+        "name": "acute lymphoblastic leukemia",
+        "score": 0.0964
+      },
+      {
+        "id": "MONDO_0007254",
+        "name": "breast cancer",
+        "score": 0.0943
+      },
+      {
+        "id": "MONDO_0004989",
+        "name": "breast carcinoma",
+        "score": 0.0942
+      },
+      {
+        "id": "MONDO_0002691",
+        "name": "liver cancer",
+        "score": 0.0934
+      },
+      {
+        "id": "MONDO_0005184",
+        "name": "pancreatic ductal adenocarcinoma",
+        "score": 0.0928
+      },
+      {
+        "id": "MONDO_0004986",
+        "name": "urinary bladder carcinoma",
+        "score": 0.0826
+      }
+    ]
+  },
+  "clinical_trials_gov_v2": {
+    "confirmed_usp1_trials_count": 5,
+    "total_enrollment": 808,
+    "status_breakdown": {
+      "ACTIVE_NOT_RECRUITING": 1,
+      "RECRUITING": 1,
+      "COMPLETED": 1,
+      "TERMINATED": 2
+    },
+    "phase_breakdown": {
+      "PHASE1": 3,
+      "PHASE1/PHASE2": 2
+    },
+    "tng348_safety_termination": {
+      "nct_id": "NCT06065059",
+      "sponsor": "Tango Therapeutics, Inc.",
+      "enrollment_actual": 7,
+      "why_stopped": "Terminated due to safety",
+      "structural_root_cause_hypothesis": "PDB 9EBS (3.30 A) reveals TNG348 (A1BHF) has MW 603.5 Da, 6 fluorines, N-(2,2,2-trifluoroethyl), and an exocyclic purin-8-imine (C=NH) liability."
+    },
+    "trials": [
+      {
+        "nct_id": "NCT05932862",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": null,
+        "phases": [
+          "PHASE1"
+        ],
+        "enrollment_count": 429,
+        "enrollment_type": "ESTIMATED",
+        "lead_sponsor": "Exelixis",
+        "interventions": [
+          "XL309",
+          "Olaparib"
+        ],
+        "conditions": [
+          "Advanced Solid Tumor"
+        ],
+        "brief_title": "A Phase 1 Study of XL309 (ISM3091) Alone and in Combination in Participants With Advanced Solid Tumors",
+        "start_date": "2024-04-03",
+        "primary_completion_date": "2027-04-30"
+      },
+      {
+        "nct_id": "NCT06314373",
+        "status": "RECRUITING",
+        "why_stopped": null,
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "enrollment_count": 243,
+        "enrollment_type": "ESTIMATED",
+        "lead_sponsor": "Xizang Haisco Pharmaceutical Co., Ltd",
+        "interventions": [
+          "HSK39775 Monotherapy"
+        ],
+        "conditions": [
+          "Advanced Solid Tumors"
+        ],
+        "brief_title": "A Study for HSK39775 in Participants With Solid Tumors",
+        "start_date": "2024-03-07",
+        "primary_completion_date": "2028-02-01"
+      },
+      {
+        "nct_id": "NCT05240898",
+        "status": "COMPLETED",
+        "why_stopped": null,
+        "phases": [
+          "PHASE1"
+        ],
+        "enrollment_count": 116,
+        "enrollment_type": "ACTUAL",
+        "lead_sponsor": "Hoffmann-La Roche",
+        "interventions": [
+          "RO7623066",
+          "Olaparib",
+          "Carboplatin"
+        ],
+        "conditions": [
+          "Advanced Solid Tumors"
+        ],
+        "brief_title": "A Phase 1 Study of RO7623066 Alone and in Combination in Patients With Advanced Solid Tumors",
+        "start_date": "2021-08-26",
+        "primary_completion_date": "2025-11-26"
+      },
+      {
+        "nct_id": "NCT06331559",
+        "status": "TERMINATED",
+        "why_stopped": "Company development strategy change",
+        "phases": [
+          "PHASE1"
+        ],
+        "enrollment_count": 13,
+        "enrollment_type": "ACTUAL",
+        "lead_sponsor": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
+        "interventions": [
+          "SIM0501 Tablets",
+          "SIM0501 Tablets",
+          "SIM0501 in combination with olaparib",
+          "SIM0501 in combination with olaparib"
+        ],
+        "conditions": [
+          "Advanced Solid Tumors"
+        ],
+        "brief_title": "Study of SIM0501 Alone and in Combination in Patients With Advanced Solid Tumors",
+        "start_date": "2024-03-19",
+        "primary_completion_date": "2025-09-17"
+      },
+      {
+        "nct_id": "NCT06065059",
+        "status": "TERMINATED",
+        "why_stopped": "Terminated due to safety",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "enrollment_count": 7,
+        "enrollment_type": "ACTUAL",
+        "lead_sponsor": "Tango Therapeutics, Inc.",
+        "interventions": [
+          "TNG348",
+          "Olaparib"
+        ],
+        "conditions": [
+          "Breast Cancer",
+          "Ovarian Cancer",
+          "Pancreas Cancer",
+          "Prostate Cancer",
+          "BRCA1 Mutation",
+          "BRCA-Mutated Ovarian Carcinoma",
+          "BRCA-Associated Breast Carcinoma",
+          "HRD Positive Advanced Ovarian Cancer"
+        ],
+        "brief_title": "Study to Evaluate TNG348 Alone and With a PARP Inhibitor in Patients With BRCA 1/2 Mutant or HRD+ Solid Tumors",
+        "start_date": "2023-12-08",
+        "primary_completion_date": "2024-05-22"
+      }
+    ]
+  },
+  "chembl_37_curation": {
+    "raw_records_total": 2033,
+    "raw_records_by_source": {
+      "CHEMBL1795087_IC50": 1794,
+      "CHEMBL1795087_Ki": 0,
+      "CHEMBL1795087_Kd": 1,
+      "CHEMBL3430885_IC50": 237,
+      "CHEMBL3430885_Ki": 1,
+      "CHEMBL3430885_Kd": 0
+    },
+    "valid_exact_nm_rows_pre_dedup": 942,
+    "drop_reasons": {
+      "relation_>": 154,
+      "relation_<": 902,
+      "relation_none": 34,
+      "bad_or_small_smiles": 1
+    },
+    "unique_mols_CHEMBL1795087": 546,
+    "unique_mols_CHEMBL3430885": 170,
+    "overlap_between_targets": 5,
+    "curated_N": 711,
+    "bemis_murcko_scaffolds": 323,
+    "pActivity_min": 4.5229,
+    "pActivity_median": 6.9031,
+    "pActivity_max": 8.6383,
+    "n_potent_ge_7": 116,
+    "n_potent_ge_8": 5,
+    "top10_curated": [
+      {
+        "molecule_chembl_id": "CHEMBL6167416",
+        "pActivity": 8.6383,
+        "median_nM": 2.3,
+        "MW": 600.05,
+        "cLogP": 7.362,
+        "LipE": 1.276,
+        "QED": 0.201,
+        "SA_Score": 3.934,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "CC(C)n1cc(C(F)(F)F)nc1-c1ccc(C2COCCN2c2nc(-c3c(Cl)cnn3C(C)C)nc3ccoc23)cc1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL6169078",
+        "pActivity": 8.4202,
+        "median_nM": 3.8,
+        "MW": 605.62,
+        "cLogP": 6.607,
+        "LipE": 1.813,
+        "QED": 0.203,
+        "SA_Score": 3.978,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1nc(N2CCOC[C@H]2c2ccc(-c3nc(C(F)(F)F)cn3C(C)C)cc2)c2occc2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5558715",
+        "pActivity": 8.3872,
+        "median_nM": 4.1,
+        "MW": 492.51,
+        "cLogP": 5.378,
+        "LipE": 3.009,
+        "QED": 0.357,
+        "SA_Score": 2.863,
+        "Ro5_Violations": 1,
+        "canonical_smiles": "CC(C)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5593758",
+        "pActivity": 8.1487,
+        "median_nM": 7.1,
+        "MW": 533.51,
+        "cLogP": 4.696,
+        "LipE": 3.453,
+        "QED": 0.312,
+        "SA_Score": 3.054,
+        "Ro5_Violations": 1,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2ccc(=O)n(Cc3ccc(-n4nc(C(F)(F)F)cc4C)cc3)c2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5595820",
+        "pActivity": 8.1052,
+        "median_nM": 7.849,
+        "MW": 561.57,
+        "cLogP": 5.646,
+        "LipE": 2.459,
+        "QED": 0.253,
+        "SA_Score": 3.251,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2ccc(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C(C)C)cc3)c2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5593526",
+        "pActivity": 7.9508,
+        "median_nM": 11.2,
+        "MW": 573.58,
+        "cLogP": 5.475,
+        "LipE": 2.476,
+        "QED": 0.243,
+        "SA_Score": 3.284,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2ccc(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4CC4CC4)cc3)c2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5583831",
+        "pActivity": 7.8827,
+        "median_nM": 13.1,
+        "MW": 547.54,
+        "cLogP": 5.085,
+        "LipE": 2.798,
+        "QED": 0.28,
+        "SA_Score": 3.207,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "CCn1cc(C(F)(F)F)nc1-c1ccc(Cn2c(=O)ccc3cnc(-c4c(OC)ncnc4C4CC4)nc32)cc1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL6145929",
+        "pActivity": 7.8477,
+        "median_nM": 14.2,
+        "MW": 605.62,
+        "cLogP": 6.607,
+        "LipE": 1.241,
+        "QED": 0.203,
+        "SA_Score": 3.978,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1nc(N2CCOCC2c2ccc(-c3nc(C(F)(F)F)cn3C(C)C)cc2)c2occc2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5592698",
+        "pActivity": 7.7932,
+        "median_nM": 16.1,
+        "MW": 533.51,
+        "cLogP": 4.602,
+        "LipE": 3.191,
+        "QED": 0.314,
+        "SA_Score": 3.176,
+        "Ro5_Violations": 1,
+        "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2ccc(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1"
+      },
+      {
+        "molecule_chembl_id": "CHEMBL5594891",
+        "pActivity": 7.7258,
+        "median_nM": 18.8,
+        "MW": 549.55,
+        "cLogP": 5.987,
+        "LipE": 1.739,
+        "QED": 0.248,
+        "SA_Score": 2.939,
+        "Ro5_Violations": 2,
+        "canonical_smiles": "COc1cccc(OC)c1-c1ncc2ccc(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C(C)C)cc3)c2n1"
+      }
+    ]
+  },
+  "qsar_benchmark": {
+    "train_N": 555,
+    "test_N": 156,
+    "train_scaffolds": 255,
+    "test_scaffolds": 68,
+    "scaffold_overlap": 0,
+    "tier_a_count": 17,
+    "tier_a_models": [
+      "ExtraTrees__Combined",
+      "ExtraTrees__ECFP4",
+      "ExtraTrees__MACCS",
+      "ExtraTrees__RDKit2D",
+      "PLS__Combined",
+      "PLS__MACCS",
+      "RandomForest__Combined",
+      "RandomForest__ECFP4",
+      "RandomForest__MACCS",
+      "RandomForest__RDKit2D",
+      "RidgeCV__Combined",
+      "RidgeCV__ECFP4",
+      "RidgeCV__MACCS",
+      "SVR_RBF__Combined",
+      "SVR_RBF__ECFP4",
+      "SVR_RBF__MACCS",
+      "SVR_RBF__RDKit2D"
+    ],
+    "top3_ensemble_members": [
+      "ExtraTrees__Combined",
+      "RidgeCV__Combined",
+      "SVR_RBF__Combined"
+    ],
+    "ensemble_cv_q2": 0.4451,
+    "ensemble_cv_q2_std": 0.0084,
+    "ensemble_cv_rmse": 0.4715,
+    "ensemble_test_r2": 0.5696,
+    "ensemble_test_pearson_r": 0.7642,
+    "ensemble_test_spearman_rho": 0.7419,
+    "ensemble_test_rmse": 0.4265,
+    "best_single_model": {
+      "model_key": "ExtraTrees__Combined",
+      "model": "ExtraTrees",
+      "representation": "Combined",
+      "cv_q2_mean": 0.4271,
+      "cv_q2_std": 0.0176,
+      "cv_rmse_mean": 0.4791,
+      "fold_q2_mean": 0.3933,
+      "test_r2": 0.456,
+      "test_pearson_r": 0.6766,
+      "test_spearman_rho": 0.6315,
+      "test_rmse": 0.4795,
+      "tukey_p_vs_top": 1.0,
+      "tukey_tier": "Tier A"
+    },
+    "ridge2d_betas": [
+      {
+        "descriptor": "TPSA",
+        "beta": 0.3179
+      },
+      {
+        "descriptor": "MW",
+        "beta": -0.2349
+      },
+      {
+        "descriptor": "cLogP",
+        "beta": 0.2342
+      },
+      {
+        "descriptor": "HBD",
+        "beta": -0.2284
+      },
+      {
+        "descriptor": "Fsp3",
+        "beta": 0.1138
+      },
+      {
+        "descriptor": "AromaticRings",
+        "beta": 0.1018
+      },
+      {
+        "descriptor": "SA_Score",
+        "beta": 0.0868
+      },
+      {
+        "descriptor": "AliphaticRings",
+        "beta": -0.0646
+      },
+      {
+        "descriptor": "RotB",
+        "beta": 0.0575
+      },
+      {
+        "descriptor": "Rings",
+        "beta": 0.0432
+      },
+      {
+        "descriptor": "QED",
+        "beta": 0.029
+      },
+      {
+        "descriptor": "HBA",
+        "beta": -0.0074
+      },
+      {
+        "descriptor": "HeavyAtoms",
+        "beta": 0.0061
+      }
+    ],
+    "ensemble_selection_rule": "Top CV Q2 model from each distinct Tukey Tier-A algorithm family (Tree + Linear + Kernel)"
+  },
+  "mmpa_and_sali": {
+    "total_mmpa_pairs": 18768,
+    "recurring_mmpa_transforms_n_ge_3": 159,
+    "top_potency_transforms": [
+      {
+        "transform": "CC(C)c1ncccc1[*:1] >> CC(C)c1c(F)cccc1[*:1]",
+        "r_from": "CC(C)c1ncccc1[*:1]",
+        "r_to": "CC(C)c1c(F)cccc1[*:1]",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.9445,
+        "std_delta_pAct": 0.0,
+        "z_score": 944500.0,
+        "mean_delta_cLogP": 0.744,
+        "mean_delta_LipE": 0.2,
+        "mean_delta_MW": 17.0
+      },
+      {
+        "transform": "FC(F)(F)COc1ncccc1[*:1] >> CC(C)c1c(F)cccc1[*:1]",
+        "r_from": "FC(F)(F)COc1ncccc1[*:1]",
+        "r_to": "CC(C)c1c(F)cccc1[*:1]",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.9445,
+        "std_delta_pAct": 0.0,
+        "z_score": 944500.0,
+        "mean_delta_cLogP": 0.926,
+        "mean_delta_LipE": 0.018,
+        "mean_delta_MW": -38.94
+      },
+      {
+        "transform": "CC(=O)N1CCC(c2ccn([*:1])n2)CC1 >> Cc1cc(C(F)(F)F)n([*:1])n1",
+        "r_from": "CC(=O)N1CCC(c2ccn([*:1])n2)CC1",
+        "r_to": "Cc1cc(C(F)(F)F)n([*:1])n1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.9445,
+        "std_delta_pAct": 0.0,
+        "z_score": 944500.0,
+        "mean_delta_cLogP": 0.601,
+        "mean_delta_LipE": 0.343,
+        "mean_delta_MW": -43.14
+      },
+      {
+        "transform": "CN(C)[*:1] >> CO[*:1]",
+        "r_from": "CN(C)[*:1]",
+        "r_to": "CO[*:1]",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.8168,
+        "std_delta_pAct": 0.2554,
+        "z_score": 3.198,
+        "mean_delta_cLogP": 0.049,
+        "mean_delta_LipE": 0.767,
+        "mean_delta_MW": -13.04
+      },
+      {
+        "transform": "N#Cc1ccc(C[*:1])cc1 >> c1ccc(C[*:1])cc1",
+        "r_from": "N#Cc1ccc(C[*:1])cc1",
+        "r_to": "c1ccc(C[*:1])cc1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.5762,
+        "std_delta_pAct": 0.4278,
+        "z_score": 1.347,
+        "mean_delta_cLogP": 0.128,
+        "mean_delta_LipE": 0.448,
+        "mean_delta_MW": -25.01
+      },
+      {
+        "transform": "N#Cc1ccc([*:1])cc1 >> c1ccc([*:1])cc1",
+        "r_from": "N#Cc1ccc([*:1])cc1",
+        "r_to": "c1ccc([*:1])cc1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.5762,
+        "std_delta_pAct": 0.4278,
+        "z_score": 1.347,
+        "mean_delta_cLogP": 0.128,
+        "mean_delta_LipE": 0.448,
+        "mean_delta_MW": -25.01
+      },
+      {
+        "transform": "COC[*:1] >> C1CC1[*:1]",
+        "r_from": "COC[*:1]",
+        "r_to": "C1CC1[*:1]",
+        "n_pairs": 5,
+        "mean_delta_pAct": 0.5667,
+        "std_delta_pAct": 0.5173,
+        "z_score": 1.095,
+        "mean_delta_cLogP": 0.751,
+        "mean_delta_LipE": -0.184,
+        "mean_delta_MW": -3.99
+      },
+      {
+        "transform": "Cn1cc(C(F)(F)F)nc1[*:1] >> CC(C)n1cc(C(F)(F)F)nc1[*:1]",
+        "r_from": "Cn1cc(C(F)(F)F)nc1[*:1]",
+        "r_to": "CC(C)n1cc(C(F)(F)F)nc1[*:1]",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.5071,
+        "std_delta_pAct": 0.2471,
+        "z_score": 2.053,
+        "mean_delta_cLogP": 1.044,
+        "mean_delta_LipE": -0.537,
+        "mean_delta_MW": 28.06
+      }
+    ],
+    "top_lipe_mitigating_transforms": [
+      {
+        "transform": "Clc1ccc([*:1])cc1Cl >> c1ccc([*:1])cc1",
+        "r_from": "Clc1ccc([*:1])cc1Cl",
+        "r_to": "c1ccc([*:1])cc1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.1575,
+        "std_delta_pAct": 0.5082,
+        "z_score": 0.31,
+        "mean_delta_cLogP": -1.307,
+        "mean_delta_LipE": 1.464,
+        "mean_delta_MW": -68.89
+      },
+      {
+        "transform": "c1ccc(-c2ccc([*:1])cc2)cc1 >> c1cncc(-c2ccc([*:1])cc2)c1",
+        "r_from": "c1ccc(-c2ccc([*:1])cc2)cc1",
+        "r_to": "c1cncc(-c2ccc([*:1])cc2)c1",
+        "n_pairs": 14,
+        "mean_delta_pAct": 0.2459,
+        "std_delta_pAct": 0.414,
+        "z_score": 0.594,
+        "mean_delta_cLogP": -0.605,
+        "mean_delta_LipE": 0.851,
+        "mean_delta_MW": 0.99
+      },
+      {
+        "transform": "c1ccc(-c2ccc(C[*:1])cc2)cc1 >> c1cncc(-c2ccc(C[*:1])cc2)c1",
+        "r_from": "c1ccc(-c2ccc(C[*:1])cc2)cc1",
+        "r_to": "c1cncc(-c2ccc(C[*:1])cc2)c1",
+        "n_pairs": 14,
+        "mean_delta_pAct": 0.2459,
+        "std_delta_pAct": 0.414,
+        "z_score": 0.594,
+        "mean_delta_cLogP": -0.605,
+        "mean_delta_LipE": 0.851,
+        "mean_delta_MW": 0.99
+      },
+      {
+        "transform": "c1ccc([*:1])cc1 >> c1cncc([*:1])c1",
+        "r_from": "c1ccc([*:1])cc1",
+        "r_to": "c1cncc([*:1])c1",
+        "n_pairs": 16,
+        "mean_delta_pAct": 0.1989,
+        "std_delta_pAct": 0.409,
+        "z_score": 0.486,
+        "mean_delta_cLogP": -0.605,
+        "mean_delta_LipE": 0.804,
+        "mean_delta_MW": 0.99
+      },
+      {
+        "transform": "Clc1ccc([*:1])cc1Cl >> Clc1ccc([*:1])cc1",
+        "r_from": "Clc1ccc([*:1])cc1Cl",
+        "r_to": "Clc1ccc([*:1])cc1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.1225,
+        "std_delta_pAct": 0.3897,
+        "z_score": 0.314,
+        "mean_delta_cLogP": -0.654,
+        "mean_delta_LipE": 0.776,
+        "mean_delta_MW": -34.44
+      },
+      {
+        "transform": "c1nn([*:1])c2c1CNC2 >> c1cn([*:1])nn1",
+        "r_from": "c1nn([*:1])c2c1CNC2",
+        "r_to": "c1cn([*:1])nn1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.4723,
+        "std_delta_pAct": 0.5453,
+        "z_score": 0.866,
+        "mean_delta_cLogP": -0.208,
+        "mean_delta_LipE": 0.68,
+        "mean_delta_MW": -40.06
+      },
+      {
+        "transform": "c1cc([*:1])ccc1-n1ncc2c1CNC2 >> c1cn(-c2ccc([*:1])cc2)nn1",
+        "r_from": "c1cc([*:1])ccc1-n1ncc2c1CNC2",
+        "r_to": "c1cn(-c2ccc([*:1])cc2)nn1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.4723,
+        "std_delta_pAct": 0.5453,
+        "z_score": 0.866,
+        "mean_delta_cLogP": -0.208,
+        "mean_delta_LipE": 0.68,
+        "mean_delta_MW": -40.06
+      },
+      {
+        "transform": "F[*:1] >> C1CN([*:1])CCO1",
+        "r_from": "F[*:1]",
+        "r_to": "C1CN([*:1])CCO1",
+        "n_pairs": 4,
+        "mean_delta_pAct": 0.2257,
+        "std_delta_pAct": 0.83,
+        "z_score": 0.272,
+        "mean_delta_cLogP": -0.302,
+        "mean_delta_LipE": 0.528,
+        "mean_delta_MW": 67.11
+      }
+    ],
+    "sali_cliffs_count": 152,
+    "sali_max": 15.27,
+    "top_sali_cliffs": [
+      {
+        "high_chembl_id": "CHEMBL3181856",
+        "low_chembl_id": "CHEMBL3188198",
+        "high_pAct": 7.208,
+        "low_pAct": 4.663,
+        "delta_pAct": 2.544,
+        "tanimoto": 0.8333,
+        "SALI": 15.27,
+        "delta_cLogP": 0.78,
+        "delta_LipE": 1.764,
+        "high_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(c2cccnc2)CC1",
+        "low_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CN(c2cccnc2)C1"
+      },
+      {
+        "high_chembl_id": "CHEMBL3184137",
+        "low_chembl_id": "CHEMBL3188198",
+        "high_pAct": 6.208,
+        "low_pAct": 4.663,
+        "delta_pAct": 1.544,
+        "tanimoto": 0.8814,
+        "SALI": 13.02,
+        "delta_cLogP": 0.39,
+        "delta_LipE": 1.154,
+        "high_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(c2cccnc2)C1",
+        "low_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CN(c2cccnc2)C1"
+      },
+      {
+        "high_chembl_id": "CHEMBL5558715",
+        "low_chembl_id": "CHEMBL5931421",
+        "high_pAct": 8.387,
+        "low_pAct": 6.903,
+        "delta_pAct": 1.484,
+        "tanimoto": 0.8824,
+        "SALI": 12.61,
+        "delta_cLogP": 1.07,
+        "delta_LipE": 0.414,
+        "high_smiles": "CC(C)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1",
+        "low_smiles": "CC(O)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1"
+      },
+      {
+        "high_chembl_id": "CHEMBL3181856",
+        "low_chembl_id": "CHEMBL3184137",
+        "high_pAct": 7.208,
+        "low_pAct": 6.208,
+        "delta_pAct": 1.0,
+        "tanimoto": 0.9153,
+        "SALI": 11.8,
+        "delta_cLogP": 0.39,
+        "delta_LipE": 0.61,
+        "high_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(c2cccnc2)CC1",
+        "low_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(c2cccnc2)C1"
+      },
+      {
+        "high_chembl_id": "CHEMBL3185589",
+        "low_chembl_id": "CHEMBL3187140",
+        "high_pAct": 7.185,
+        "low_pAct": 5.699,
+        "delta_pAct": 1.486,
+        "tanimoto": 0.8545,
+        "SALI": 10.21,
+        "delta_cLogP": 1.071,
+        "delta_LipE": 0.415,
+        "high_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCc1ccc(-c2cccnc2)cc1",
+        "low_smiles": "Cc1cnc(-c2ccccc2C(C)O)nc1NCc1ccc(-c2cccnc2)cc1"
+      },
+      {
+        "high_chembl_id": "CHEMBL5558715",
+        "low_chembl_id": "CHEMBL5908890",
+        "high_pAct": 8.387,
+        "low_pAct": 5.959,
+        "delta_pAct": 2.429,
+        "tanimoto": 0.7606,
+        "SALI": 10.14,
+        "delta_cLogP": 1.59,
+        "delta_LipE": 0.838,
+        "high_smiles": "CC(C)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1",
+        "low_smiles": "Cn1cc(C(F)(F)F)nc1-c1ccc(Cn2c(=O)[nH]c3cnc(-c4cccnc4F)nc32)cc1"
+      },
+      {
+        "high_chembl_id": "CHEMBL3181856",
+        "low_chembl_id": "CHEMBL3188112",
+        "high_pAct": 7.208,
+        "low_pAct": 4.523,
+        "delta_pAct": 2.685,
+        "tanimoto": 0.7333,
+        "SALI": 10.07,
+        "delta_cLogP": 0.97,
+        "delta_LipE": 1.715,
+        "high_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(c2cccnc2)CC1",
+        "low_smiles": "Cc1cnc(-c2ccccc2C(C)C)nc1NCC1CCN(C)CC1"
+      },
+      {
+        "high_chembl_id": "CHEMBL5558715",
+        "low_chembl_id": "CHEMBL5973640",
+        "high_pAct": 8.387,
+        "low_pAct": 5.959,
+        "delta_pAct": 2.429,
+        "tanimoto": 0.7534,
+        "SALI": 9.85,
+        "delta_cLogP": 1.386,
+        "delta_LipE": 1.042,
+        "high_smiles": "CC(C)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)cc3)c2n1",
+        "low_smiles": "Cn1cc(C(F)(F)F)nc1-c1ccc(Cn2c(=O)[nH]c3cnc(-c4ccccc4[S+](C)[O-])nc32)cc1"
+      }
+    ]
+  },
+  "pdb_structural_audit": {
+    "total_o94782_structures": 15,
+    "top_downloaded_cifs": [
+      "9DI1.cif",
+      "8A9K.cif",
+      "7ZH4.cif",
+      "9EBS.cif",
+      "9N9Y.cif"
+    ],
+    "brain_copied_cifs": [
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\9DI1.cif",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\8A9K.cif"
+    ],
+    "allosteric_pocket_audit": {
+      "9DI1": {
+        "pdb_id": "9DI1",
+        "ligand_comp_id": "A1IB8",
+        "n_ligand_heavy_atoms": 39,
+        "usp1_chain": "B",
+        "key_distances": {
+          "CYS90": {
+            "residue": "CYS90",
+            "min_heavy_A": 8.57,
+            "min_pair": "O..C32",
+            "min_polar_A": 8.91,
+            "polar_pair": "O..O31",
+            "cys90_SG_min_A": 11.61
+          },
+          "VAL156": {
+            "residue": "VAL156",
+            "min_heavy_A": 3.28,
+            "min_pair": "CG1..C34",
+            "min_polar_A": 6.29,
+            "polar_pair": "O..N18"
+          },
+          "GLU157": {
+            "residue": "GLU157",
+            "min_heavy_A": 6.84,
+            "min_pair": "N..C34",
+            "min_polar_A": 7.74,
+            "polar_pair": "N..N18"
+          },
+          "LEU159": {
+            "residue": "LEU159",
+            "min_heavy_A": 3.29,
+            "min_pair": "CD2..C15",
+            "min_polar_A": 6.87,
+            "polar_pair": "O..N16"
+          },
+          "GLN160": {
+            "residue": "GLN160",
+            "min_heavy_A": 3.44,
+            "min_pair": "NE2..C10",
+            "min_polar_A": 3.57,
+            "polar_pair": "NE2..N7"
+          },
+          "PHE163": {
+            "residue": "PHE163",
+            "min_heavy_A": 3.11,
+            "min_pair": "CE2..C1",
+            "min_polar_A": 8.53,
+            "polar_pair": "N..N4"
+          },
+          "LEU164": {
+            "residue": "LEU164",
+            "min_heavy_A": 5.54,
+            "min_pair": "CD1..C1",
+            "min_polar_A": 7.92,
+            "polar_pair": "N..N4"
+          },
+          "ASP199": {
+            "residue": "ASP199",
+            "min_heavy_A": 14.73,
+            "min_pair": "O..C32",
+            "min_polar_A": 15.0,
+            "polar_pair": "O..N29"
+          },
+          "VAL203": {
+            "residue": "VAL203",
+            "min_heavy_A": 10.95,
+            "min_pair": "CG1..C32",
+            "min_polar_A": 12.89,
+            "polar_pair": "O..N29"
+          },
+          "280": null,
+          "358": null,
+          "634": null,
+          "ASP751": {
+            "residue": "ASP751",
+            "min_heavy_A": 5.15,
+            "min_pair": "O..C21",
+            "min_polar_A": 5.83,
+            "polar_pair": "O..N20"
+          },
+          "GLU754": {
+            "residue": "GLU754",
+            "min_heavy_A": 4.93,
+            "min_pair": "C..C23",
+            "min_polar_A": 5.89,
+            "polar_pair": "N..N24"
+          }
+        },
+        "pocket_residues_le_4p2A": [
+          {
+            "residue": "GLN97",
+            "resnum": 97,
+            "min_A": 3.02,
+            "pair": "OE1..N20"
+          },
+          {
+            "residue": "PHE163",
+            "resnum": 163,
+            "min_A": 3.11,
+            "pair": "CE2..C1"
+          },
+          {
+            "residue": "VAL600",
+            "resnum": 600,
+            "min_A": 3.14,
+            "pair": "CG2..F37"
+          },
+          {
+            "residue": "VAL757",
+            "resnum": 757,
+            "min_A": 3.22,
+            "pair": "CG2..C3"
+          },
+          {
+            "residue": "VAL156",
+            "resnum": 156,
+            "min_A": 3.28,
+            "pair": "CG1..C34"
+          },
+          {
+            "residue": "LEU159",
+            "resnum": 159,
+            "min_A": 3.29,
+            "pair": "CD2..C15"
+          },
+          {
+            "residue": "LEU740",
+            "resnum": 740,
+            "min_A": 3.34,
+            "pair": "CD1..F39"
+          },
+          {
+            "residue": "LEU96",
+            "resnum": 96,
+            "min_A": 3.4,
+            "pair": "C..C28"
+          },
+          {
+            "residue": "PHE101",
+            "resnum": 101,
+            "min_A": 3.44,
+            "pair": "CE2..C35"
+          },
+          {
+            "residue": "GLN160",
+            "resnum": 160,
+            "min_A": 3.44,
+            "pair": "NE2..C10"
+          },
+          {
+            "residue": "PHE750",
+            "resnum": 750,
+            "min_A": 3.45,
+            "pair": "CZ..C35"
+          },
+          {
+            "residue": "SER753",
+            "resnum": 753,
+            "min_A": 3.45,
+            "pair": "O..C23"
+          },
+          {
+            "residue": "TYR100",
+            "resnum": 100,
+            "min_A": 3.48,
+            "pair": "CD2..C34"
+          },
+          {
+            "residue": "ASN93",
+            "resnum": 93,
+            "min_A": 3.49,
+            "pair": "OD1..C32"
+          },
+          {
+            "residue": "VAL755",
+            "resnum": 755,
+            "min_A": 3.49,
+            "pair": "CG2..N24"
+          },
+          {
+            "residue": "TYR743",
+            "resnum": 743,
+            "min_A": 3.52,
+            "pair": "CD1..F38"
+          },
+          {
+            "residue": "LEU748",
+            "resnum": 748,
+            "min_A": 3.58,
+            "pair": "CD2..F37"
+          },
+          {
+            "residue": "PRO178",
+            "resnum": 178,
+            "min_A": 3.61,
+            "pair": "CG..C32"
+          },
+          {
+            "residue": "LEU152",
+            "resnum": 152,
+            "min_A": 3.74,
+            "pair": "CD2..C28"
+          }
+        ],
+        "other_chain_contacts_le_5A": []
+      },
+      "8A9K": {
+        "pdb_id": "8A9K",
+        "ligand_comp_id": "JDA",
+        "n_ligand_heavy_atoms": 29,
+        "usp1_chain": "D",
+        "key_distances": {
+          "SER90": {
+            "residue": "SER90",
+            "min_heavy_A": 7.82,
+            "min_pair": "O..C22",
+            "min_polar_A": 9.19,
+            "polar_pair": "O..N"
+          },
+          "VAL156": {
+            "residue": "VAL156",
+            "min_heavy_A": 3.74,
+            "min_pair": "CG2..C18",
+            "min_polar_A": 6.42,
+            "polar_pair": "O..N1"
+          },
+          "GLU157": {
+            "residue": "GLU157",
+            "min_heavy_A": 6.98,
+            "min_pair": "N..C7",
+            "min_polar_A": 8.04,
+            "polar_pair": "N..N1"
+          },
+          "LEU159": {
+            "residue": "LEU159",
+            "min_heavy_A": 3.97,
+            "min_pair": "CB..C5",
+            "min_polar_A": 6.09,
+            "polar_pair": "O..N2"
+          },
+          "GLN160": {
+            "residue": "GLN160",
+            "min_heavy_A": 3.09,
+            "min_pair": "NE2..N5",
+            "min_polar_A": 3.09,
+            "polar_pair": "NE2..N5"
+          },
+          "PHE163": {
+            "residue": "PHE163",
+            "min_heavy_A": 3.36,
+            "min_pair": "CE2..C12",
+            "min_polar_A": 7.23,
+            "polar_pair": "O..N3"
+          },
+          "LEU164": {
+            "residue": "LEU164",
+            "min_heavy_A": 4.4,
+            "min_pair": "CD2..N4",
+            "min_polar_A": 6.55,
+            "polar_pair": "N..N3"
+          },
+          "ASP199": {
+            "residue": "ASP199",
+            "min_heavy_A": 13.92,
+            "min_pair": "O..C22",
+            "min_polar_A": 16.36,
+            "polar_pair": "O..N"
+          },
+          "VAL203": {
+            "residue": "VAL203",
+            "min_heavy_A": 10.76,
+            "min_pair": "CG1..C22",
+            "min_polar_A": 16.18,
+            "polar_pair": "O..N"
+          },
+          "280": null,
+          "358": null,
+          "634": null,
+          "ASP751": {
+            "residue": "ASP751",
+            "min_heavy_A": 6.26,
+            "min_pair": "O..C",
+            "min_polar_A": 6.91,
+            "polar_pair": "N..N"
+          },
+          "GLU754": {
+            "residue": "GLU754",
+            "min_heavy_A": 4.38,
+            "min_pair": "N..C",
+            "min_polar_A": 6.8,
+            "polar_pair": "O..N"
+          }
+        },
+        "pocket_residues_le_4p2A": [
+          {
+            "residue": "GLN160",
+            "resnum": 160,
+            "min_A": 3.09,
+            "pair": "NE2..N5"
+          },
+          {
+            "residue": "GLN97",
+            "resnum": 97,
+            "min_A": 3.1,
+            "pair": "NE2..N"
+          },
+          {
+            "residue": "PHE163",
+            "resnum": 163,
+            "min_A": 3.36,
+            "pair": "CE2..C12"
+          },
+          {
+            "residue": "LEU96",
+            "resnum": 96,
+            "min_A": 3.38,
+            "pair": "O..C17"
+          },
+          {
+            "residue": "PHE750",
+            "resnum": 750,
+            "min_A": 3.44,
+            "pair": "CE1..N1"
+          },
+          {
+            "residue": "LEU748",
+            "resnum": 748,
+            "min_A": 3.5,
+            "pair": "CD1..C12"
+          },
+          {
+            "residue": "SER753",
+            "resnum": 753,
+            "min_A": 3.52,
+            "pair": "O..C"
+          },
+          {
+            "residue": "VAL755",
+            "resnum": 755,
+            "min_A": 3.6,
+            "pair": "CG2..C"
+          },
+          {
+            "residue": "TYR100",
+            "resnum": 100,
+            "min_A": 3.74,
+            "pair": "CB..C16"
+          },
+          {
+            "residue": "VAL156",
+            "resnum": 156,
+            "min_A": 3.74,
+            "pair": "CG2..C18"
+          },
+          {
+            "residue": "ASN93",
+            "resnum": 93,
+            "min_A": 3.91,
+            "pair": "OD1..C22"
+          },
+          {
+            "residue": "ASP752",
+            "resnum": 752,
+            "min_A": 3.92,
+            "pair": "O..C2"
+          },
+          {
+            "residue": "LEU159",
+            "resnum": 159,
+            "min_A": 3.97,
+            "pair": "CB..C5"
+          }
+        ],
+        "other_chain_contacts_le_5A": []
+      },
+      "7ZH4": {
+        "pdb_id": "7ZH4",
+        "ligand_comp_id": "JDA",
+        "n_ligand_heavy_atoms": 29,
+        "usp1_chain": "D",
+        "key_distances": {
+          "SER90": {
+            "residue": "SER90",
+            "min_heavy_A": 7.53,
+            "min_pair": "O..C22",
+            "min_polar_A": 9.06,
+            "polar_pair": "O..N"
+          },
+          "VAL156": {
+            "residue": "VAL156",
+            "min_heavy_A": 3.6,
+            "min_pair": "CG1..C16",
+            "min_polar_A": 6.25,
+            "polar_pair": "O..N1"
+          },
+          "GLU157": {
+            "residue": "GLU157",
+            "min_heavy_A": 6.85,
+            "min_pair": "N..C7",
+            "min_polar_A": 7.93,
+            "polar_pair": "N..N1"
+          },
+          "LEU159": {
+            "residue": "LEU159",
+            "min_heavy_A": 3.73,
+            "min_pair": "CB..C5",
+            "min_polar_A": 5.94,
+            "polar_pair": "O..N2"
+          },
+          "GLN160": {
+            "residue": "GLN160",
+            "min_heavy_A": 3.06,
+            "min_pair": "NE2..N5",
+            "min_polar_A": 3.06,
+            "polar_pair": "NE2..N5"
+          },
+          "PHE163": {
+            "residue": "PHE163",
+            "min_heavy_A": 3.49,
+            "min_pair": "CG..C10",
+            "min_polar_A": 7.07,
+            "polar_pair": "N..N3"
+          },
+          "LEU164": {
+            "residue": "LEU164",
+            "min_heavy_A": 4.28,
+            "min_pair": "CD2..C13",
+            "min_polar_A": 6.48,
+            "polar_pair": "N..N3"
+          },
+          "ASP199": {
+            "residue": "ASP199",
+            "min_heavy_A": 13.74,
+            "min_pair": "O..C22",
+            "min_polar_A": 16.41,
+            "polar_pair": "O..N"
+          },
+          "VAL203": {
+            "residue": "VAL203",
+            "min_heavy_A": 10.55,
+            "min_pair": "CG1..C22",
+            "min_polar_A": 16.05,
+            "polar_pair": "O..N"
+          },
+          "280": null,
+          "358": null,
+          "634": null,
+          "ASP751": {
+            "residue": "ASP751",
+            "min_heavy_A": 6.3,
+            "min_pair": "O..C",
+            "min_polar_A": 7.1,
+            "polar_pair": "N..N"
+          },
+          "GLU754": {
+            "residue": "GLU754",
+            "min_heavy_A": 4.44,
+            "min_pair": "N..C",
+            "min_polar_A": 7.14,
+            "polar_pair": "N..N2"
+          }
+        },
+        "pocket_residues_le_4p2A": [
+          {
+            "residue": "GLN97",
+            "resnum": 97,
+            "min_A": 2.8,
+            "pair": "NE2..N"
+          },
+          {
+            "residue": "GLN160",
+            "resnum": 160,
+            "min_A": 3.06,
+            "pair": "NE2..N5"
+          },
+          {
+            "residue": "SER753",
+            "resnum": 753,
+            "min_A": 3.2,
+            "pair": "O..C"
+          },
+          {
+            "residue": "LEU96",
+            "resnum": 96,
+            "min_A": 3.39,
+            "pair": "O..C17"
+          },
+          {
+            "residue": "LEU748",
+            "resnum": 748,
+            "min_A": 3.43,
+            "pair": "CD1..N3"
+          },
+          {
+            "residue": "PHE163",
+            "resnum": 163,
+            "min_A": 3.49,
+            "pair": "CG..C10"
+          },
+          {
+            "residue": "VAL755",
+            "resnum": 755,
+            "min_A": 3.55,
+            "pair": "CG2..C"
+          },
+          {
+            "residue": "VAL156",
+            "resnum": 156,
+            "min_A": 3.6,
+            "pair": "CG1..C16"
+          },
+          {
+            "residue": "TYR100",
+            "resnum": 100,
+            "min_A": 3.68,
+            "pair": "CB..C16"
+          },
+          {
+            "residue": "PHE750",
+            "resnum": 750,
+            "min_A": 3.7,
+            "pair": "CD1..C2"
+          },
+          {
+            "residue": "ASN93",
+            "resnum": 93,
+            "min_A": 3.73,
+            "pair": "OD1..C22"
+          },
+          {
+            "residue": "LEU159",
+            "resnum": 159,
+            "min_A": 3.73,
+            "pair": "CB..C5"
+          },
+          {
+            "residue": "ASP752",
+            "resnum": 752,
+            "min_A": 3.8,
+            "pair": "O..C2"
+          },
+          {
+            "residue": "LEU152",
+            "resnum": 152,
+            "min_A": 4.08,
+            "pair": "CD2..C18"
+          },
+          {
+            "residue": "TYR743",
+            "resnum": 743,
+            "min_A": 4.18,
+            "pair": "CD2..C13"
+          }
+        ],
+        "other_chain_contacts_le_5A": []
+      },
+      "9EBS": {
+        "pdb_id": "9EBS",
+        "ligand_comp_id": "A1BHF",
+        "n_ligand_heavy_atoms": 43,
+        "usp1_chain": "E",
+        "key_distances": {
+          "CYS90": {
+            "residue": "CYS90",
+            "min_heavy_A": 9.91,
+            "min_pair": "N..C01",
+            "min_polar_A": 10.21,
+            "polar_pair": "O..N13",
+            "cys90_SG_min_A": 12.73
+          },
+          "VAL156": {
+            "residue": "VAL156",
+            "min_heavy_A": 4.02,
+            "min_pair": "CG1..C09",
+            "min_polar_A": 6.36,
+            "polar_pair": "O..N43"
+          },
+          "GLU157": {
+            "residue": "GLU157",
+            "min_heavy_A": 7.2,
+            "min_pair": "N..C09",
+            "min_polar_A": 7.8,
+            "polar_pair": "N..N43"
+          },
+          "LEU159": {
+            "residue": "LEU159",
+            "min_heavy_A": 3.68,
+            "min_pair": "CD1..C25",
+            "min_polar_A": 7.02,
+            "polar_pair": "O..N23"
+          },
+          "GLN160": {
+            "residue": "GLN160",
+            "min_heavy_A": 3.72,
+            "min_pair": "NE2..N33",
+            "min_polar_A": 3.72,
+            "polar_pair": "NE2..N33"
+          },
+          "PHE163": {
+            "residue": "PHE163",
+            "min_heavy_A": 3.45,
+            "min_pair": "CE2..C35",
+            "min_polar_A": 7.22,
+            "polar_pair": "O..N36"
+          },
+          "LEU164": {
+            "residue": "LEU164",
+            "min_heavy_A": 3.83,
+            "min_pair": "CD1..F40",
+            "min_polar_A": 6.97,
+            "polar_pair": "N..N33"
+          },
+          "ASP199": {
+            "residue": "ASP199",
+            "min_heavy_A": 15.0,
+            "min_pair": "O..C01",
+            "min_polar_A": 15.13,
+            "polar_pair": "O..N04"
+          },
+          "VAL203": {
+            "residue": "VAL203",
+            "min_heavy_A": 12.14,
+            "min_pair": "CG2..N04",
+            "min_polar_A": 13.38,
+            "polar_pair": "O..N04"
+          },
+          "280": null,
+          "358": null,
+          "634": null,
+          "ASP751": {
+            "residue": "ASP751",
+            "min_heavy_A": 6.08,
+            "min_pair": "O..C17",
+            "min_polar_A": 6.26,
+            "polar_pair": "O..F20"
+          },
+          "GLU754": {
+            "residue": "GLU754",
+            "min_heavy_A": 4.39,
+            "min_pair": "N..C17",
+            "min_polar_A": 4.55,
+            "polar_pair": "N..F20"
+          }
+        },
+        "pocket_residues_le_4p2A": [
+          {
+            "residue": "ASN85",
+            "resnum": 85,
+            "min_A": 3.1,
+            "pair": "ND2..F20"
+          },
+          {
+            "residue": "SER753",
+            "resnum": 753,
+            "min_A": 3.17,
+            "pair": "CA..F20"
+          },
+          {
+            "residue": "VAL600",
+            "resnum": 600,
+            "min_A": 3.23,
+            "pair": "CG1..F39"
+          },
+          {
+            "residue": "ASN93",
+            "resnum": 93,
+            "min_A": 3.27,
+            "pair": "OD1..C01"
+          },
+          {
+            "residue": "PHE163",
+            "resnum": 163,
+            "min_A": 3.45,
+            "pair": "CE2..C35"
+          },
+          {
+            "residue": "TYR743",
+            "resnum": 743,
+            "min_A": 3.5,
+            "pair": "CB..F41"
+          },
+          {
+            "residue": "GLN97",
+            "resnum": 97,
+            "min_A": 3.57,
+            "pair": "CG..C07"
+          },
+          {
+            "residue": "LEU159",
+            "resnum": 159,
+            "min_A": 3.68,
+            "pair": "CD1..C25"
+          },
+          {
+            "residue": "PRO178",
+            "resnum": 178,
+            "min_A": 3.7,
+            "pair": "CB..C01"
+          },
+          {
+            "residue": "GLN160",
+            "resnum": 160,
+            "min_A": 3.72,
+            "pair": "NE2..N33"
+          },
+          {
+            "residue": "THR176",
+            "resnum": 176,
+            "min_A": 3.74,
+            "pair": "OG1..C01"
+          },
+          {
+            "residue": "ASN84",
+            "resnum": 84,
+            "min_A": 3.8,
+            "pair": "CB..F19"
+          },
+          {
+            "residue": "LEU96",
+            "resnum": 96,
+            "min_A": 3.82,
+            "pair": "CB..C05"
+          },
+          {
+            "residue": "LEU164",
+            "resnum": 164,
+            "min_A": 3.83,
+            "pair": "CD1..F40"
+          },
+          {
+            "residue": "TYR100",
+            "resnum": 100,
+            "min_A": 3.84,
+            "pair": "CD1..C10"
+          },
+          {
+            "residue": "VAL755",
+            "resnum": 755,
+            "min_A": 3.88,
+            "pair": "CG2..C37"
+          },
+          {
+            "residue": "PHE101",
+            "resnum": 101,
+            "min_A": 3.9,
+            "pair": "CE2..C10"
+          },
+          {
+            "residue": "LEU748",
+            "resnum": 748,
+            "min_A": 3.93,
+            "pair": "CD1..F39"
+          },
+          {
+            "residue": "VAL156",
+            "resnum": 156,
+            "min_A": 4.02,
+            "pair": "CG1..C09"
+          },
+          {
+            "residue": "PHE750",
+            "resnum": 750,
+            "min_A": 4.12,
+            "pair": "CZ..C08"
+          }
+        ],
+        "other_chain_contacts_le_5A": []
+      },
+      "9N9Y": {
+        "pdb_id": "9N9Y",
+        "ligand_comp_id": "A1BWW",
+        "n_ligand_heavy_atoms": 37,
+        "usp1_chain": "B",
+        "key_distances": {
+          "CYS90": {
+            "residue": "CYS90",
+            "min_heavy_A": 7.73,
+            "min_pair": "O..C10",
+            "min_polar_A": 9.21,
+            "polar_pair": "O..N13",
+            "cys90_SG_min_A": 10.88
+          },
+          "VAL156": {
+            "residue": "VAL156",
+            "min_heavy_A": 3.74,
+            "min_pair": "CG1..C3",
+            "min_polar_A": 6.19,
+            "polar_pair": "O..N37"
+          },
+          "GLU157": {
+            "residue": "GLU157",
+            "min_heavy_A": 7.25,
+            "min_pair": "O..C21",
+            "min_polar_A": 7.4,
+            "polar_pair": "N..N4"
+          },
+          "LEU159": {
+            "residue": "LEU159",
+            "min_heavy_A": 3.54,
+            "min_pair": "O..C21",
+            "min_polar_A": 6.92,
+            "polar_pair": "O..N27"
+          },
+          "GLN160": {
+            "residue": "GLN160",
+            "min_heavy_A": 3.07,
+            "min_pair": "NE2..N27",
+            "min_polar_A": 3.07,
+            "polar_pair": "NE2..N27"
+          },
+          "PHE163": {
+            "residue": "PHE163",
+            "min_heavy_A": 4.62,
+            "min_pair": "CA..C22",
+            "min_polar_A": 6.82,
+            "polar_pair": "N..N30"
+          },
+          "LEU164": {
+            "residue": "LEU164",
+            "min_heavy_A": 3.29,
+            "min_pair": "O..C21",
+            "min_polar_A": 5.27,
+            "polar_pair": "O..N16"
+          },
+          "ASP199": {
+            "residue": "ASP199",
+            "min_heavy_A": 14.32,
+            "min_pair": "O..C10",
+            "min_polar_A": 15.67,
+            "polar_pair": "O..N6"
+          },
+          "VAL203": {
+            "residue": "VAL203",
+            "min_heavy_A": 11.49,
+            "min_pair": "CG2..C10",
+            "min_polar_A": 13.45,
+            "polar_pair": "O..N6"
+          },
+          "280": null,
+          "358": null,
+          "634": null,
+          "ASP751": {
+            "residue": "ASP751",
+            "min_heavy_A": 6.62,
+            "min_pair": "N..C14",
+            "min_polar_A": 6.91,
+            "polar_pair": "O..N16"
+          },
+          "GLU754": {
+            "residue": "GLU754",
+            "min_heavy_A": 4.59,
+            "min_pair": "N..N16",
+            "min_polar_A": 4.59,
+            "polar_pair": "N..N16"
+          }
+        },
+        "pocket_residues_le_4p2A": [
+          {
+            "residue": "GLN97",
+            "resnum": 97,
+            "min_A": 2.78,
+            "pair": "NE2..N13"
+          },
+          {
+            "residue": "GLN160",
+            "resnum": 160,
+            "min_A": 3.07,
+            "pair": "NE2..N27"
+          },
+          {
+            "residue": "SER753",
+            "resnum": 753,
+            "min_A": 3.11,
+            "pair": "O..N16"
+          },
+          {
+            "residue": "LEU740",
+            "resnum": 740,
+            "min_A": 3.18,
+            "pair": "CD1..F35"
+          },
+          {
+            "residue": "PHE101",
+            "resnum": 101,
+            "min_A": 3.28,
+            "pair": "CE1..F33"
+          },
+          {
+            "residue": "LEU164",
+            "resnum": 164,
+            "min_A": 3.29,
+            "pair": "O..C21"
+          },
+          {
+            "residue": "TYR100",
+            "resnum": 100,
+            "min_A": 3.42,
+            "pair": "CB..N4"
+          },
+          {
+            "residue": "VAL755",
+            "resnum": 755,
+            "min_A": 3.43,
+            "pair": "CG1..C17"
+          },
+          {
+            "residue": "PHE750",
+            "resnum": 750,
+            "min_A": 3.44,
+            "pair": "CE2..O2"
+          },
+          {
+            "residue": "LEU748",
+            "resnum": 748,
+            "min_A": 3.46,
+            "pair": "CD2..N30"
+          },
+          {
+            "residue": "TYR743",
+            "resnum": 743,
+            "min_A": 3.51,
+            "pair": "CB..F34"
+          },
+          {
+            "residue": "LEU159",
+            "resnum": 159,
+            "min_A": 3.54,
+            "pair": "O..C21"
+          },
+          {
+            "residue": "LEU152",
+            "resnum": 152,
+            "min_A": 3.62,
+            "pair": "CD1..C9"
+          },
+          {
+            "residue": "LEU174",
+            "resnum": 174,
+            "min_A": 3.63,
+            "pair": "CD1..C8"
+          },
+          {
+            "residue": "PRO167",
+            "resnum": 167,
+            "min_A": 3.67,
+            "pair": "CD..C17"
+          },
+          {
+            "residue": "VAL600",
+            "resnum": 600,
+            "min_A": 3.68,
+            "pair": "CG1..F34"
+          },
+          {
+            "residue": "LEU96",
+            "resnum": 96,
+            "min_A": 3.73,
+            "pair": "O..C5"
+          },
+          {
+            "residue": "VAL156",
+            "resnum": 156,
+            "min_A": 3.74,
+            "pair": "CG1..C3"
+          },
+          {
+            "residue": "LEU165",
+            "resnum": 165,
+            "min_A": 3.8,
+            "pair": "O..C17"
+          },
+          {
+            "residue": "PRO178",
+            "resnum": 178,
+            "min_A": 3.81,
+            "pair": "CG..C9"
+          },
+          {
+            "residue": "ASN93",
+            "resnum": 93,
+            "min_A": 3.84,
+            "pair": "CG..C10"
+          }
+        ],
+        "other_chain_contacts_le_5A": []
+      }
+    },
+    "note_unresolved_insert_loops": "Human USP1 residues 280 (Insert L1, ~230-420) and 634 (Insert L2 / autocleavage loop, ~609-735) lie in disordered/deleted regulatory insert loops absent from the USP1 cryo-EM/X-ray density in 9DI1, 8A9K, 7ZH4, 9EBS, and 9N9Y.",
+    "entries": [
+      {
+        "pdb_id": "7ZH4",
+        "resolution_A": 2.49,
+        "release_date": "2022-10-12",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "USP1 bound to ML323 and ubiquitin conjugated to FANCD2 (focused refinement)",
+        "ligands": [
+          {
+            "id": "JDA",
+            "fw": 384.48,
+            "name": "5-methyl-2-(2-propan-2-ylphenyl)-~{N}-[[4-(1,2,3-triazol-1-yl)phenyl]methyl]pyrimidin-4-amine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "6DO5",
+        "resolution_A": 2.5,
+        "release_date": "2018-12-19",
+        "method": "X-RAY DIFFRACTION",
+        "title": "KLHDC2 ubiquitin ligase in complex with USP1 C-end degron",
+        "ligands": []
+      },
+      {
+        "pdb_id": "7ZH3",
+        "resolution_A": 2.5,
+        "release_date": "2022-10-12",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "USP1 bound to ubiquitin conjugated to FANCD2 (focused refinement)",
+        "ligands": []
+      },
+      {
+        "pdb_id": "9DI2",
+        "resolution_A": 2.6,
+        "release_date": "2025-09-17",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of the USP1-UAF1-Ubiquitin-VS complex",
+        "ligands": []
+      },
+      {
+        "pdb_id": "9DI1",
+        "resolution_A": 2.7,
+        "release_date": "2025-09-17",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of the USP1-UAF1-Ubiquitin complex inhibited by KSQ-4279",
+        "ligands": [
+          {
+            "id": "A1IB8",
+            "fw": 534.54,
+            "name": "6-(4-cyclopropyl-6-methoxy-pyrimidin-5-yl)-1-[[4-[1-propan-2-yl-4-(trifluoromethyl)imidazol-2-yl]phenyl]methyl]pyrazolo[3,4-d]pyrimidine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "9FCJ",
+        "resolution_A": 2.7,
+        "release_date": "2024-09-04",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "USP1 bound to ML323 and ubiquitin conjugated to FANCD2 (ordered subset, focused refinement)",
+        "ligands": [
+          {
+            "id": "JDA",
+            "fw": 384.48,
+            "name": "5-methyl-2-(2-propan-2-ylphenyl)-~{N}-[[4-(1,2,3-triazol-1-yl)phenyl]methyl]pyrimidin-4-amine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "8A9J",
+        "resolution_A": 2.8,
+        "release_date": "2022-10-12",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of USP1-UAF1 bound to FANCI and mono-ubiquitinated FANCD2 without ML323 (consensus reconstruction)",
+        "ligands": []
+      },
+      {
+        "pdb_id": "8A9K",
+        "resolution_A": 2.85,
+        "release_date": "2022-10-12",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of USP1-UAF1 bound to FANCI and mono-ubiquitinated FANCD2 with ML323 (consensus reconstruction)",
+        "ligands": [
+          {
+            "id": "JDA",
+            "fw": 384.48,
+            "name": "5-methyl-2-(2-propan-2-ylphenyl)-~{N}-[[4-(1,2,3-triazol-1-yl)phenyl]methyl]pyrimidin-4-amine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "9HNW",
+        "resolution_A": 3.04,
+        "release_date": "2025-02-12",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "USP1-UAF1 bound to Lys63-linked diubiquitin",
+        "ligands": []
+      },
+      {
+        "pdb_id": "9N9Y",
+        "resolution_A": 3.15,
+        "release_date": "2025-05-14",
+        "method": "X-RAY DIFFRACTION",
+        "title": "Crystal structure of truncated USP1:UAF1 in complex with compound 18",
+        "ligands": [
+          {
+            "id": "A1BWW",
+            "fw": 505.49,
+            "name": "2-(4-cyclopropyl-6-methoxypyrimidin-5-yl)-7-({4-[1-methyl-4-(trifluoromethyl)-1H-imidazol-2-yl]phenyl}methyl)-5H-pyrrolo[3,2-d]pyrimidine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "7AY2",
+        "resolution_A": 3.2,
+        "release_date": "2021-03-24",
+        "method": "X-RAY DIFFRACTION",
+        "title": "Crystal structure of truncated USP1-UAF1 reacted with ubiquitin-prg",
+        "ligands": []
+      },
+      {
+        "pdb_id": "9FCI",
+        "resolution_A": 3.2,
+        "release_date": "2024-09-04",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "USP1 bound to KSQ-4279 and ubiquitin conjugated to FANCD2 (focused refinement)",
+        "ligands": [
+          {
+            "id": "A1IB8",
+            "fw": 534.54,
+            "name": "6-(4-cyclopropyl-6-methoxy-pyrimidin-5-yl)-1-[[4-[1-propan-2-yl-4-(trifluoromethyl)imidazol-2-yl]phenyl]methyl]pyrazolo[3,4-d]pyrimidine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "9EBS",
+        "resolution_A": 3.3,
+        "release_date": "2025-01-29",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of USP1-UAF1-Ubiquitin in complex with TNG348",
+        "ligands": [
+          {
+            "id": "A1BHF",
+            "fw": 603.52,
+            "name": "2-(4-cyclopropyl-6-methoxypyrimidin-5-yl)-9-({4-[1-methyl-4-(trifluoromethyl)-1H-imidazol-2-yl]phenyl}methyl)-7-(2,2,2-trifluoroethyl)-7,9-dihydro-8H-purin-8-imine"
+          }
+        ]
+      },
+      {
+        "pdb_id": "7AY0",
+        "resolution_A": 3.6,
+        "release_date": "2021-03-24",
+        "method": "X-RAY DIFFRACTION",
+        "title": "Crystal structure of truncated USP1-UAF1",
+        "ligands": []
+      },
+      {
+        "pdb_id": "7AY1",
+        "resolution_A": 3.7,
+        "release_date": "2021-03-24",
+        "method": "ELECTRON MICROSCOPY",
+        "title": "Cryo-EM structure of USP1-UAF1 bound to mono-ubiquitinated FANCD2, and FANCI",
+        "ligands": []
+      }
+    ]
+  },
+  "prospective_leads_nsp_usp1_01_08": [
+    {
+      "lead_id": "NSP-USP1-01",
+      "cand_id": "CAND-02",
+      "series": "Pyrazolo[3,4-d]pyrimidine | 2,5-Pyridyl + N-Me-CHF2-Imidazole",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2cnn(Cc3ccc(-c4nc(C(F)F)cn4C)nc3)c2n1",
+      "inchikey": "CCVHORSLMTZYMO-UHFFFAOYSA-N",
+      "inchikey_conn14": "CCVHORSLMTZYMO",
+      "murcko_scaffold": "c1c[nH]c(-c2ccc(Cn3ncc4cnc(-c5cncnc5C5CC5)nc43)cn2)n1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 489.49,
+      "cLogP": 3.951,
+      "TPSA": 109.32,
+      "HBD": 0,
+      "HBA": 8,
+      "RotB": 7,
+      "Fsp3": 0.292,
+      "HeavyAtoms": 36,
+      "Rings": 6,
+      "AromaticRings": 5,
+      "AliphaticRings": 1,
+      "QED": 0.338,
+      "SA_Score": 3.391,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.6914,
+      "nn_chembl_id": "CHEMBL5988676",
+      "passes_strict_filter": true,
+      "design_rationale": "9DI1 core + 2,5-pyridyl MMPA swap + CHF2 HBD-bioisostere for CF3; strict <490 Da & low cLogP",
+      "pred_pActivity": 7.075,
+      "pred_std": 0.256,
+      "pred_pActivity_trainonly": 7.055,
+      "pred_IC50_nM": 84.1,
+      "pred_LipE": 3.124,
+      "pred_LE": 0.269,
+      "mpo_score": 0.961
+    },
+    {
+      "lead_id": "NSP-USP1-02",
+      "cand_id": "CAND-07",
+      "series": "Pyrazolo[3,4-d]pyrimidine | 4-Me-6-MeO-Pyrimidine + 2,5-Pyridyl-CF3-Imidazole",
+      "canonical_smiles": "COc1ncnc(C)c1-c1ncc2cnn(Cc3ccc(-c4nc(C(F)(F)F)cn4C)nc3)c2n1",
+      "inchikey": "VFFZBUHHQXCBGX-UHFFFAOYSA-N",
+      "inchikey_conn14": "VFFZBUHHQXCBGX",
+      "murcko_scaffold": "c1ncc(-c2ncc3cnn(Cc4ccc(-c5ncc[nH]5)nc4)c3n2)cn1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 481.44,
+      "cLogP": 3.463,
+      "TPSA": 109.32,
+      "HBD": 0,
+      "HBA": 8,
+      "RotB": 5,
+      "Fsp3": 0.227,
+      "HeavyAtoms": 35,
+      "Rings": 5,
+      "AromaticRings": 5,
+      "AliphaticRings": 0,
+      "QED": 0.376,
+      "SA_Score": 3.24,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.8333,
+      "nn_chembl_id": "CHEMBL6012891",
+      "passes_strict_filter": true,
+      "design_rationale": "Compact 4-Me-6-MeO-pyrimidine head on 9DI1 core + 2,5-pyridyl-CF3-imidazole (<482 Da)",
+      "pred_pActivity": 7.004,
+      "pred_std": 0.125,
+      "pred_pActivity_trainonly": 6.991,
+      "pred_IC50_nM": 99.1,
+      "pred_LipE": 3.541,
+      "pred_LE": 0.274,
+      "mpo_score": 1.111
+    },
+    {
+      "lead_id": "NSP-USP1-03",
+      "cand_id": "CAND-27",
+      "series": "Pyrazolo[3,4-d]pyrimidine | 4-cPr-6-MeO-Pyrimidine + 2,5-Pyridyl + 3-Pyridyl",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2cnn(Cc3ccc(-c4cccnc4)nc3)c2n1",
+      "inchikey": "ZHBHTMUOYJOTDW-UHFFFAOYSA-N",
+      "inchikey_conn14": "ZHBHTMUOYJOTDW",
+      "murcko_scaffold": "c1cncc(-c2ccc(Cn3ncc4cnc(-c5cncnc5C5CC5)nc43)cn2)c1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 436.48,
+      "cLogP": 3.675,
+      "TPSA": 104.39,
+      "HBD": 0,
+      "HBA": 8,
+      "RotB": 6,
+      "Fsp3": 0.208,
+      "HeavyAtoms": 33,
+      "Rings": 6,
+      "AromaticRings": 5,
+      "AliphaticRings": 1,
+      "QED": 0.397,
+      "SA_Score": 2.938,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.65,
+      "nn_chembl_id": "CHEMBL5988676",
+      "passes_strict_filter": true,
+      "design_rationale": "Bipyridyl tail (MMPA +0.85 LipE) on 9DI1 core; zero fluorines, MW 436 Da",
+      "pred_pActivity": 6.981,
+      "pred_std": 0.11,
+      "pred_pActivity_trainonly": 6.993,
+      "pred_IC50_nM": 104.5,
+      "pred_LipE": 3.306,
+      "pred_LE": 0.29,
+      "mpo_score": 1.049
+    },
+    {
+      "lead_id": "NSP-USP1-04",
+      "cand_id": "CAND-10",
+      "series": "Purin-8-one | 2-iPr-Ph + 2,5-Pyridyl + N-Me-CF3-Imidazole",
+      "canonical_smiles": "CC(C)c1ccccc1-c1ncc2[nH]c(=O)n(Cc3ccc(-c4nc(C(F)(F)F)cn4C)nc3)c2n1",
+      "inchikey": "HYOXSDXMBJFXBW-UHFFFAOYSA-N",
+      "inchikey_conn14": "HYOXSDXMBJFXBW",
+      "murcko_scaffold": "O=c1[nH]c2cnc(-c3ccccc3)nc2n1Cc1ccc(-c2ncc[nH]2)nc1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 493.49,
+      "cLogP": 4.773,
+      "TPSA": 94.28,
+      "HBD": 1,
+      "HBA": 5,
+      "RotB": 5,
+      "Fsp3": 0.24,
+      "HeavyAtoms": 36,
+      "Rings": 5,
+      "AromaticRings": 5,
+      "AliphaticRings": 0,
+      "QED": 0.381,
+      "SA_Score": 3.023,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.8286,
+      "nn_chembl_id": "CHEMBL5558715",
+      "passes_strict_filter": true,
+      "design_rationale": "MMPA Ph->2,5-pyridyl on 4.1 nM CHEMBL5558715 core; fixes cLogP 5.38->4.77 & eliminates TNG348 imine",
+      "pred_pActivity": 6.974,
+      "pred_std": 0.02,
+      "pred_pActivity_trainonly": 6.847,
+      "pred_IC50_nM": 106.2,
+      "pred_LipE": 2.201,
+      "pred_LE": 0.265,
+      "mpo_score": 0.643
+    },
+    {
+      "lead_id": "NSP-USP1-05",
+      "cand_id": "CAND-16",
+      "series": "Pyrido[2,3-d]pyrimidin-7-one | 4-cPr-6-MeO-Pyrimidine + 2,5-Pyridyl + 1,2,3-Triazole",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2ccc(=O)n(Cc3ccc(-n4ccnn4)nc3)c2n1",
+      "inchikey": "LUBISDLVIHNDQJ-UHFFFAOYSA-N",
+      "inchikey_conn14": "LUBISDLVIHNDQJ",
+      "murcko_scaffold": "O=c1ccc2cnc(-c3cncnc3C3CC3)nc2n1Cc1ccc(-n2ccnn2)nc1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 453.47,
+      "cLogP": 2.159,
+      "TPSA": 126.39,
+      "HBD": 0,
+      "HBA": 9,
+      "RotB": 6,
+      "Fsp3": 0.217,
+      "HeavyAtoms": 34,
+      "Rings": 6,
+      "AromaticRings": 5,
+      "AliphaticRings": 1,
+      "QED": 0.38,
+      "SA_Score": 3.156,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.6883,
+      "nn_chembl_id": "CHEMBL5591848",
+      "passes_strict_filter": true,
+      "design_rationale": "7.1 nM CHEMBL5593758 core + 2,5-pyridyl + 1,2,3-triazole; slashes MW 534->452 Da & cLogP 4.7->2.4",
+      "pred_pActivity": 6.953,
+      "pred_std": 0.088,
+      "pred_pActivity_trainonly": 7.169,
+      "pred_IC50_nM": 111.4,
+      "pred_LipE": 4.794,
+      "pred_LE": 0.28,
+      "mpo_score": 1.534
+    },
+    {
+      "lead_id": "NSP-USP1-06",
+      "cand_id": "CAND-13",
+      "series": "Purin-8-one | 4-cPr-6-MeO-Pyrimidine + 2,5-Pyridyl + 1,2,3-Triazole",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2[nH]c(=O)n(Cc3ccc(-n4ccnn4)nc3)c2n1",
+      "inchikey": "ZCXLGEOSJPRUGB-UHFFFAOYSA-N",
+      "inchikey_conn14": "ZCXLGEOSJPRUGB",
+      "murcko_scaffold": "O=c1[nH]c2cnc(-c3cncnc3C3CC3)nc2n1Cc1ccc(-n2ccnn2)nc1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 442.44,
+      "cLogP": 1.487,
+      "TPSA": 142.18,
+      "HBD": 1,
+      "HBA": 9,
+      "RotB": 6,
+      "Fsp3": 0.238,
+      "HeavyAtoms": 33,
+      "Rings": 6,
+      "AromaticRings": 5,
+      "AliphaticRings": 1,
+      "QED": 0.414,
+      "SA_Score": 3.2,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.5349,
+      "nn_chembl_id": "CHEMBL5591848",
+      "passes_strict_filter": true,
+      "design_rationale": "Purin-8-one + 9DI1 head + 8A9K triazole + pyridyl spacer; high LipE & low MW (~441 Da)",
+      "pred_pActivity": 6.834,
+      "pred_std": 0.001,
+      "pred_pActivity_trainonly": 6.901,
+      "pred_IC50_nM": 146.6,
+      "pred_LipE": 5.347,
+      "pred_LE": 0.284,
+      "mpo_score": 1.697
+    },
+    {
+      "lead_id": "NSP-USP1-07",
+      "cand_id": "CAND-21",
+      "series": "Pyrrolo[3,2-d]pyrimidine | 4-cPr-6-MeO-Pyrimidine + 2,5-Pyridyl + 1,2,3-Triazole",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc2[nH]cc(Cc3ccc(-n4ccnn4)nc3)c2n1",
+      "inchikey": "SXGMPFCKRCASEZ-UHFFFAOYSA-N",
+      "inchikey_conn14": "SXGMPFCKRCASEZ",
+      "murcko_scaffold": "c1cn(-c2ccc(Cc3c[nH]c4cnc(-c5cncnc5C5CC5)nc34)cn2)nn1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 425.46,
+      "cLogP": 2.867,
+      "TPSA": 120.18,
+      "HBD": 1,
+      "HBA": 8,
+      "RotB": 6,
+      "Fsp3": 0.227,
+      "HeavyAtoms": 32,
+      "Rings": 6,
+      "AromaticRings": 5,
+      "AliphaticRings": 1,
+      "QED": 0.441,
+      "SA_Score": 3.263,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.4194,
+      "nn_chembl_id": "CHEMBL5796350",
+      "passes_strict_filter": true,
+      "design_rationale": "9N9Y core + 8A9K triazole + MMPA pyridyl spacer; MW 424 Da, ultra-high LipE",
+      "pred_pActivity": 6.606,
+      "pred_std": 0.145,
+      "pred_pActivity_trainonly": 6.758,
+      "pred_IC50_nM": 247.7,
+      "pred_LipE": 3.739,
+      "pred_LE": 0.283,
+      "mpo_score": 1.049
+    },
+    {
+      "lead_id": "NSP-USP1-08",
+      "cand_id": "CAND-22",
+      "series": "5-Me-Pyrimidin-4-amine | 4-cPr-6-MeO-Pyrimidine + N-(3-Pyridyl)piperidine",
+      "canonical_smiles": "COc1ncnc(C2CC2)c1-c1ncc(C)c(NCC2CCN(c3cccnc3)CC2)n1",
+      "inchikey": "VXBNYRBBYSHGRS-UHFFFAOYSA-N",
+      "inchikey_conn14": "VXBNYRBBYSHGRS",
+      "murcko_scaffold": "c1cncc(N2CCC(CNc3ccnc(-c4cncnc4C4CC4)n3)CC2)c1",
+      "novel_inchikey": true,
+      "novel_conn14": true,
+      "MW": 431.54,
+      "cLogP": 3.852,
+      "TPSA": 88.95,
+      "HBD": 1,
+      "HBA": 8,
+      "RotB": 7,
+      "Fsp3": 0.458,
+      "HeavyAtoms": 32,
+      "Rings": 5,
+      "AromaticRings": 3,
+      "AliphaticRings": 2,
+      "QED": 0.603,
+      "SA_Score": 2.899,
+      "Ro5_Violations": 0,
+      "PAINS": 0,
+      "Brenk": 0,
+      "NIH": 0,
+      "nn_tanimoto": 0.5946,
+      "nn_chembl_id": "CHEMBL3181856",
+      "passes_strict_filter": true,
+      "design_rationale": "Hybrid of 9DI1 head + SALI #1 cliff (15.27) N-pyridyl-piperidine tail; sp3-rich & low cLogP",
+      "pred_pActivity": 6.311,
+      "pred_std": 0.209,
+      "pred_pActivity_trainonly": 6.448,
+      "pred_IC50_nM": 488.7,
+      "pred_LipE": 2.459,
+      "pred_LE": 0.27,
+      "mpo_score": 0.608
+    }
+  ],
+  "deliverables": {
+    "curated_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\data\\usp1_curated.csv",
+    "leads_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\data\\nsp_usp1_prospective_leads.csv",
+    "qsar_benchmark_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\ml\\usp1_qsar_benchmark.csv",
+    "mmpa_pairs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\ml\\mmpa_pairs.csv",
+    "sali_cliffs_csv": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\ml\\sali_cliffs.csv",
+    "summary_json": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\usp1_discovery_summary_v10.json",
+    "report_md": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\USP1_DISCOVERY_REPORT_V10.md",
+    "plate_xxvi_pngs": [
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\usp1_discovery\\figures\\usp1_synthetic_lethality_v10.png",
+      "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\usp1_synthetic_lethality_v10.png",
+      "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\SHARE_PACK_V2\\figures\\usp1_synthetic_lethality_v10.png"
+    ]
+  }
+}

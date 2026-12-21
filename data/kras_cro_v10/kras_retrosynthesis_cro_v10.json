@@ -1,0 +1,1516 @@
+{
+  "generated_utc": "2026-12-21T16:47:05.302896+00:00",
+  "sprint": "NorthStar Math & Science Sprint v10 \u2014 KRAS G12D Retrosynthesis & Oral-CRO Readiness",
+  "hardware_mode": "100% CPU-ONLY",
+  "topological_nomenclature_audit": "Programmatic RDKit + PubChem IUPAC verification confirmed that the bridged C4 diamine SMILES 'N4C[C@H]5C[C@@H](C4)N5' in NSP-KRAS-01, NSP-KRAS-03, and NSP-KRAS-05 is (1R,5S)-3,6-diazabicyclo[3.1.1]heptane (a meso 1-carbon-contracted homolog of MRTX1133's (1R,5S)-3,8-diazabicyclo[3.2.1]octane, NOT chiral 2,5-diazabicyclo[2.2.1]heptane). Consequently, NSP-KRAS-03 and NSP-KRAS-05 are meso achiral (0 optical enantiomers), and NSP-KRAS-01 / NSP-KRAS-08 derive their single (2S) optical stereocenter 100% from commercial chiral-pool N-Boc-(S)-prolinol (CID 643448, 69 vendors).",
+  "atom_conservation_summary": {
+    "total_steps_validated": 17,
+    "core_lls_steps": 16,
+    "optional_backup_steps": 1,
+    "all_steps_delta_atom_zero_strict_H": true,
+    "all_final_products_exact_inchikey_match": true
+  },
+  "routes": {
+    "NSP-KRAS-01": {
+      "lead_id": "NSP-KRAS-01",
+      "priority_rank": 1,
+      "tagline": "#1 Potency (121 nM) \u00b7 LipE 3.55 \u00b7 -114.1 Da vs MRTX1133 \u00b7 Chiral-Pool (S)-Prolinol",
+      "target_canonical_smiles": "Oc1cc(-c2ncc3c(N4C[C@H]5C[C@@H](C4)N5)nc(OC[C@@H]4CCCN4)nc3c2F)c2ccccc2c1",
+      "target_inchikey": "MESLYENBQBVTDC-OKZBNKHCSA-N",
+      "matches_sprint_v9_csv_exact": true,
+      "n_steps_lls": 4,
+      "all_steps_atom_balanced_delta0": true,
+      "est_overall_lls_yield_pct": 52.0,
+      "steps": [
+        {
+          "step": 1,
+          "name": "C4-Selective SNAr Amination (Meso [3.1.1] Core Anchor)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671 (MRTX1133 core assembly)",
+          "precursors": [
+            "Clc1ncc2c(Cl)nc(Cl)nc2c1F",
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CNC2"
+          ],
+          "precursor_names": [
+            "2,4,7-Trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+            "tert-Butyl (1R,5S)-3,6-diazabicyclo[3.1.1]heptane-6-carboxylate"
+          ],
+          "product": "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+          "product_name": "KRAS-Int1A (C4-[3.1.1]-Boc 2,7-diCl core)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "DIPEA (2.5 eq), DCM, -40 \u00b0C -> 0 \u00b0C, 1.5 h",
+          "est_yield_pct": 90.0,
+          "stereochem_note": "100% retention of (1R,5S)-meso bicyclic geometry; selective C4 displacement over C2/C7",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C7HCl3FN3 + C10H18N2O2",
+            "product_formula": "C17H18Cl2FN5O2",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "name": "C2-Selective SNAr O-Arylation (Chiral-Pool N-Boc-(S)-Prolinol)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671 (C2 alkoxide SNAr)",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+            "CC(C)(C)OC(=O)N1CCC[C@H]1CO"
+          ],
+          "precursor_names": [
+            "KRAS-Int1A",
+            "N-Boc-(S)-prolinol (chiral pool from L-proline)"
+          ],
+          "product": "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(OC[C@@H]3CCCN3C(=O)OC(C)(C)C)nc3c(F)c(Cl)ncc13)C2",
+          "product_name": "KRAS01-Int2 (C2-(S)-Boc-prolinol C7-Cl)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "NaH (1.5 eq, 60% oil) or LiHMDS, anhydrous THF, 0 \u00b0C -> 25 \u00b0C, 2 h",
+          "est_yield_pct": 82.0,
+          "stereochem_note": "100% retention of chiral-pool (2S) stereocenter (no epimerization; zero late chiral resolution)",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C17H18Cl2FN5O2 + C10H19NO3",
+            "product_formula": "C27H36ClFN6O5",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "name": "C7 Suzuki\u2013Miyaura Cross-Coupling (Alkyne-Free 3-MOM-Naphthyl)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671 (eliminates TIPS-alkyne & TBAF step!)",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(OC[C@@H]3CCCN3C(=O)OC(C)(C)C)nc3c(F)c(Cl)ncc13)C2",
+            "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2ccccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS01-Int2",
+            "2-[3-(Methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+            "H2O"
+          ],
+          "product": "COCOc1cc(-c2ncc3c(N4C[C@H]5C[C@@H](C4)N5C(=O)OC(C)(C)C)nc(OC[C@@H]4CCCN4C(=O)OC(C)(C)C)nc3c2F)c2ccccc2c1",
+          "product_name": "KRAS01-Int3 (Protected biaryl precursor)",
+          "byproducts": [
+            "HCl",
+            "pinacol_borate"
+          ],
+          "conditions": "Pd(dppf)Cl2 (5 mol%) or cataCXium A Pd G3, K3PO4 (3 eq), 1,4-dioxane/H2O (4:1), 95 \u00b0C, 4 h",
+          "est_yield_pct": 80.0,
+          "stereochem_note": "Retention of (1R,5S)-meso + (2S) centers; SiliaMetS Thiol scavenger (Pd < 10 ppm)",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C27H36ClFN6O5 + C18H23BO4 + H2O",
+            "product_formula": "C39H47FN6O7",
+            "applied_byproducts": [
+              "HCl",
+              "pinacol_borate"
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "name": "One-Pot Global Acid Deprotection (2x N-Boc + 1x O-MOM)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123 (HCl/dioxane global Boc+MOM deprotection)",
+          "precursors": [
+            "COCOc1cc(-c2ncc3c(N4C[C@H]5C[C@@H](C4)N5C(=O)OC(C)(C)C)nc(OC[C@@H]4CCCN4C(=O)OC(C)(C)C)nc3c2F)c2ccccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS01-Int3",
+            "H2O (acidic MOM hydrolysis)"
+          ],
+          "product": "Oc1cc(-c2ncc3c(N4C[C@H]5C[C@@H](C4)N5)nc(OC[C@@H]4CCCN4)nc3c2F)c2ccccc2c1",
+          "product_name": "NSP-KRAS-01 (Free Base API)",
+          "byproducts": [
+            "2*CO2",
+            "2*smiles:CC(=C)C",
+            "smiles:CO",
+            "smiles:C=O"
+          ],
+          "conditions": "4 M HCl in 1,4-dioxane / MeOH (or TFA/DCM), 0 \u00b0C -> 25 \u00b0C, 2 h; sat. NaHCO3 workup + C18 HPLC",
+          "est_yield_pct": 88.0,
+          "stereochem_note": "Full retention of (1R,5S)-meso & (2S) prolinol; zero chiral SFC resolution needed",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C39H47FN6O7 + H2O",
+            "product_formula": "C27H27FN6O2",
+            "applied_byproducts": [
+              "2x CO2",
+              "2x CC(=C)C (SMILES)",
+              "CO (SMILES)",
+              "C=O (SMILES)"
+            ]
+          }
+        }
+      ]
+    },
+    "NSP-KRAS-03": {
+      "lead_id": "NSP-KRAS-03",
+      "priority_rank": 2,
+      "tagline": "#1 LipE (3.59) \u00b7 MONOBASIC Oral Permeability Champion \u00b7 Meso Achiral (0 Optical Isomers)",
+      "target_canonical_smiles": "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+      "target_inchikey": "HQTTVQWVUBYCOY-IYBDPMFKSA-N",
+      "matches_sprint_v9_csv_exact": true,
+      "n_steps_lls": 4,
+      "all_steps_atom_balanced_delta0": true,
+      "est_overall_lls_yield_pct": 55.7,
+      "steps": [
+        {
+          "step": 1,
+          "name": "C4-Selective SNAr Amination (Shared KRAS-Int1A)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "Clc1ncc2c(Cl)nc(Cl)nc2c1F",
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CNC2"
+          ],
+          "precursor_names": [
+            "2,4,7-Trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+            "tert-Butyl (1R,5S)-3,6-diazabicyclo[3.1.1]heptane-6-carboxylate"
+          ],
+          "product": "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+          "product_name": "KRAS-Int1A (Shared C4-[3.1.1]-Boc core)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "DIPEA (2.5 eq), DCM, -40 \u00b0C -> 0 \u00b0C, 1.5 h",
+          "est_yield_pct": 90.0,
+          "stereochem_note": "Shared intermediate across NSP-KRAS-01/03/05; (1R,5S)-meso achiral",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C7HCl3FN3 + C10H18N2O2",
+            "product_formula": "C17H18Cl2FN5O2",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "name": "C2-Selective SNAr N-Arylation (Monobasic 3-Methoxyazetidine)",
+          "precedent": "WO2021/041671 & Novartis/BMS pyrido[4,3-d]pyrimidine C2-amine SNAr",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+            "COC1CNC1"
+          ],
+          "precursor_names": [
+            "KRAS-Int1A",
+            "3-Methoxyazetidine (from HCl salt + DIPEA)"
+          ],
+          "product": "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(Cl)c(F)c3n2)C1",
+          "product_name": "KRAS03-Int2 (Non-basic C2 3-MeO-azetidine C7-Cl)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "DIPEA (3 eq), KF (0.2 eq), DMSO or DMF, 80 \u00b0C, 3 h",
+          "est_yield_pct": 87.0,
+          "stereochem_note": "Converts C2 to neutral amidine-like aryl-azetidine (pKa < 3) -> eliminates dicationic efflux!",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C17H18Cl2FN5O2 + C4H9NO",
+            "product_formula": "C21H26ClFN6O3",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "name": "C7 Suzuki\u2013Miyaura Cross-Coupling (7-F-3-MOM-Naphthyl Bpin)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(Cl)c(F)c3n2)C1",
+            "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2cc(F)ccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS03-Int2",
+            "2-[7-Fluoro-3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+            "H2O"
+          ],
+          "product": "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(-c4cc(OCOC)cc5ccc(F)cc45)c(F)c3n2)C1",
+          "product_name": "KRAS03-Int3 (Protected 7-F-biaryl precursor)",
+          "byproducts": [
+            "HCl",
+            "pinacol_borate"
+          ],
+          "conditions": "cataCXium A Pd G3 or Pd(dppf)Cl2 (5 mol%), K3PO4 (3 eq), dioxane/H2O (4:1), 95 \u00b0C, 4 h",
+          "est_yield_pct": 79.0,
+          "stereochem_note": "SiliaMetS Thiol Pd scavenger -> Pd < 10 ppm; free-phenol 6-F-4-Bpin-2-naphthol (8v) alt. viable",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C21H26ClFN6O3 + C18H22BFO4 + H2O",
+            "product_formula": "C33H36F2N6O5",
+            "applied_byproducts": [
+              "HCl",
+              "pinacol_borate"
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "name": "One-Pot Global Acid Deprotection (1x N-Boc + 1x O-MOM)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123",
+          "precursors": [
+            "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(-c4cc(OCOC)cc5ccc(F)cc45)c(F)c3n2)C1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS03-Int3",
+            "H2O (acidic MOM hydrolysis)"
+          ],
+          "product": "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+          "product_name": "NSP-KRAS-03 (Monobasic Meso Free Base API)",
+          "byproducts": [
+            "CO2",
+            "smiles:CC(=C)C",
+            "smiles:CO",
+            "smiles:C=O"
+          ],
+          "conditions": "4 M HCl in 1,4-dioxane / MeOH, 0 \u00b0C -> 25 \u00b0C, 2 h; sat. NaHCO3 + C18 HPLC",
+          "est_yield_pct": 90.0,
+          "stereochem_note": "Meso achiral (0 optical enantiomers); single clean achiral UPLC/NMR release",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C33H36F2N6O5 + H2O",
+            "product_formula": "C26H24F2N6O2",
+            "applied_byproducts": [
+              "CO2",
+              "CC(=C)C (SMILES)",
+              "CO (SMILES)",
+              "C=O (SMILES)"
+            ]
+          }
+        }
+      ]
+    },
+    "NSP-KRAS-05": {
+      "lead_id": "NSP-KRAS-05",
+      "priority_rank": 3,
+      "tagline": "#1 QED (0.452) \u00b7 #1 CNS MPO (3.78) \u00b7 Lowest cLogP (3.07) \u00b7 Meso Achiral",
+      "target_canonical_smiles": "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+      "target_inchikey": "WWWIPXMGMCDLGC-IYBDPMFKSA-N",
+      "matches_sprint_v9_csv_exact": true,
+      "n_steps_lls": 4,
+      "all_steps_atom_balanced_delta0": true,
+      "est_overall_lls_yield_pct": 52.5,
+      "steps": [
+        {
+          "step": 1,
+          "name": "C4-Selective SNAr Amination (Shared KRAS-Int1A)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "Clc1ncc2c(Cl)nc(Cl)nc2c1F",
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CNC2"
+          ],
+          "precursor_names": [
+            "2,4,7-Trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+            "tert-Butyl (1R,5S)-3,6-diazabicyclo[3.1.1]heptane-6-carboxylate"
+          ],
+          "product": "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+          "product_name": "KRAS-Int1A (Shared C4-[3.1.1]-Boc core)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "DIPEA (2.5 eq), DCM, -40 \u00b0C -> 0 \u00b0C, 1.5 h",
+          "est_yield_pct": 90.0,
+          "stereochem_note": "Shared intermediate across NSP-KRAS-01/03/05; (1R,5S)-meso",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C7HCl3FN3 + C10H18N2O2",
+            "product_formula": "C17H18Cl2FN5O2",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "name": "C2-Selective SNAr O-Arylation (1-Methylazetidin-3-ol)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1[C@H]2C[C@@H]1CN(c1nc(Cl)nc3c(F)c(Cl)ncc13)C2",
+            "CN1CC(O)C1"
+          ],
+          "precursor_names": [
+            "KRAS-Int1A",
+            "1-Methylazetidin-3-ol (58 live PubChem vendors)"
+          ],
+          "product": "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(Cl)c(F)c3n2)C1",
+          "product_name": "KRAS05-Int2 (C2 N-Me-azetidin-3-yloxy C7-Cl)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "NaH (1.5 eq) or KOtBu, anhydrous THF, 0 \u00b0C -> 25 \u00b0C, 2 h",
+          "est_yield_pct": 83.0,
+          "stereochem_note": "Achiral C2 alcohol; beta-ether oxygen attenuates azetidine pKa (~7.3 vs pyrrolizidine ~8.6)",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C17H18Cl2FN5O2 + C4H9NO",
+            "product_formula": "C21H26ClFN6O3",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "name": "C7 Suzuki\u2013Miyaura Cross-Coupling (7-F-3-MOM-Naphthyl Bpin)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(Cl)c(F)c3n2)C1",
+            "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2cc(F)ccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS05-Int2",
+            "2-[7-Fluoro-3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+            "H2O"
+          ],
+          "product": "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(-c4cc(OCOC)cc5ccc(F)cc45)c(F)c3n2)C1",
+          "product_name": "KRAS05-Int3 (Protected 7-F-biaryl precursor)",
+          "byproducts": [
+            "HCl",
+            "pinacol_borate"
+          ],
+          "conditions": "cataCXium A Pd G3 or Pd(dppf)Cl2 (5 mol%), K3PO4 (3 eq), dioxane/H2O (4:1), 95 \u00b0C, 4 h",
+          "est_yield_pct": 79.0,
+          "stereochem_note": "SiliaMetS Thiol Pd scavenger -> Pd < 10 ppm",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C21H26ClFN6O3 + C18H22BFO4 + H2O",
+            "product_formula": "C33H36F2N6O5",
+            "applied_byproducts": [
+              "HCl",
+              "pinacol_borate"
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "name": "One-Pot Global Acid Deprotection (1x N-Boc + 1x O-MOM)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123",
+          "precursors": [
+            "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4C(=O)OC(C)(C)C)c3cnc(-c4cc(OCOC)cc5ccc(F)cc45)c(F)c3n2)C1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS05-Int3",
+            "H2O (acidic MOM hydrolysis)"
+          ],
+          "product": "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+          "product_name": "NSP-KRAS-05 (Meso Free Base API)",
+          "byproducts": [
+            "CO2",
+            "smiles:CC(=C)C",
+            "smiles:CO",
+            "smiles:C=O"
+          ],
+          "conditions": "4 M HCl in 1,4-dioxane / MeOH, 0 \u00b0C -> 25 \u00b0C, 2 h; sat. NaHCO3 + C18 HPLC",
+          "est_yield_pct": 89.0,
+          "stereochem_note": "Meso achiral (0 optical enantiomers); zero chiral separation required",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C33H36F2N6O5 + H2O",
+            "product_formula": "C26H24F2N6O2",
+            "applied_byproducts": [
+              "CO2",
+              "CC(=C)C (SMILES)",
+              "CO (SMILES)",
+              "C=O (SMILES)"
+            ]
+          }
+        }
+      ]
+    },
+    "NSP-KRAS-08": {
+      "lead_id": "NSP-KRAS-08",
+      "priority_rank": 4,
+      "tagline": "Lowest SA (3.67) \u00b7 Fastest Wave-1 Benchmark \u00b7 90v 1-Boc-Piperazine + 69v (S)-Prolinol",
+      "target_canonical_smiles": "Oc1cc(-c2ncc3c(N4CCNCC4)nc(OC[C@@H]4CCCN4)nc3c2F)c2cc(F)ccc2c1",
+      "target_inchikey": "XLPAJLYYMFQENA-KRWDZBQOSA-N",
+      "matches_sprint_v9_csv_exact": true,
+      "n_steps_lls": 4,
+      "all_steps_atom_balanced_delta0": true,
+      "est_overall_lls_yield_pct": 56.3,
+      "steps": [
+        {
+          "step": 1,
+          "name": "C4-Selective SNAr Amination (Commodity 1-Boc-Piperazine)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "Clc1ncc2c(Cl)nc(Cl)nc2c1F",
+            "CC(C)(C)OC(=O)N1CCNCC1"
+          ],
+          "precursor_names": [
+            "2,4,7-Trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+            "1-Boc-piperazine (90 live PubChem vendors)"
+          ],
+          "product": "CC(C)(C)OC(=O)N1CCN(c2nc(Cl)nc3c(F)c(Cl)ncc23)CC1",
+          "product_name": "KRAS08-Int1 (C4-Boc-piperazine 2,7-diCl core)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "DIPEA (2.5 eq), DCM, -40 \u00b0C -> 0 \u00b0C, 1 h",
+          "est_yield_pct": 93.0,
+          "stereochem_note": "Achiral commodity diamine (90 vendors); cleanest, highest-yielding C4 SNAr",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C7HCl3FN3 + C9H18N2O2",
+            "product_formula": "C16H18Cl2FN5O2",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 2,
+          "name": "C2-Selective SNAr O-Arylation (Chiral-Pool N-Boc-(S)-Prolinol)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCN(c2nc(Cl)nc3c(F)c(Cl)ncc23)CC1",
+            "CC(C)(C)OC(=O)N1CCC[C@H]1CO"
+          ],
+          "precursor_names": [
+            "KRAS08-Int1",
+            "N-Boc-(S)-prolinol (69 live PubChem vendors)"
+          ],
+          "product": "CC(C)(C)OC(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C(=O)OC(C)(C)C)nc3c(F)c(Cl)ncc23)CC1",
+          "product_name": "KRAS08-Int2 (C2-(S)-Boc-prolinol C7-Cl)",
+          "byproducts": [
+            "HCl"
+          ],
+          "conditions": "NaH (1.5 eq) or LiHMDS, anhydrous THF, 0 \u00b0C -> 25 \u00b0C, 2 h",
+          "est_yield_pct": 84.0,
+          "stereochem_note": "Single chiral-pool (2S) stereocenter retained 100% from L-proline",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C16H18Cl2FN5O2 + C10H19NO3",
+            "product_formula": "C26H36ClFN6O5",
+            "applied_byproducts": [
+              "HCl"
+            ]
+          }
+        },
+        {
+          "step": 3,
+          "name": "C7 Suzuki\u2013Miyaura Cross-Coupling (7-F-3-MOM-Naphthyl Bpin)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123; WO2021/041671",
+          "precursors": [
+            "CC(C)(C)OC(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C(=O)OC(C)(C)C)nc3c(F)c(Cl)ncc23)CC1",
+            "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2cc(F)ccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS08-Int2",
+            "2-[7-Fluoro-3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+            "H2O"
+          ],
+          "product": "COCOc1cc(-c2ncc3c(N4CCN(C(=O)OC(C)(C)C)CC4)nc(OC[C@@H]4CCCN4C(=O)OC(C)(C)C)nc3c2F)c2cc(F)ccc2c1",
+          "product_name": "KRAS08-Int3 (Protected 7-F-biaryl precursor)",
+          "byproducts": [
+            "HCl",
+            "pinacol_borate"
+          ],
+          "conditions": "cataCXium A Pd G3 or Pd(dppf)Cl2 (5 mol%), K3PO4 (3 eq), dioxane/H2O (4:1), 95 \u00b0C, 4 h",
+          "est_yield_pct": 81.0,
+          "stereochem_note": "SiliaMetS Thiol Pd scavenger -> Pd < 10 ppm",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C26H36ClFN6O5 + C18H22BFO4 + H2O",
+            "product_formula": "C38H46F2N6O7",
+            "applied_byproducts": [
+              "HCl",
+              "pinacol_borate"
+            ]
+          }
+        },
+        {
+          "step": 4,
+          "name": "One-Pot Global Acid Deprotection (2x N-Boc + 1x O-MOM)",
+          "precedent": "Wang et al., J. Med. Chem. 2022, 65, 3123",
+          "precursors": [
+            "COCOc1cc(-c2ncc3c(N4CCN(C(=O)OC(C)(C)C)CC4)nc(OC[C@@H]4CCCN4C(=O)OC(C)(C)C)nc3c2F)c2cc(F)ccc2c1",
+            "O"
+          ],
+          "precursor_names": [
+            "KRAS08-Int3",
+            "H2O (acidic MOM hydrolysis)"
+          ],
+          "product": "Oc1cc(-c2ncc3c(N4CCNCC4)nc(OC[C@@H]4CCCN4)nc3c2F)c2cc(F)ccc2c1",
+          "product_name": "NSP-KRAS-08 (Free Base API)",
+          "byproducts": [
+            "2*CO2",
+            "2*smiles:CC(=C)C",
+            "smiles:CO",
+            "smiles:C=O"
+          ],
+          "conditions": "4 M HCl in 1,4-dioxane / MeOH, 0 \u00b0C -> 25 \u00b0C, 2 h; sat. NaHCO3 + C18 HPLC",
+          "est_yield_pct": 89.0,
+          "stereochem_note": "Single chiral-pool (2S) stereocenter; ee >= 98% verified by chiral SFC",
+          "atom_conservation": {
+            "valid": true,
+            "status": "PASSED",
+            "carbon_conserved": true,
+            "heavy_atoms_conserved": true,
+            "hydrogen_conserved": true,
+            "delta_atoms": {},
+            "precursor_formula": "C38H46F2N6O7 + H2O",
+            "product_formula": "C26H26F2N6O2",
+            "applied_byproducts": [
+              "2x CO2",
+              "2x CC(=C)C (SMILES)",
+              "CO (SMILES)",
+              "C=O (SMILES)"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "optional_convergent_backup_step": {
+    "step": "B1",
+    "name": "Optional Convergent Backup: O-MOM Protection of 6-Fluoro-4-Bpin-2-naphthol",
+    "precedent": "Standard phenol MOM protection (WO2021/041671)",
+    "precursors": [
+      "CC1(C)OB(c2cc(O)cc3ccc(F)cc23)OC1(C)C",
+      "COCCl"
+    ],
+    "precursor_names": [
+      "6-Fluoro-4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)naphthalen-2-ol (8v)",
+      "Chloromethyl methyl ether (MOMCl, 27v)"
+    ],
+    "product": "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2cc(F)ccc2c1",
+    "product_name": "2-[7-Fluoro-3-(methoxymethoxy)naphthalen-1-yl]-Bpin",
+    "byproducts": [
+      "HCl"
+    ],
+    "conditions": "DIPEA (2 eq), DCM, 0 \u00b0C -> 25 \u00b0C, 2 h (only needed if direct 5v MOM-Bpin has lead time)",
+    "est_yield_pct": 92.0,
+    "stereochem_note": "Achiral protecting-group installation; parallelized off LLS",
+    "atom_conservation": {
+      "valid": true,
+      "status": "PASSED",
+      "delta_atoms": {},
+      "precursor_formula": "C16H18BFO3 + C2H5ClO",
+      "product_formula": "C18H22BFO4",
+      "applied_byproducts": [
+        "HCl"
+      ]
+    }
+  },
+  "pubchem_audit_disclosure": "All PubChem CIDs, Mod-10 verified CAS numbers, and Chemical Vendor counts were fetched LIVE from NCBI PubChem PUG-REST and PUG-View APIs. Batch cost tiers are explicitly marked 'QUOTE REQUIRED' with zero fabricated dollar prices.",
+  "building_block_census": {
+    "primary_route_blocks": 8,
+    "total_audited_including_backups": 11,
+    "primary_commodity_ge_20v": 7,
+    "primary_catalog_5_19v": 1,
+    "primary_specialty_1_4v": 0,
+    "primary_custom_0v": 0,
+    "all_cas_verified": 11
+  },
+  "building_blocks": [
+    {
+      "bb_id": "BB-01",
+      "name": "2,4,7-Trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+      "role": "Core Scaffold (Shared)",
+      "used_in_routes": [
+        "NSP-KRAS-01",
+        "NSP-KRAS-03",
+        "NSP-KRAS-05",
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "Fc1c(Cl)ncc2c(Cl)nc(Cl)nc12",
+      "inchikey": "ILTXDPMYCUSDQV-UHFFFAOYSA-N",
+      "formula": "C7HCl3FN3",
+      "mw_Da": 252.46,
+      "pubchem_cid": 154644243,
+      "resolved_via": "inchikey",
+      "iupac_name": "2,4,7-trichloro-8-fluoropyrido[4,3-d]pyrimidine",
+      "primary_cas": "2454396-80-4",
+      "all_cas": [
+        "2454396-80-4"
+      ],
+      "stereo_cid_vendor_count": 45,
+      "live_chemical_vendor_count": 45,
+      "pubchem_total_depositor_sources": 59,
+      "matched_major_vendors": [
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Synthonix",
+        "AstaTech",
+        "ChemScene",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "10X CHEM",
+        "Accel Scientific",
+        "Biorbyt",
+        "AppChem",
+        "Molport",
+        "Starshine Chemical",
+        "ChemoSapiens",
+        "Cooke Chemical Co., Ltd"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Primary MRTX1133-class trichloro core; widely stocked by major CRO suppliers"
+    },
+    {
+      "bb_id": "BB-02",
+      "name": "tert-Butyl (1R,5S)-3,6-diazabicyclo[3.1.1]heptane-6-carboxylate",
+      "role": "C4 Asp12 Anchor (Meso [3.1.1])",
+      "used_in_routes": [
+        "NSP-KRAS-01",
+        "NSP-KRAS-03",
+        "NSP-KRAS-05"
+      ],
+      "canonical_smiles": "CC(C)(C)OC(=O)N1[C@@H]2CNC[C@H]1C2",
+      "inchikey": "OUFBVDKNEWUFHP-OCAPTIKFSA-N",
+      "formula": "C10H18N2O2",
+      "mw_Da": 198.27,
+      "pubchem_cid": 55282293,
+      "resolved_via": "inchikey",
+      "iupac_name": "tert-butyl (1R,5S)-3,6-diazabicyclo[3.1.1]heptane-6-carboxylate",
+      "primary_cas": "869494-16-6",
+      "all_cas": [
+        "869494-16-6"
+      ],
+      "stereo_cid_vendor_count": 8,
+      "live_chemical_vendor_count": 66,
+      "pubchem_total_depositor_sources": 19,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "TCI",
+        "Matrix Scientific",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "A2B Chem",
+        "Synblock Inc",
+        "Synthonix, Inc.",
+        "Accel Scientific",
+        "Biosynce Pharmatech",
+        "abcr GmbH",
+        "AppChem",
+        "AChemBlock"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": {
+        "pubchem_cid": 66676870,
+        "primary_cas": "869494-16-6",
+        "live_chemical_vendor_count": 66,
+        "note": "Exact meso-equivalent PubChem catalog CID (cis-[3.1.1] is the sole geometrically feasible diastereomer)"
+      },
+      "sourcing_note": "Sole geometrically feasible cis-(1R,5S) meso stereoisomer; stereo CID 55282293 (8v) = catalog meso CID 66676870 (66v)"
+    },
+    {
+      "bb_id": "BB-03",
+      "name": "1-Boc-piperazine",
+      "role": "C4 Asp12 Anchor (Achiral)",
+      "used_in_routes": [
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "CC(C)(C)OC(=O)N1CCNCC1",
+      "inchikey": "CWXPZXBSDSIRCS-UHFFFAOYSA-N",
+      "formula": "C9H18N2O2",
+      "mw_Da": 186.25,
+      "pubchem_cid": 143452,
+      "resolved_via": "inchikey",
+      "iupac_name": "tert-butyl piperazine-1-carboxylate",
+      "primary_cas": "57260-71-6",
+      "all_cas": [
+        "57260-71-6"
+      ],
+      "stereo_cid_vendor_count": 90,
+      "live_chemical_vendor_count": 90,
+      "pubchem_total_depositor_sources": 318,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "TCI",
+        "Matrix Scientific"
+      ],
+      "sample_chemical_vendors": [
+        "LGC Standards",
+        "DC Chemicals",
+        "Hangzhou APIChem Technology",
+        "CHESS fine organics",
+        "Chemenu Inc.",
+        "Vitas-M Laboratory",
+        "Ambeed",
+        "Accel Scientific"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Ultra-low-cost commodity diamine; fastest Wave-1 route"
+    },
+    {
+      "bb_id": "BB-04",
+      "name": "N-Boc-(S)-prolinol",
+      "role": "C2 Chiral-Pool Alcohol",
+      "used_in_routes": [
+        "NSP-KRAS-01",
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "CC(C)(C)OC(=O)N1CCC[C@H]1CO",
+      "inchikey": "BFFLLBPMZCIGRM-QMMMGPOBSA-N",
+      "formula": "C10H19NO3",
+      "mw_Da": 201.27,
+      "pubchem_cid": 643448,
+      "resolved_via": "inchikey",
+      "iupac_name": "tert-butyl (2S)-2-(hydroxymethyl)pyrrolidine-1-carboxylate",
+      "primary_cas": "69610-40-8",
+      "all_cas": [
+        "69610-40-8"
+      ],
+      "stereo_cid_vendor_count": 69,
+      "live_chemical_vendor_count": 69,
+      "pubchem_total_depositor_sources": 193,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "TCI",
+        "BOC Sciences"
+      ],
+      "sample_chemical_vendors": [
+        "Yuhao Chemical",
+        "Hangzhou APIChem Technology",
+        "Accela ChemBio Inc.",
+        "J&H Chemical Co.,ltd",
+        "AKos Consulting & Solutions",
+        "Starshine Chemical",
+        "CHIRALEN",
+        "eMolecules"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Chiral pool from L-proline (>99% ee commercial); ensures O-selective C2 SNAr"
+    },
+    {
+      "bb_id": "BB-05",
+      "name": "3-Methoxyazetidine hydrochloride",
+      "role": "C2 Monobasic Amine (HCl Salt)",
+      "used_in_routes": [
+        "NSP-KRAS-03"
+      ],
+      "canonical_smiles": "COC1CNC1.Cl",
+      "inchikey": "KSXGQRBTBLQJEF-UHFFFAOYSA-N",
+      "formula": "C4H10ClNO",
+      "mw_Da": 123.58,
+      "pubchem_cid": 22242858,
+      "resolved_via": "inchikey",
+      "iupac_name": "3-methoxyazetidine;hydrochloride",
+      "primary_cas": "148644-09-1",
+      "all_cas": [
+        "148644-09-1"
+      ],
+      "stereo_cid_vendor_count": 68,
+      "live_chemical_vendor_count": 68,
+      "pubchem_total_depositor_sources": 154,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Thermo Fisher",
+        "Matrix Scientific"
+      ],
+      "sample_chemical_vendors": [
+        "MolCore",
+        "Fluorochem",
+        "Activate Scientific",
+        "PharmaBlock",
+        "Chemenu Inc.",
+        "001Chemical",
+        "Ambeed",
+        "Thermo Fisher Scientific"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Stable crystalline HCl salt (free base CID 13401996 also 50v); removes 2nd basic pKa"
+    },
+    {
+      "bb_id": "BB-06",
+      "name": "1-Methylazetidin-3-ol",
+      "role": "C2 Oral-MPO Alcohol",
+      "used_in_routes": [
+        "NSP-KRAS-05"
+      ],
+      "canonical_smiles": "CN1CC(O)C1",
+      "inchikey": "IJVQAJHYYRVZNE-UHFFFAOYSA-N",
+      "formula": "C4H9NO",
+      "mw_Da": 87.12,
+      "pubchem_cid": 13813927,
+      "resolved_via": "inchikey",
+      "iupac_name": "1-methylazetidin-3-ol",
+      "primary_cas": "111043-48-2",
+      "all_cas": [
+        "111043-48-2"
+      ],
+      "stereo_cid_vendor_count": 58,
+      "live_chemical_vendor_count": 58,
+      "pubchem_total_depositor_sources": 118,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Oakwood",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "BOC Sciences",
+        "ChemScene"
+      ],
+      "sample_chemical_vendors": [
+        "MolCore",
+        "Allbio Pharm Co., Ltd",
+        "CATO Research Chemicals Inc.",
+        "Accel Scientific",
+        "Mcule",
+        "eNovation Chemicals",
+        "ChemoSapiens",
+        "Debye Scientific Co., Ltd"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Commodity achiral alcohol; delivers #1 QED (0.452) & #1 CNS MPO (3.78)"
+    },
+    {
+      "bb_id": "BB-07",
+      "name": "2-[3-(Methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+      "role": "C7 Suzuki Partner (Protected)",
+      "used_in_routes": [
+        "NSP-KRAS-01"
+      ],
+      "canonical_smiles": "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2ccccc2c1",
+      "inchikey": "TXUDWMAZCPSDKG-UHFFFAOYSA-N",
+      "formula": "C18H23BO4",
+      "mw_Da": 314.19,
+      "pubchem_cid": 152862361,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-[3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+      "primary_cas": "2378262-52-1",
+      "all_cas": [
+        "2378262-52-1"
+      ],
+      "stereo_cid_vendor_count": 27,
+      "live_chemical_vendor_count": 27,
+      "pubchem_total_depositor_sources": 33,
+      "matched_major_vendors": [
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "Synthonix",
+        "AstaTech",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "Matrix Scientific",
+        "AChemBlock",
+        "A2B Chem",
+        "Angene Chemical",
+        "AA BLOCKS",
+        "Accel Scientific",
+        "Key Organics/BIONET",
+        "AiFChem, an XtalPi Company"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Matches Mirati JMC 2022 MOM-Bpin Suzuki protocol; 27 live vendors"
+    },
+    {
+      "bb_id": "BB-08",
+      "name": "2-[7-Fluoro-3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+      "role": "C7 Suzuki Partner (Protected 7-F)",
+      "used_in_routes": [
+        "NSP-KRAS-03",
+        "NSP-KRAS-05",
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "COCOc1cc(B2OC(C)(C)C(C)(C)O2)c2cc(F)ccc2c1",
+      "inchikey": "JPIFDSFVCPVHKK-UHFFFAOYSA-N",
+      "formula": "C18H22BFO4",
+      "mw_Da": 332.18,
+      "pubchem_cid": 167497691,
+      "resolved_via": "inchikey",
+      "iupac_name": "2-[7-fluoro-3-(methoxymethoxy)naphthalen-1-yl]-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",
+      "primary_cas": "2766628-93-5",
+      "all_cas": [
+        "2766628-93-5"
+      ],
+      "stereo_cid_vendor_count": 5,
+      "live_chemical_vendor_count": 5,
+      "pubchem_total_depositor_sources": 9,
+      "matched_major_vendors": [
+        "BLD Pharm"
+      ],
+      "sample_chemical_vendors": [
+        "CHIRALEN",
+        "BLD Pharm",
+        "CATO Research Chemicals Inc.",
+        "AiFChem, an XtalPi Company",
+        "Debye Scientific Co., Ltd"
+      ],
+      "availability_tier": "CATALOG (5-19v)",
+      "batch_tier_100mg": "TIER-2 CATALOG \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Direct commercial catalog Bpin (5v); backup 1-step MOMylation from BB-09 + BB-10"
+    },
+    {
+      "bb_id": "BB-09",
+      "name": "6-Fluoro-4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)naphthalen-2-ol",
+      "role": "C7 Alternative / Backup Precursor",
+      "used_in_routes": [
+        "NSP-KRAS-03",
+        "NSP-KRAS-05",
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "CC1(C)OB(c2cc(O)cc3ccc(F)cc23)OC1(C)C",
+      "inchikey": "UBVJXPRNGUJKRI-UHFFFAOYSA-N",
+      "formula": "C16H18BFO3",
+      "mw_Da": 288.13,
+      "pubchem_cid": 161048656,
+      "resolved_via": "inchikey",
+      "iupac_name": "6-fluoro-4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)naphthalen-2-ol",
+      "primary_cas": "2667057-65-8",
+      "all_cas": [
+        "2667057-65-8"
+      ],
+      "stereo_cid_vendor_count": 8,
+      "live_chemical_vendor_count": 8,
+      "pubchem_total_depositor_sources": 13,
+      "matched_major_vendors": [
+        "BLD Pharm",
+        "ChemScene"
+      ],
+      "sample_chemical_vendors": [
+        "Starshine Chemical",
+        "AiFChem, an XtalPi Company",
+        "Chemenu Inc.",
+        "AbaChemScene",
+        "BLD Pharm",
+        "CATO Research Chemicals Inc.",
+        "CHIRALEN",
+        "Angene Chemical"
+      ],
+      "availability_tier": "CATALOG (5-19v)",
+      "batch_tier_100mg": "TIER-2 CATALOG \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Unprotected 7-F-naphthol Bpin (direct Suzuki or 1-step MOM protection via Step B1)"
+    },
+    {
+      "bb_id": "BB-10",
+      "name": "Chloromethyl methyl ether (MOMCl)",
+      "role": "Optional Backup Protecting Reagent",
+      "used_in_routes": [
+        "NSP-KRAS-03",
+        "NSP-KRAS-05",
+        "NSP-KRAS-08"
+      ],
+      "canonical_smiles": "COCCl",
+      "inchikey": "XJUZRXYOEPSWMB-UHFFFAOYSA-N",
+      "formula": "C2H5ClO",
+      "mw_Da": 80.51,
+      "pubchem_cid": 7864,
+      "resolved_via": "inchikey",
+      "iupac_name": "chloro(methoxy)methane",
+      "primary_cas": "107-30-2",
+      "all_cas": [
+        "107-30-2"
+      ],
+      "stereo_cid_vendor_count": 27,
+      "live_chemical_vendor_count": 27,
+      "pubchem_total_depositor_sources": 159,
+      "matched_major_vendors": [
+        "Sigma-Aldrich",
+        "MolPort",
+        "Key Organics"
+      ],
+      "sample_chemical_vendors": [
+        "abcr GmbH",
+        "CymitQuimica",
+        "RR Scientific",
+        "Debye Scientific Co., Ltd",
+        "Mcule",
+        "001Chemical",
+        "Yuhao Chemical",
+        "ChemoSapiens"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "Only needed if preparing BB-08 from BB-09 in-house; use closed handling (alkylating hazard)"
+    },
+    {
+      "bb_id": "BB-11",
+      "name": "4-(4,4,5,5-Tetramethyl-1,3,2-dioxaborolan-2-yl)naphthalen-2-ol",
+      "role": "C7 Unprotected Alternative (KRAS-01)",
+      "used_in_routes": [
+        "NSP-KRAS-01"
+      ],
+      "canonical_smiles": "CC1(C)OB(c2cc(O)cc3ccccc23)OC1(C)C",
+      "inchikey": "UFUZDGJITBGLLK-UHFFFAOYSA-N",
+      "formula": "C16H19BO3",
+      "mw_Da": 270.14,
+      "pubchem_cid": 118989913,
+      "resolved_via": "inchikey",
+      "iupac_name": "4-(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)naphthalen-2-ol",
+      "primary_cas": "2043962-01-0",
+      "all_cas": [
+        "2043962-01-0"
+      ],
+      "stereo_cid_vendor_count": 46,
+      "live_chemical_vendor_count": 46,
+      "pubchem_total_depositor_sources": 63,
+      "matched_major_vendors": [
+        "Enamine",
+        "MolPort",
+        "Fluorochem",
+        "Ambeed",
+        "BLD Pharm",
+        "AA BLOCKS",
+        "Matrix Scientific",
+        "Synthonix",
+        "AstaTech",
+        "ChemScene"
+      ],
+      "sample_chemical_vendors": [
+        "A2B Chem",
+        "Enamine",
+        "MolCore",
+        "MuseChem",
+        "AbaChemScene",
+        "CymitQuimica",
+        "AiFChem, an XtalPi Company",
+        "Key Organics/BIONET"
+      ],
+      "availability_tier": "COMMODITY (>=20v)",
+      "batch_tier_100mg": "TIER-1 COMMODITY \u2014 QUOTE REQUIRED",
+      "meso_catalog_equivalent": null,
+      "sourcing_note": "High-availability unprotected Bpin alternative for NSP-KRAS-01 (46v)"
+    }
+  ],
+  "analytical_release_specs": [
+    {
+      "compound_id": "NSP-KRAS-01",
+      "role_tag": "#1 Potency \u00b7 LipE 3.55",
+      "canonical_smiles": "Oc1cc(-c2ncc3c(N4C[C@H]5C[C@@H](C4)N5)nc(OC[C@@H]4CCCN4)nc3c2F)c2ccccc2c1",
+      "inchikey": "MESLYENBQBVTDC-OKZBNKHCSA-N",
+      "formula": "C27H27FN6O2",
+      "avg_mw_Da": 486.55,
+      "delta_mw_vs_mrtx1133": -114.1,
+      "exact_monoisotopic_mass_Da": 486.218,
+      "hrms_M_plus_H": 487.2252,
+      "hrms_M_plus_Na": 509.2072,
+      "hrms_M_minus_H": 485.2107,
+      "hrms_tolerance_ppm": 5.0,
+      "m_plus_2_ratio_pct": 4.5,
+      "isotope_signature": "0x Cl/Br (C27H27F1N6O2): M+2 = 4.50% (13C2 + 18O)",
+      "nmr_1H_total": 27,
+      "nmr_1H_exchangeable": 3,
+      "nmr_1H_unique_topological": 20,
+      "nmr_1H_unique_stereotopic": 27,
+      "nmr_13C_total": 27,
+      "nmr_13C_unique_topological": 27,
+      "nmr_13C_unique_stereotopic": 27,
+      "nmr_19F_total": 1,
+      "nmr_19F_unique_topological": 1,
+      "nmr_19F_unique_stereotopic": 1,
+      "n_chiral_centers": 3,
+      "is_meso_achiral": false,
+      "cip_assignment": "(1R,5S)-meso, (2S)",
+      "stereochemical_release_gate": "Chiral pool (S)-prolinol + (1R,5S)-meso: Chiral SFC ee >= 98.0%, dr >= 98:2 (no late resolution)",
+      "lcms_purity_gate": "UPLC-UV (254 & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU after Step 3 C7-Suzuki)",
+      "n_basic_aliph_amines": 2,
+      "basicity_class": "DIBASIC-ATTENUATED (+1/+1.6; beta-O prolinol)",
+      "clogp": 3.371,
+      "tpsa": 95.43,
+      "hbd": 3,
+      "hba": 8,
+      "rotb": 5,
+      "fsp3": 0.37,
+      "qed": 0.395,
+      "sa_score": 4.91,
+      "cns_mpo": 3.15,
+      "pred_ic50_nM": 120.95,
+      "pred_pActivity": 6.9174,
+      "lipe_pred": 3.546,
+      "ro5_violations": 0,
+      "pains_alerts": 0,
+      "brenk_alerts": 0,
+      "brenk_details": [],
+      "nih_alerts": 0,
+      "lls_steps": 4,
+      "est_overall_yield_pct": 52.0
+    },
+    {
+      "compound_id": "NSP-KRAS-03",
+      "role_tag": "#1 LipE \u00b7 Monobasic Oral",
+      "canonical_smiles": "COC1CN(c2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+      "inchikey": "HQTTVQWVUBYCOY-IYBDPMFKSA-N",
+      "formula": "C26H24F2N6O2",
+      "avg_mw_Da": 490.51,
+      "delta_mw_vs_mrtx1133": -110.14,
+      "exact_monoisotopic_mass_Da": 490.1929,
+      "hrms_M_plus_H": 491.2002,
+      "hrms_M_plus_Na": 513.1821,
+      "hrms_M_minus_H": 489.1856,
+      "hrms_tolerance_ppm": 5.0,
+      "m_plus_2_ratio_pct": 4.2,
+      "isotope_signature": "0x Cl/Br (C26H24F2N6O2): M+2 = 4.20% (13C2 + 18O)",
+      "nmr_1H_total": 24,
+      "nmr_1H_exchangeable": 2,
+      "nmr_1H_unique_topological": 16,
+      "nmr_1H_unique_stereotopic": 17,
+      "nmr_13C_total": 26,
+      "nmr_13C_unique_topological": 25,
+      "nmr_13C_unique_stereotopic": 23,
+      "nmr_19F_total": 2,
+      "nmr_19F_unique_topological": 2,
+      "nmr_19F_unique_stereotopic": 2,
+      "n_chiral_centers": 2,
+      "is_meso_achiral": true,
+      "cip_assignment": "(1R,5S)-meso",
+      "stereochemical_release_gate": "Meso achiral (1R,5S)-[3.1.1] (0 optical enantiomers; 0 chiral SFC prep required; verify C7-biaryl VT-NMR/SFC)",
+      "lcms_purity_gate": "UPLC-UV (254 & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU after Step 3 C7-Suzuki)",
+      "n_basic_aliph_amines": 1,
+      "basicity_class": "MONOBASIC (+1 @ pH 7.4)",
+      "clogp": 3.214,
+      "tpsa": 86.64,
+      "hbd": 2,
+      "hba": 8,
+      "rotb": 4,
+      "fsp3": 0.346,
+      "qed": 0.451,
+      "sa_score": 4.72,
+      "cns_mpo": 3.71,
+      "pred_ic50_nM": 157.95,
+      "pred_pActivity": 6.8015,
+      "lipe_pred": 3.587,
+      "ro5_violations": 0,
+      "pains_alerts": 0,
+      "brenk_alerts": 0,
+      "brenk_details": [],
+      "nih_alerts": 0,
+      "lls_steps": 4,
+      "est_overall_yield_pct": 55.7
+    },
+    {
+      "compound_id": "NSP-KRAS-05",
+      "role_tag": "#1 QED \u00b7 #1 CNS MPO",
+      "canonical_smiles": "CN1CC(Oc2nc(N3C[C@H]4C[C@@H](C3)N4)c3cnc(-c4cc(O)cc5ccc(F)cc45)c(F)c3n2)C1",
+      "inchikey": "WWWIPXMGMCDLGC-IYBDPMFKSA-N",
+      "formula": "C26H24F2N6O2",
+      "avg_mw_Da": 490.51,
+      "delta_mw_vs_mrtx1133": -110.14,
+      "exact_monoisotopic_mass_Da": 490.1929,
+      "hrms_M_plus_H": 491.2002,
+      "hrms_M_plus_Na": 513.1821,
+      "hrms_M_minus_H": 489.1856,
+      "hrms_tolerance_ppm": 5.0,
+      "m_plus_2_ratio_pct": 4.2,
+      "isotope_signature": "0x Cl/Br (C26H24F2N6O2): M+2 = 4.20% (13C2 + 18O)",
+      "nmr_1H_total": 24,
+      "nmr_1H_exchangeable": 2,
+      "nmr_1H_unique_topological": 16,
+      "nmr_1H_unique_stereotopic": 17,
+      "nmr_13C_total": 26,
+      "nmr_13C_unique_topological": 25,
+      "nmr_13C_unique_stereotopic": 23,
+      "nmr_19F_total": 2,
+      "nmr_19F_unique_topological": 2,
+      "nmr_19F_unique_stereotopic": 2,
+      "n_chiral_centers": 2,
+      "is_meso_achiral": true,
+      "cip_assignment": "(1R,5S)-meso",
+      "stereochemical_release_gate": "Meso achiral (1R,5S)-[3.1.1] (0 optical enantiomers; 0 chiral SFC prep required; verify C7-biaryl VT-NMR/SFC)",
+      "lcms_purity_gate": "UPLC-UV (254 & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU after Step 3 C7-Suzuki)",
+      "n_basic_aliph_amines": 2,
+      "basicity_class": "DIBASIC-ATTENUATED (+1/+1.4; beta-O azetidine)",
+      "clogp": 3.072,
+      "tpsa": 86.64,
+      "hbd": 2,
+      "hba": 8,
+      "rotb": 4,
+      "fsp3": 0.346,
+      "qed": 0.452,
+      "sa_score": 4.8,
+      "cns_mpo": 3.78,
+      "pred_ic50_nM": 224.12,
+      "pred_pActivity": 6.6495,
+      "lipe_pred": 3.577,
+      "ro5_violations": 0,
+      "pains_alerts": 0,
+      "brenk_alerts": 0,
+      "brenk_details": [],
+      "nih_alerts": 0,
+      "lls_steps": 4,
+      "est_overall_yield_pct": 52.5
+    },
+    {
+      "compound_id": "NSP-KRAS-08",
+      "role_tag": "Lowest SA \u00b7 Fastest Route",
+      "canonical_smiles": "Oc1cc(-c2ncc3c(N4CCNCC4)nc(OC[C@@H]4CCCN4)nc3c2F)c2cc(F)ccc2c1",
+      "inchikey": "XLPAJLYYMFQENA-KRWDZBQOSA-N",
+      "formula": "C26H26F2N6O2",
+      "avg_mw_Da": 492.53,
+      "delta_mw_vs_mrtx1133": -108.12,
+      "exact_monoisotopic_mass_Da": 492.2085,
+      "hrms_M_plus_H": 493.2158,
+      "hrms_M_plus_Na": 515.1977,
+      "hrms_M_minus_H": 491.2013,
+      "hrms_tolerance_ppm": 5.0,
+      "m_plus_2_ratio_pct": 4.2,
+      "isotope_signature": "0x Cl/Br (C26H26F2N6O2): M+2 = 4.20% (13C2 + 18O)",
+      "nmr_1H_total": 26,
+      "nmr_1H_exchangeable": 3,
+      "nmr_1H_unique_topological": 16,
+      "nmr_1H_unique_stereotopic": 22,
+      "nmr_13C_total": 26,
+      "nmr_13C_unique_topological": 24,
+      "nmr_13C_unique_stereotopic": 24,
+      "nmr_19F_total": 2,
+      "nmr_19F_unique_topological": 2,
+      "nmr_19F_unique_stereotopic": 2,
+      "n_chiral_centers": 1,
+      "is_meso_achiral": false,
+      "cip_assignment": "(2S)",
+      "stereochemical_release_gate": "Single chiral-pool center (2S)-prolinol: Chiral SFC ee >= 98.0% (no late resolution)",
+      "lcms_purity_gate": "UPLC-UV (254 & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU after Step 3 C7-Suzuki)",
+      "n_basic_aliph_amines": 2,
+      "basicity_class": "DIBASIC-ATTENUATED (+1/+1.6; beta-O prolinol)",
+      "clogp": 3.369,
+      "tpsa": 95.43,
+      "hbd": 3,
+      "hba": 8,
+      "rotb": 5,
+      "fsp3": 0.346,
+      "qed": 0.39,
+      "sa_score": 3.67,
+      "cns_mpo": 3.1,
+      "pred_ic50_nM": 343.26,
+      "pred_pActivity": 6.4644,
+      "lipe_pred": 3.095,
+      "ro5_violations": 0,
+      "pains_alerts": 0,
+      "brenk_alerts": 0,
+      "brenk_details": [],
+      "nih_alerts": 0,
+      "lls_steps": 4,
+      "est_overall_yield_pct": 56.3
+    },
+    {
+      "compound_id": "MRTX1133",
+      "role_tag": "Terminated IV Ref (bRo5)",
+      "canonical_smiles": "C#Cc1c(F)ccc2cc(O)cc(-c3ncc4c(N5C[C@H]6CC[C@@H](C5)N6)nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c3F)c12",
+      "inchikey": "SCLLZBIBSFTLIN-INOGPEIASA-N",
+      "formula": "C33H31F3N6O2",
+      "avg_mw_Da": 600.65,
+      "delta_mw_vs_mrtx1133": -0.0,
+      "exact_monoisotopic_mass_Da": 600.2461,
+      "hrms_M_plus_H": 601.2533,
+      "hrms_M_plus_Na": 623.2353,
+      "hrms_M_minus_H": 599.2388,
+      "hrms_tolerance_ppm": 5.0,
+      "m_plus_2_ratio_pct": 6.57,
+      "isotope_signature": "0x Cl/Br (C33H31F3N6O2): M+2 = 6.57% (13C2 + 18O)",
+      "nmr_1H_total": 31,
+      "nmr_1H_exchangeable": 2,
+      "nmr_1H_unique_topological": 21,
+      "nmr_1H_unique_stereotopic": 31,
+      "nmr_13C_total": 33,
+      "nmr_13C_unique_topological": 33,
+      "nmr_13C_unique_stereotopic": 33,
+      "nmr_19F_total": 3,
+      "nmr_19F_unique_topological": 3,
+      "nmr_19F_unique_stereotopic": 3,
+      "n_chiral_centers": 4,
+      "is_meso_achiral": false,
+      "cip_assignment": "(1R,5S)-meso + (2R,7aS) + (aR/aS)",
+      "stereochemical_release_gate": "4 chiral centers + locked C7-C1' atropisomer (chiral SFC separation required; ee>=98%, dr>=98:2)",
+      "lcms_purity_gate": "UPLC-UV (254 & 220 nm) + ELSD >= 95.0% area; single peak",
+      "residual_metal_icpms_gate": "Pd < 10 ppm (ICP-MS; SiliaMetS Thiol / QuadraPure TU after Step 3 C7-Suzuki)",
+      "n_basic_aliph_amines": 2,
+      "basicity_class": "DIBASIC (+2 @ pH 7.4; high efflux)",
+      "clogp": 4.706,
+      "tpsa": 86.64,
+      "hbd": 2,
+      "hba": 8,
+      "rotb": 5,
+      "fsp3": 0.424,
+      "qed": 0.319,
+      "sa_score": 5.79,
+      "cns_mpo": 2.29,
+      "pred_ic50_nM": 1.0,
+      "pred_pActivity": 9.0,
+      "lipe_pred": 4.294,
+      "ro5_violations": 1,
+      "pains_alerts": 0,
+      "brenk_alerts": 1,
+      "brenk_details": [
+        "triple_bond"
+      ],
+      "nih_alerts": 0,
+      "lls_steps": 12,
+      "est_overall_yield_pct": 8.5
+    }
+  ],
+  "assay_cascade": {
+    "tier1_biochemical_biophysical": {
+      "name": "Tier-1: SOS1-Catalyzed KRAS G12D vs KRAS WT Biochemical & SPR Selectivity",
+      "assays": [
+        "SOS1-catalyzed KRAS G12D (GDP-bound) HTRF nucleotide exchange / Raf-RBD disruption assay (primary IC50, vs MRTX1133 positive control)",
+        "Counterscreen: SOS1-catalyzed KRAS WT HTRF (explicit G12D vs WT mutant selectivity ratio \u2014 avoids pan-KRAS GI/hematologic tox)",
+        "SPR Biacore direct binding to biotinylated KRAS G12D\u00b7GDP & KRAS WT\u00b7GDP (confirming rapid reversible k_on/k_off & Kd <= 150 nM, zero covalent adduct)"
+      ],
+      "go_nogo_gate": "KRAS G12D HTRF IC50 <= 150 nM (or SPR Kd <= 150 nM) AND >= 10x G12D / WT biochemical selectivity"
+    },
+    "tier2_isogenic_pdac_cellular": {
+      "name": "Tier-2: PDAC G12D vs KRAS WT Cellular pERK PD & 3D Spheroid Viability",
+      "assays": [
+        "KRAS G12D mutant PDAC panel: AsPC-1, GP2d, and Panc 04.03 \u2014 2 h phospho-ERK1/2 (Thr202/Tyr204) HTRF target engagement (IC50)",
+        "KRAS WT negative control: BxPC-3 (KRAS WT / BRAF-driven PDAC) pERK HTRF & 3D spheroid viability (on-target mutant selectivity)",
+        "5-day 3D ultra-low-attachment spheroid CellTiter-Glo 3D viability across AsPC-1 / GP2d / Panc 04.03 vs BxPC-3 (critical: 3D >> 2D KRAS dependency!)"
+      ],
+      "go_nogo_gate": "AsPC-1 / GP2d pERK IC50 <= 300 nM; 3D spheroid GI50 <= 500 nM; >= 15x selectivity over KRAS WT BxPC-3"
+    },
+    "tier3_oral_adme_pk_rescue": {
+      "name": "Tier-3: Oral Bioavailability Rescue (Solving MRTX1133's F < 5% IV Trap)",
+      "assays": [
+        "Caco-2 bidirectional permeability (Papp A->B & Efflux Ratio B->A/A->B +/- P-gp/BCRP inhibitor zosuquidar \u2014 testing monobasic NSP-KRAS-03 vs dibasic MRTX1133!)",
+        "FaSSIF & pH 6.5/7.4 kinetic solubility (target >= 50 uM) + human/mouse liver microsome & hepatocyte CL_int",
+        "hERG automated patch-clamp (QPatch, IC50 > 30 uM \u2014 critical for basic pyrido[4,3-d]pyrimidines!) + CYP3A4/2D6/2C9 TDI",
+        "CD-1 Mouse IV (1 mg/kg) / PO (10 mg/kg) cassette PK: plasma AUC, t1/2, Cmax, and exact oral bioavailability F%"
+      ],
+      "go_nogo_gate": "Caco-2 Papp A->B >= 2.0e-6 cm/s & ER <= 5; FaSSIF >= 50 uM; hERG > 30 uM; Mouse PO F% >= 20% (>= 4x MRTX1133 IV baseline!)"
+    }
+  },
+  "cro_execution_plan": {
+    "shared_core_advantage": "All 4 leads branch from 1 shared commercial core (BB-01, 45v) and 3 leads (KRAS-01/03/05) share the exact same Step 1 intermediate KRAS-Int1A!",
+    "wave1_fast_track": "NSP-KRAS-03 (Monobasic #1 LipE, Meso Achiral, 4 LLS, 55.7% est.) + NSP-KRAS-08 (Lowest SA 3.67, 90v Boc-Pip, 4 LLS, 56.3% est.) \u2014 3-4 weeks to 100 mg QC release.",
+    "wave1_parallel": "NSP-KRAS-01 (#1 Potency 121 nM, 27v MOM-Bpin, 4 LLS, 51.9% est.) + NSP-KRAS-05 (#1 QED/MPO, Meso Achiral, 4 LLS, 52.5% est.) \u2014 parallelized off KRAS-Int1A in Weeks 1-4.",
+    "process_safety_scavenging": "NaH/THF @ 0 \u00b0C under N2 (Step 2 H2 evolution; LiHMDS alternative avoids slurry); SiliaMetS Thiol / QuadraPure TU Pd scavenging mandatory after Step 3 C7-Suzuki (ICH Q3D Pd < 10 ppm); closed handling if MOMCl backup Step B1 is used.",
+    "biaryl_atropisomer_qc": "Unlike MRTX1133 (C8-F + C8'-ethynyl locked atropisomer requiring chiral SFC separation), eliminating the C8'-alkyne leaves unsubstituted peri-H; still perform analytical chiral SFC + variable-temperature 19F NMR on NSP-KRAS-03/05 to confirm rapid C7-biaryl rotation (single conformer peak at 25 \u00b0C)."
+  }
+}

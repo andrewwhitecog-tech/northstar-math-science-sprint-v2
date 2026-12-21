@@ -1,0 +1,120 @@
+{
+  "timestamp_utc": "2026-12-21T17:15:41Z",
+  "campaign": "Campaign #5 Phase 1 \u2014 Integer Factorization & RSA Cryptanalytic Mathematics",
+  "scope_disclosure": "100% synthetic freshly generated public test moduli only; zero live private keys; classical GNFS world record is RSA-250 (829-bit, ~2,700 CPU core-years) and properly generated RSA-2048 remains classically infeasible.",
+  "weak_key_attacks": [
+    {
+      "attack": "Wiener Continued-Fraction (d < N^{1/4}/3)",
+      "modulus_bits": 2048,
+      "d_bits": 480,
+      "convergent_steps": 276,
+      "wall_time_sec": 0.001591,
+      "verified_exact": true
+    },
+    {
+      "attack": "Fermat Close-Prime Difference of Squares",
+      "modulus_bits": 2048,
+      "prime_gap_bits": 500,
+      "iterations": 0,
+      "wall_time_sec": 3.4e-05,
+      "verified_exact": true
+    },
+    {
+      "attack": "Batch-GCD Product/Remainder Tree (Heninger et al.)",
+      "keys_audited": 256,
+      "key_bits": 1024,
+      "compromised_keys_recovered": 4,
+      "wall_time_sec": 0.4401,
+      "verified_exact": true
+    },
+    {
+      "attack": "Pollard p-1 Smooth-Order Factorization",
+      "modulus_bits": 1024,
+      "smoothness_bound_B": 1000,
+      "wall_time_sec": 0.02192,
+      "verified_exact": true
+    },
+    {
+      "attack": "Coppersmith / Howgrave-Graham LLL Partial-Key Exposure",
+      "modulus_bits": 1023,
+      "unknown_lsb_bits_recovered": 140,
+      "lattice_dim": 4,
+      "wall_time_sec": 0.4691,
+      "verified_exact": true
+    }
+  ],
+  "general_balanced_semiprime_benchmarks": [
+    {
+      "bits": 64,
+      "digits": 19,
+      "algorithm": "Pollard Rho (Brent)",
+      "wall_time_sec": 0.055,
+      "verified_exact": true
+    },
+    {
+      "bits": 80,
+      "digits": 24,
+      "algorithm": "Pollard Rho (Brent)",
+      "wall_time_sec": 1.0456,
+      "verified_exact": true
+    },
+    {
+      "bits": 96,
+      "digits": 29,
+      "algorithm": "MPQS (NumPy 1-LP + Exact GF(2))",
+      "wall_time_sec": 0.1939,
+      "verified_exact": true,
+      "mpqs_stats": {
+        "fb_size": 112,
+        "polys_used": 46,
+        "relations": 130,
+        "partials_cached": 639,
+        "nullspace_vecs": 22
+      }
+    },
+    {
+      "bits": 112,
+      "digits": 34,
+      "algorithm": "MPQS (NumPy 1-LP + Exact GF(2))",
+      "wall_time_sec": 0.4723,
+      "verified_exact": true,
+      "mpqs_stats": {
+        "fb_size": 227,
+        "polys_used": 66,
+        "relations": 245,
+        "partials_cached": 1019,
+        "nullspace_vecs": 24
+      }
+    },
+    {
+      "bits": 128,
+      "digits": 39,
+      "algorithm": "MPQS (NumPy 1-LP + Exact GF(2))",
+      "wall_time_sec": 3.2033,
+      "verified_exact": true,
+      "mpqs_stats": {
+        "fb_size": 423,
+        "polys_used": 530,
+        "relations": 441,
+        "partials_cached": 2022,
+        "nullspace_vecs": 23
+      }
+    },
+    {
+      "bits": 144,
+      "digits": 44,
+      "algorithm": "MPQS (NumPy 1-LP + Exact GF(2))",
+      "wall_time_sec": 2.597,
+      "verified_exact": true,
+      "mpqs_stats": {
+        "fb_size": 743,
+        "polys_used": 157,
+        "relations": 761,
+        "partials_cached": 3007,
+        "nullspace_vecs": 25
+      }
+    }
+  ],
+  "total_wall_time_sec": 10.05,
+  "payload_sha256": "a2a6114afb9b1fb4397ad816140ef61f1bf57fbd54f44f90f417625857091db6"
+}

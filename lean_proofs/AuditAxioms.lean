@@ -10,6 +10,8 @@ import NorthStarProofs.Campaign4Mod65536
 import NorthStarProofs.Campaign4Mod262144
 import NorthStarProofs.Campaign4Mod1048576
 import NorthStarProofs.Campaign4Mod4194304
+import NorthStarProofs.Campaign4RamseyAndVdwW16
+import NorthStarProofs.Campaign5RsaCryptanalysis
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -179,3 +181,26 @@ import NorthStarProofs.Campaign4Mod4194304
 #print axioms NorthStarProofs.Campaign4.collatz_mod4194304_shards_pairwise_disjoint
 #print axioms NorthStarProofs.Campaign4.collatz_mod4194304_drop_count_verified
 #print axioms NorthStarProofs.Campaign4.collatz_mod4194304_universal_drop
+
+-- Wave 16 (Sprint v10): Classical Ramsey Theory (R(3,3)..R(4,5) & R(3,3,3)) + Van der Waerden (W(3;3), W(2;4)) — ALL 10 ZERO-AXIOM!
+#print axioms NorthStarProofs.Campaign4.ramsey_R3_3_gt_5
+#print axioms NorthStarProofs.Campaign4.ramsey_R3_4_gt_8
+#print axioms NorthStarProofs.Campaign4.ramsey_R3_5_gt_13
+#print axioms NorthStarProofs.Campaign4.ramsey_R4_4_gt_17
+#print axioms NorthStarProofs.Campaign4.ramsey_R3_6_gt_17
+#print axioms NorthStarProofs.Campaign4.ramsey_R4_5_gt_24
+#print axioms NorthStarProofs.Campaign4.ramsey_R3_3_3_gt_16
+#print axioms NorthStarProofs.Campaign4.vdw_W3_3_gt_26
+#print axioms NorthStarProofs.Campaign4.vdw_W2_4_gt_34
+#print axioms NorthStarProofs.Campaign4.wave16_density_and_scale_bounds
+
+-- Campaign #5 (Phase 1): Integer Factorization & RSA Cryptanalytic Mathematics (+9 Theorems -> 170/170!)
+#print axioms NorthStarProofs.Campaign5.rsa_fermat_difference_of_squares
+#print axioms NorthStarProofs.Campaign5.rsa_common_factor_gcd_break
+#print axioms NorthStarProofs.Campaign5.rsa_wiener_key_equation
+#print axioms NorthStarProofs.Campaign5.rsa_sum_diff_quadratic_recovery
+#print axioms NorthStarProofs.Campaign5.rsa_hastad_e3_cube_root_break
+#print axioms NorthStarProofs.Campaign5.rsa_pollard_p_minus_1_divisibility
+#print axioms NorthStarProofs.Campaign5.rsa_crt_fault_bellcore_attack
+#print axioms NorthStarProofs.Campaign5.rsa_coppersmith_zero_forcing
+#print axioms NorthStarProofs.Campaign5.rsa_synthetic_demo_factorizations_verified

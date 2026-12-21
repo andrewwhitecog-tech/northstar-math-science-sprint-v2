@@ -151,3 +151,32 @@ def test_wave13_sprint_v7_math_frontier() -> None:
     assert f13["infeasible_count"] >= 189
     assert set(range(92, 257)).issubset(set(f13["infeasible_ms"]))
     assert set(range(76, 257, 2)).issubset(set(f13["infeasible_ms"]))
+
+
+def test_wave14_sprint_v8_math_frontier() -> None:
+    aud8 = json.loads((ROOT / "receipts" / "lean4_kernel_audit_wave14_20261220.json").read_text(encoding="utf-8"))
+    assert aud8["audited_theorems_count"] == 141
+    assert aud8["zero_axiom_theorems_count"] == 80
+    assert aud8["banned_axioms_detected"] == []
+    assert aud8["warnings_count"] == 0
+    assert aud8["lake_build_exit_code"] == 0
+    assert aud8["collatz_mod1048576_summary"]["covered_classes"] == 1021248
+
+    es1b = json.loads((ROOT / "receipts" / "wave14_erdos_straus_mod6126120_1B_20261220.json").read_text(encoding="utf-8"))
+    assert es1b["upper_bound"] == 1_000_000_000
+    assert es1b["failures_count"] == 0
+    assert es1b["primes_in_surviving_classes_verified"] == 352610
+    for w in es1b["first_5_witnesses"] + [es1b["largest_verified_prime_witness"]]:
+        p, x, y, z = int(w["p"]), int(w["x"]), int(w["y"]), int(w["z"])
+        assert x > 0 and y > 0 and z > 0
+        assert 4 * x * y * z == p * (y * z + x * z + x * y)
+
+    f14 = json.loads((ROOT / "receipts" / "wave14_frankl_n8_20261220.json").read_text(encoding="utf-8"))
+    assert f14["n"] == 8
+    assert f14["infeasible_count"] >= 192
+    assert set(range(86, 257)).issubset(set(f14["infeasible_ms"]))
+
+    c14 = json.loads((ROOT / "receipts" / "wave14_conway99_symmetric_20261220.json").read_text(encoding="utf-8"))
+    assert c14["total_sat_found"] == 0
+    assert c14["cumulative_conflicts_waves11_12_14"] >= 8_400_000
+    assert c14["cumulative_propagations_waves12_14"] >= 1_600_000_000

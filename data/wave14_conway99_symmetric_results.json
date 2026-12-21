@@ -1,0 +1,399 @@
+{
+  "timestamp_utc": "2026-12-21T10:07:36Z",
+  "wave": 14,
+  "method": "Symmetric 125k-Conflict/Cube CaDiCaL 1.9.5 Coverage Across ALL 42/42 Genuinely Open K_{1,6} Cubes (24 A + 18 B)",
+  "conflict_budget_per_cube": 125000,
+  "truth_first_cube_audit": {
+    "branch_A_valid_cubes": 32,
+    "branch_A_algebraic_unsat": 8,
+    "branch_A_unsat_pct": 25.0,
+    "branch_B_raw_cubes": 32,
+    "branch_B_structural_mp_excluded": 8,
+    "branch_B_valid_cubes": 24,
+    "branch_B_algebraic_unsat": 6,
+    "branch_B_cdcl_new_unsat": 0,
+    "branch_B_valid_unsat_total": 6,
+    "branch_B_valid_unsat_pct": 25.0,
+    "combined_valid_cubes": 56,
+    "combined_valid_unsat": 14,
+    "combined_valid_unsat_pct": 25.0,
+    "raw_64cube_unsat_wave11_plus_12": 22,
+    "branch_A_cdcl_new_unsat": 0
+  },
+  "total_sat_found": 0,
+  "wave14_branchA_open_cubes_pushed": 24,
+  "wave14_conflicts": 3000022,
+  "wave14_propagations": 934350292,
+  "cumulative_conflicts_waves11_12_14": 8400089,
+  "cumulative_propagations_waves12_14": 1608844477,
+  "wave14_wall_time_sec": 1200.88,
+  "branch_A_meta": {
+    "branch": "A",
+    "vars": 13020,
+    "clauses": 30069,
+    "cube_vars": 5
+  },
+  "branch_A_pushed_cube_results": [
+    {
+      "branch": "A",
+      "cube_id": 0,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 126.263,
+      "conflicts": 125001,
+      "propagations": 39694595
+    },
+    {
+      "branch": "A",
+      "cube_id": 1,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 125.687,
+      "conflicts": 125001,
+      "propagations": 39836409
+    },
+    {
+      "branch": "A",
+      "cube_id": 2,
+      "assumptions": [
+        -363,
+        481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 109.363,
+      "conflicts": 125001,
+      "propagations": 38237158
+    },
+    {
+      "branch": "A",
+      "cube_id": 3,
+      "assumptions": [
+        363,
+        481,
+        -601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 127.092,
+      "conflicts": 125001,
+      "propagations": 38388242
+    },
+    {
+      "branch": "A",
+      "cube_id": 4,
+      "assumptions": [
+        -363,
+        -481,
+        601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 238.556,
+      "conflicts": 125000,
+      "propagations": 40364676
+    },
+    {
+      "branch": "A",
+      "cube_id": 5,
+      "assumptions": [
+        363,
+        -481,
+        601,
+        -171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 189.364,
+      "conflicts": 125000,
+      "propagations": 37661856
+    },
+    {
+      "branch": "A",
+      "cube_id": 8,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 229.251,
+      "conflicts": 125000,
+      "propagations": 39178859
+    },
+    {
+      "branch": "A",
+      "cube_id": 9,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 241.759,
+      "conflicts": 125002,
+      "propagations": 40082589
+    },
+    {
+      "branch": "A",
+      "cube_id": 10,
+      "assumptions": [
+        -363,
+        481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 332.121,
+      "conflicts": 125000,
+      "propagations": 38463524
+    },
+    {
+      "branch": "A",
+      "cube_id": 11,
+      "assumptions": [
+        363,
+        481,
+        -601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 362.994,
+      "conflicts": 125000,
+      "propagations": 39587733
+    },
+    {
+      "branch": "A",
+      "cube_id": 12,
+      "assumptions": [
+        -363,
+        -481,
+        601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 297.375,
+      "conflicts": 125004,
+      "propagations": 36755753
+    },
+    {
+      "branch": "A",
+      "cube_id": 13,
+      "assumptions": [
+        363,
+        -481,
+        601,
+        171,
+        -49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 307.332,
+      "conflicts": 125000,
+      "propagations": 36511023
+    },
+    {
+      "branch": "A",
+      "cube_id": 16,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 231.054,
+      "conflicts": 125000,
+      "propagations": 39675597
+    },
+    {
+      "branch": "A",
+      "cube_id": 17,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 256.712,
+      "conflicts": 125000,
+      "propagations": 40646856
+    },
+    {
+      "branch": "A",
+      "cube_id": 18,
+      "assumptions": [
+        -363,
+        481,
+        -601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 199.084,
+      "conflicts": 125001,
+      "propagations": 37138917
+    },
+    {
+      "branch": "A",
+      "cube_id": 19,
+      "assumptions": [
+        363,
+        481,
+        -601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 217.868,
+      "conflicts": 125000,
+      "propagations": 40171185
+    },
+    {
+      "branch": "A",
+      "cube_id": 20,
+      "assumptions": [
+        -363,
+        -481,
+        601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 223.472,
+      "conflicts": 125000,
+      "propagations": 40796251
+    },
+    {
+      "branch": "A",
+      "cube_id": 21,
+      "assumptions": [
+        363,
+        -481,
+        601,
+        -171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 196.659,
+      "conflicts": 125002,
+      "propagations": 37396202
+    },
+    {
+      "branch": "A",
+      "cube_id": 24,
+      "assumptions": [
+        -363,
+        -481,
+        -601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 202.818,
+      "conflicts": 125000,
+      "propagations": 40308266
+    },
+    {
+      "branch": "A",
+      "cube_id": 25,
+      "assumptions": [
+        363,
+        -481,
+        -601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 183.278,
+      "conflicts": 125001,
+      "propagations": 38217212
+    },
+    {
+      "branch": "A",
+      "cube_id": 26,
+      "assumptions": [
+        -363,
+        481,
+        -601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 98.115,
+      "conflicts": 125004,
+      "propagations": 39028551
+    },
+    {
+      "branch": "A",
+      "cube_id": 27,
+      "assumptions": [
+        363,
+        481,
+        -601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 88.194,
+      "conflicts": 125002,
+      "propagations": 38127240
+    },
+    {
+      "branch": "A",
+      "cube_id": 28,
+      "assumptions": [
+        -363,
+        -481,
+        601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 87.205,
+      "conflicts": 125000,
+      "propagations": 39209271
+    },
+    {
+      "branch": "A",
+      "cube_id": 29,
+      "assumptions": [
+        363,
+        -481,
+        601,
+        171,
+        49
+      ],
+      "status": "BUDGET_REACHED",
+      "wall_time_sec": 81.635,
+      "conflicts": 125002,
+      "propagations": 38872327
+    }
+  ],
+  "payload_sha256": "5e6334ad2b1c7b15f612cee5c3bb31caae2bda330254818dbafb96816b589272"
+}

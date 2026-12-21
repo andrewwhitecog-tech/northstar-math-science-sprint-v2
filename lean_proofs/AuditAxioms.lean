@@ -2,10 +2,12 @@ import NorthStarProofs
 import NorthStarProofs.Campaign3Mod360360
 import NorthStarProofs.Campaign3Mod6126120
 import NorthStarProofs.Campaign3FranklN4
+import NorthStarProofs.Campaign3FranklN5
 import NorthStarProofs.Campaign4CollatzAndSchur
 import NorthStarProofs.Campaign4Mod16384
 import NorthStarProofs.Campaign4Mod65536
 import NorthStarProofs.Campaign4Mod262144
+import NorthStarProofs.Campaign4Mod1048576
 
 -- Baseline Phase-1 Theorems
 #print axioms NorthStarProofs.erdos_straus_type_I
@@ -153,3 +155,13 @@ import NorthStarProofs.Campaign4Mod262144
 #print axioms NorthStarProofs.Campaign4.collatz_mod262144_shards_pairwise_disjoint
 #print axioms NorthStarProofs.Campaign4.collatz_mod262144_drop_count_verified
 #print axioms NorthStarProofs.Campaign4.collatz_mod262144_universal_drop
+
+-- Wave 14 (Sprint v8): Frankl Quadrupleton + n = 5 High-Weight + Collatz Mod-1,048,576 (2^20 = 97.3938%)
+#print axioms NorthStarProofs.Campaign3.frankl_quadrupleton_frequency_sum_ge_length
+#print axioms NorthStarProofs.Campaign3.frankl_n5_high_weight_exhaustive
+#print axioms NorthStarProofs.Campaign3.frankl_n5_high_weight_subspace_rfl
+#print axioms NorthStarProofs.Campaign3.frankl_n5_subset_partition_verified
+#print axioms NorthStarProofs.Campaign3.wave14_frontier_scale_identities
+#print axioms NorthStarProofs.Campaign4.collatz_mod1048576_shards_pairwise_disjoint
+#print axioms NorthStarProofs.Campaign4.collatz_mod1048576_drop_count_verified
+#print axioms NorthStarProofs.Campaign4.collatz_mod1048576_universal_drop

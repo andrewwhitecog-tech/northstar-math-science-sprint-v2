@@ -1,0 +1,2825 @@
+{
+  "generated_utc": "2026-12-21T13:20:43.308615+00:00",
+  "sprint": "NorthStar Sprint v8 \u2014 WRN 8PFO & PRMT5-08 3D Physics, 1.0 ns Explicit TIP3P MD & Retrosynthesis",
+  "openmm_version": "8.6.1",
+  "rdkit_version": "2026.09.3",
+  "mission_a_wrn_8pfo": {
+    "ph74_protonation": [
+      {
+        "compound_id": "HRO761_YHC",
+        "input_smiles": "CCc1c(N2CCN(C(=O)c3ncnc(C)c3O)CC2)c(=O)n2nc(C3=CCOCC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "protonated_smiles": "CCc1c(N2CCN(C(=O)c3ncnc(C)c3O)CC2)c(=O)n2nc(C3=CCOCC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "SMILES_pH": "CCc1c(N2CCN(C(=O)c3ncnc(C)c3O)CC2)c(=O)n2nc(C3=CCOCC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "ph": 7.4,
+        "net_charge": 0,
+        "positive_charges": 0,
+        "negative_charges": 0,
+        "is_zwitterion": false,
+        "species_class": "neutral",
+        "cLogP_neutral": 3.334,
+        "ionized_sites": "[]"
+      },
+      {
+        "compound_id": "NSP-WRN-02",
+        "input_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+        "protonated_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+        "SMILES_pH": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+        "ph": 7.4,
+        "net_charge": 0,
+        "positive_charges": 0,
+        "negative_charges": 0,
+        "is_zwitterion": false,
+        "species_class": "neutral",
+        "cLogP_neutral": 3.26,
+        "ionized_sites": "[]"
+      },
+      {
+        "compound_id": "NSP-WRN-04",
+        "input_smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+        "protonated_smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+        "SMILES_pH": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+        "ph": 7.4,
+        "net_charge": 0,
+        "positive_charges": 0,
+        "negative_charges": 0,
+        "is_zwitterion": false,
+        "species_class": "neutral",
+        "cLogP_neutral": 3.37,
+        "ionized_sites": "[]"
+      },
+      {
+        "compound_id": "NSP-WRN-06",
+        "input_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "protonated_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "SMILES_pH": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+        "ph": 7.4,
+        "net_charge": 0,
+        "positive_charges": 0,
+        "negative_charges": 0,
+        "is_zwitterion": false,
+        "species_class": "neutral",
+        "cLogP_neutral": 2.909,
+        "ionized_sites": "[]"
+      },
+      {
+        "compound_id": "NSP-WRN-08",
+        "input_smiles": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+        "protonated_smiles": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+        "SMILES_pH": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+        "ph": 7.4,
+        "net_charge": 0,
+        "positive_charges": 0,
+        "negative_charges": 0,
+        "is_zwitterion": false,
+        "species_class": "neutral",
+        "cLogP_neutral": 3.112,
+        "ionized_sites": "[]"
+      }
+    ],
+    "mmgbsa_5_complex": {
+      "generated_utc": "2026-12-21T10:54:48.460138+00:00",
+      "openmm_version": "8.6.1",
+      "rdkit_version": "2026.09.3",
+      "hardware_governance": {
+        "checked_at_utc": "2026-12-21T10:34:21.000830+00:00",
+        "attempt": 1,
+        "gpus": [
+          {
+            "index": 0,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 99.0,
+            "mem_used_mib": 11875.0,
+            "mem_free_mib": 236.0,
+            "mem_total_mib": 12288.0
+          },
+          {
+            "index": 1,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 0.0,
+            "mem_used_mib": 4910.0,
+            "mem_free_mib": 7201.0,
+            "mem_total_mib": 12288.0
+          }
+        ],
+        "selected_platform": "OpenCL",
+        "selected_properties": {
+          "DeviceIndex": "1",
+          "Precision": "mixed"
+        },
+        "opencl_device_name": "NVIDIA GeForce RTX 3060",
+        "gpu0_untouched": true
+      },
+      "receptor_prep": {
+        "pdb_id": "8PFO",
+        "resolution_A": 1.9,
+        "chain": "A",
+        "residue_range": "523-944",
+        "n_residues": 422,
+        "internal_gaps_filled": {
+          "(0, 51)": [
+            "GLY",
+            "TYR"
+          ],
+          "(0, 234)": [
+            "SER"
+          ]
+        },
+        "missing_sidechains_fixed": 10,
+        "protein_atoms_ph74": 6693,
+        "zn2001_min_dist_to_yhc_A": 8.5,
+        "zn2001_coords_A": [
+          -22.678,
+          6.481,
+          29.828
+        ],
+        "zn2001_coordinating_cys": [
+          908,
+          935,
+          936,
+          939
+        ],
+        "zn2001_disclosure": "Structural Zn 2001 (8.50 A from YHC, Cys908/935/936/939) omitted for exact amber14/ff14SB + implicit/obc2.xml parity."
+      },
+      "protocol_disclosures": {
+        "protonation": "Verified via Open Babel OBPhModel::CorrectForPH(7.4): HRO761 (YHC) and all 4 WRN leads neutral (q=0).",
+        "forcefield": "amber14/protein.ff14SB.xml + OpenFF Sage 2.2.0 (openff-2.2.0.offxml) + implicit/obc2.xml (NoCutoff)",
+        "charges": "AmberTools sqm AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact 0.000000 e.",
+        "snapshots": "20 snapshots per complex across 20 ps sidechain-free OBC2 MD (300 K, k_CA=200 kJ/mol/nm^2)."
+      },
+      "total_wall_s": 1227.5,
+      "ranking": [
+        {
+          "compound_id": "HRO761",
+          "series": "Clinical Ph1 Non-Covalent Ref (8PFO YHC)",
+          "smiles": "CCc1c(N2CCN(C(=O)c3ncnc(C)c3O)CC2)c(=O)n2nc(C3=CCOCC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+          "pred_ic50_nM": null,
+          "pred_pActivity": null,
+          "cip_label": "Achiral",
+          "cip_retention": "20/20",
+          "winning_pose_tag": "8PFO_native_YHC",
+          "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\prepared_poses_8pfo\\HRO761_8pfo_minimized_3d.sdf",
+          "charge_meta": {
+            "charge_method": "rdkit_mmff94",
+            "net_charge_e": 0.0,
+            "raw_charge_drift_e": 0.0,
+            "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+          },
+          "dG_bind_mean_kcal": -78.545,
+          "dG_bind_sd_kcal": 4.291,
+          "dE_vdW_mean_kcal": -89.33,
+          "dE_vdW_sd_kcal": 2.634,
+          "dE_elec_mean_kcal": -85.855,
+          "dE_elec_sd_kcal": 8.035,
+          "dG_GB_mean_kcal": 108.607,
+          "dG_GB_sd_kcal": 6.412,
+          "dG_SA_mean_kcal": -11.967,
+          "dG_SA_sd_kcal": 0.202,
+          "max_abs_bonded_err_kcal": 0.0,
+          "max_nb_identity_err_kcal": 0.00054419,
+          "pocket_contacts_mean_A": {
+            "Cys727": 3.436,
+            "Tyr849": 3.366,
+            "Glu918": 3.362,
+            "Arg910": 3.185,
+            "Arg854": 2.967,
+            "Arg732": 2.881,
+            "Gly827": 3.275,
+            "Arg711": 3.417,
+            "Ala706": 3.638
+          },
+          "wall_s": 87.8,
+          "mmgbsa_rank": 1
+        },
+        {
+          "compound_id": "NSP-WRN-06",
+          "series": "Right-Sized HRO761 Core (-203 Da, 0 Ro5)",
+          "smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+          "pred_ic50_nM": 716.6,
+          "pred_pActivity": 6.145,
+          "cip_label": "Achiral",
+          "cip_retention": "20/20",
+          "winning_pose_tag": "c29_yhc_mcs",
+          "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\prepared_poses_8pfo\\NSP-WRN-06_8pfo_minimized_3d.sdf",
+          "charge_meta": {
+            "charge_method": "rdkit_mmff94",
+            "net_charge_e": 0.0,
+            "raw_charge_drift_e": 0.0,
+            "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+          },
+          "dG_bind_mean_kcal": -54.655,
+          "dG_bind_sd_kcal": 4.591,
+          "dE_vdW_mean_kcal": -62.579,
+          "dE_vdW_sd_kcal": 3.423,
+          "dE_elec_mean_kcal": -55.781,
+          "dE_elec_sd_kcal": 6.947,
+          "dG_GB_mean_kcal": 72.685,
+          "dG_GB_sd_kcal": 3.735,
+          "dG_SA_mean_kcal": -8.981,
+          "dG_SA_sd_kcal": 0.138,
+          "max_abs_bonded_err_kcal": 0.0,
+          "max_nb_identity_err_kcal": 0.00048535,
+          "pocket_contacts_mean_A": {
+            "Cys727": 3.416,
+            "Tyr849": 3.483,
+            "Glu918": 2.959,
+            "Arg910": 3.125,
+            "Arg854": 4.392,
+            "Arg732": 2.91,
+            "Gly827": 5.909,
+            "Arg711": 3.131,
+            "Ala706": 3.988
+          },
+          "wall_s": 252.5,
+          "mmgbsa_rank": 2
+        },
+        {
+          "compound_id": "NSP-WRN-04",
+          "series": "Non-Covalent Cys727-Pocket Pyrimidine",
+          "smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+          "pred_ic50_nM": 325.14,
+          "pred_pActivity": 6.488,
+          "cip_label": "(R)",
+          "cip_retention": "20/20",
+          "winning_pose_tag": "c29_yhc_cf3_ori",
+          "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\prepared_poses_8pfo\\NSP-WRN-04_8pfo_minimized_3d.sdf",
+          "charge_meta": {
+            "charge_method": "rdkit_mmff94",
+            "net_charge_e": 0.0,
+            "raw_charge_drift_e": 0.0,
+            "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+          },
+          "dG_bind_mean_kcal": -32.428,
+          "dG_bind_sd_kcal": 3.722,
+          "dE_vdW_mean_kcal": -58.389,
+          "dE_vdW_sd_kcal": 2.987,
+          "dE_elec_mean_kcal": -41.985,
+          "dE_elec_sd_kcal": 7.181,
+          "dG_GB_mean_kcal": 76.374,
+          "dG_GB_sd_kcal": 4.616,
+          "dG_SA_mean_kcal": -8.428,
+          "dG_SA_sd_kcal": 0.203,
+          "max_abs_bonded_err_kcal": 0.0,
+          "max_nb_identity_err_kcal": 0.00087853,
+          "pocket_contacts_mean_A": {
+            "Cys727": 3.294,
+            "Tyr849": 3.028,
+            "Glu918": 3.952,
+            "Arg910": 3.232,
+            "Arg854": 5.286,
+            "Arg732": 2.906,
+            "Gly827": 10.221,
+            "Arg711": 7.043,
+            "Ala706": 6.822
+          },
+          "wall_s": 230.6,
+          "mmgbsa_rank": 3
+        },
+        {
+          "compound_id": "NSP-WRN-02",
+          "series": "Pyrimidine-Sulfonamide (#1 LipE 3.38)",
+          "smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+          "pred_ic50_nM": 230.92,
+          "pred_pActivity": 6.637,
+          "cip_label": "Achiral",
+          "cip_retention": "20/20",
+          "winning_pose_tag": "c82_pca_s1_r0",
+          "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\prepared_poses_8pfo\\NSP-WRN-02_8pfo_minimized_3d.sdf",
+          "charge_meta": {
+            "charge_method": "rdkit_mmff94",
+            "net_charge_e": 0.0,
+            "raw_charge_drift_e": 0.0,
+            "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+          },
+          "dG_bind_mean_kcal": -29.028,
+          "dG_bind_sd_kcal": 3.439,
+          "dE_vdW_mean_kcal": -56.942,
+          "dE_vdW_sd_kcal": 2.417,
+          "dE_elec_mean_kcal": -32.661,
+          "dE_elec_sd_kcal": 4.026,
+          "dG_GB_mean_kcal": 69.613,
+          "dG_GB_sd_kcal": 3.692,
+          "dG_SA_mean_kcal": -9.038,
+          "dG_SA_sd_kcal": 0.18,
+          "max_abs_bonded_err_kcal": 0.0,
+          "max_nb_identity_err_kcal": 0.00067445,
+          "pocket_contacts_mean_A": {
+            "Cys727": 3.033,
+            "Tyr849": 3.326,
+            "Glu918": 4.861,
+            "Arg910": 4.316,
+            "Arg854": 3.045,
+            "Arg732": 3.7,
+            "Gly827": 4.474,
+            "Arg711": 3.886,
+            "Ala706": 4.565
+          },
+          "wall_s": 238.0,
+          "mmgbsa_rank": 4
+        },
+        {
+          "compound_id": "NSP-WRN-08",
+          "series": "Compact Thiadiazole-Pyrimidine Urea",
+          "smiles": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+          "pred_ic50_nM": 829.13,
+          "pred_pActivity": 6.081,
+          "cip_label": "Achiral",
+          "cip_retention": "20/20",
+          "winning_pose_tag": "c67_cf3_anilide_exact",
+          "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\prepared_poses_8pfo\\NSP-WRN-08_8pfo_minimized_3d.sdf",
+          "charge_meta": {
+            "charge_method": "rdkit_mmff94",
+            "net_charge_e": 0.0,
+            "raw_charge_drift_e": 0.0,
+            "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+          },
+          "dG_bind_mean_kcal": -28.356,
+          "dG_bind_sd_kcal": 2.913,
+          "dE_vdW_mean_kcal": -50.736,
+          "dE_vdW_sd_kcal": 1.746,
+          "dE_elec_mean_kcal": -30.241,
+          "dE_elec_sd_kcal": 7.162,
+          "dG_GB_mean_kcal": 59.959,
+          "dG_GB_sd_kcal": 5.816,
+          "dG_SA_mean_kcal": -7.338,
+          "dG_SA_sd_kcal": 0.145,
+          "max_abs_bonded_err_kcal": 0.0,
+          "max_nb_identity_err_kcal": 0.00066447,
+          "pocket_contacts_mean_A": {
+            "Cys727": 3.089,
+            "Tyr849": 3.296,
+            "Glu918": 4.393,
+            "Arg910": 3.099,
+            "Arg854": 3.141,
+            "Arg732": 3.8,
+            "Gly827": 6.267,
+            "Arg711": 7.354,
+            "Ala706": 8.172
+          },
+          "wall_s": 400.9,
+          "mmgbsa_rank": 5
+        }
+      ]
+    },
+    "md_1ns_nsp_wrn_02": {
+      "compound_id": "NSP-WRN-02",
+      "generated_utc": "2026-12-21T12:44:02.741884+00:00",
+      "openmm_version": "8.6.1",
+      "rdkit_version": "2026.09.3",
+      "hardware_governance": {
+        "checked_at_utc": "2026-12-21T11:04:38.664896+00:00",
+        "attempt": 8,
+        "gpus": [
+          {
+            "index": 0,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 13.0,
+            "mem_used_mib": 7908.0,
+            "mem_free_mib": 4203.0,
+            "mem_total_mib": 12288.0
+          },
+          {
+            "index": 1,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 2.0,
+            "mem_used_mib": 9116.0,
+            "mem_free_mib": 2995.0,
+            "mem_total_mib": 12288.0
+          }
+        ],
+        "selected_platform": "OpenCL",
+        "selected_properties": {
+          "DeviceIndex": "1",
+          "Precision": "mixed"
+        },
+        "opencl_device_name": "NVIDIA GeForce RTX 3060",
+        "gpu0_untouched": true
+      },
+      "system_setup": {
+        "receptor": "8PFO Human WRN D1-D2 RecA + Zn-binding core (Chain A, res 523-944, 422 res, 0 gaps)",
+        "total_atoms": 90831,
+        "n_waters_total": 27977,
+        "n_cryst_waters_retained": 18,
+        "n_na_ions": 76,
+        "n_cl_ions": 82,
+        "hmr_mass_amu": 3.0,
+        "dt_fs": 4.0,
+        "nvt_ps": 20.0,
+        "npt_eq_ps": 30.0,
+        "prod_ps": 1000.0,
+        "prod_steps": 250000,
+        "n_frames": 200,
+        "stride_ps": 5.0,
+        "charge_disclosure": "AmberTools sqm unavailable; RDKit MMFF94 partial charges normalized to exact 0.000000 e with OpenFF Sage 2.2.0.",
+        "lig_charge_meta": {
+          "charge_method": "rdkit_mmff94",
+          "net_charge_e": 0.0,
+          "raw_charge_drift_e": 0.0
+        }
+      },
+      "summary_metrics": {
+        "lig_rmsd_A": {
+          "mean": 1.888,
+          "sd": 0.193,
+          "min": 1.249,
+          "max": 2.287,
+          "second_half_mean": 1.969
+        },
+        "lig_int_rmsd_A": {
+          "mean": 1.428,
+          "sd": 0.239,
+          "min": 0.734,
+          "max": 1.847,
+          "second_half_mean": 1.548
+        },
+        "pocket_ca_rmsd_A": {
+          "mean": 1.086,
+          "sd": 0.16,
+          "min": 0.51,
+          "max": 1.485,
+          "second_half_mean": 1.146
+        },
+        "full_ca_rmsd_A": {
+          "mean": 1.446,
+          "sd": 0.243,
+          "min": 0.64,
+          "max": 1.99,
+          "second_half_mean": 1.614
+        },
+        "density_g_cm3": {
+          "mean": 1.015,
+          "sd": 0.002,
+          "min": 1.009,
+          "max": 1.019,
+          "second_half_mean": 1.015
+        },
+        "temp_K": {
+          "mean": 300.986,
+          "sd": 0.925,
+          "min": 298.6,
+          "max": 303.46,
+          "second_half_mean": 300.873
+        },
+        "cip_label": "Achiral",
+        "cip_lig_passed": "200/200",
+        "mean_first_shell_waters": 3.32,
+        "mean_active_bridge_waters": 3.0,
+        "prod_wall_s": 4780.4,
+        "total_wall_s": 6016.5,
+        "throughput_ns_per_day": 18.07
+      },
+      "contact_summary": {
+        "Cys727": {
+          "mean": 3.267,
+          "sd": 0.188,
+          "min": 2.835,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Tyr849": {
+          "mean": 3.322,
+          "sd": 0.143,
+          "min": 2.967,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Glu918": {
+          "mean": 6.249,
+          "sd": 0.436,
+          "min": 4.984,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 0.0,
+          "occ_le_4_0A_pct": 0.0,
+          "occ_le_4_5A_pct": 0.0
+        },
+        "Arg910": {
+          "mean": 6.06,
+          "sd": 0.529,
+          "min": 4.78,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 0.0,
+          "occ_le_4_5A_pct": 0.0
+        },
+        "Arg854": {
+          "mean": 2.98,
+          "sd": 0.17,
+          "min": 2.697,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 97.5,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Arg732": {
+          "mean": 6.583,
+          "sd": 0.311,
+          "min": 5.467,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 0.0,
+          "occ_le_4_0A_pct": 0.0,
+          "occ_le_4_5A_pct": 0.0
+        },
+        "Gly827": {
+          "mean": 5.354,
+          "sd": 0.677,
+          "min": 3.05,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 2.0,
+          "occ_le_4_0A_pct": 4.5,
+          "occ_le_4_5A_pct": 10.5
+        },
+        "Arg711": {
+          "mean": 6.162,
+          "sd": 0.395,
+          "min": 5.127,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 0.0,
+          "occ_le_4_0A_pct": 0.0,
+          "occ_le_4_5A_pct": 0.0
+        },
+        "Ala706": {
+          "mean": 5.062,
+          "sd": 0.929,
+          "min": 2.977,
+          "threshold_A": 4.5,
+          "occ_le_4_5A_pct": 28.0,
+          "occ_le_4_0A_pct": 14.5
+        }
+      },
+      "top_water_bridges": [
+        {
+          "residue": "Gln850",
+          "frames": 151,
+          "occupancy_pct": 75.5,
+          "mean_leg_dist_A": 3.028
+        },
+        {
+          "residue": "Ile725",
+          "frames": 147,
+          "occupancy_pct": 73.5,
+          "mean_leg_dist_A": 2.843
+        },
+        {
+          "residue": "Cys727",
+          "frames": 141,
+          "occupancy_pct": 70.5,
+          "mean_leg_dist_A": 2.958
+        },
+        {
+          "residue": "Lys555",
+          "frames": 86,
+          "occupancy_pct": 43.0,
+          "mean_leg_dist_A": 2.998
+        },
+        {
+          "residue": "Arg857",
+          "frames": 86,
+          "occupancy_pct": 43.0,
+          "mean_leg_dist_A": 3.05
+        },
+        {
+          "residue": "Gly825",
+          "frames": 71,
+          "occupancy_pct": 35.5,
+          "mean_leg_dist_A": 2.966
+        },
+        {
+          "residue": "Arg732",
+          "frames": 57,
+          "occupancy_pct": 28.5,
+          "mean_leg_dist_A": 3.012
+        },
+        {
+          "residue": "Arg910",
+          "frames": 56,
+          "occupancy_pct": 28.0,
+          "mean_leg_dist_A": 3.02
+        },
+        {
+          "residue": "Gly827",
+          "frames": 54,
+          "occupancy_pct": 27.0,
+          "mean_leg_dist_A": 3.066
+        },
+        {
+          "residue": "Arg854",
+          "frames": 49,
+          "occupancy_pct": 24.5,
+          "mean_leg_dist_A": 3.022
+        },
+        {
+          "residue": "Ile828",
+          "frames": 45,
+          "occupancy_pct": 22.5,
+          "mean_leg_dist_A": 3.128
+        },
+        {
+          "residue": "Glu846",
+          "frames": 13,
+          "occupancy_pct": 6.5,
+          "mean_leg_dist_A": 2.854
+        }
+      ],
+      "representative_pdb": {
+        "frame": 190,
+        "time_ps": 950.0,
+        "local_path": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\WRN_8PFO_NSP_WRN_02_1ns_tip3p_rep.pdb",
+        "brain_path": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\WRN_8PFO_NSP_WRN_02_1ns_tip3p_rep.pdb",
+        "total_atoms_in_rep_pdb": 6790,
+        "n_bridging_waters_retained": 16
+      }
+    },
+    "md_1ns_nsp_wrn_06": {
+      "compound_id": "NSP-WRN-06",
+      "generated_utc": "2026-12-21T13:20:27.881718+00:00",
+      "openmm_version": "8.6.1",
+      "rdkit_version": "2026.09.3",
+      "hardware_governance": {
+        "checked_at_utc": "2026-12-21T12:44:02.845047+00:00",
+        "attempt": 1,
+        "gpus": [
+          {
+            "index": 0,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 87.0,
+            "mem_used_mib": 3724.0,
+            "mem_free_mib": 8387.0,
+            "mem_total_mib": 12288.0
+          },
+          {
+            "index": 1,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 12.0,
+            "mem_used_mib": 4827.0,
+            "mem_free_mib": 7284.0,
+            "mem_total_mib": 12288.0
+          }
+        ],
+        "selected_platform": "OpenCL",
+        "selected_properties": {
+          "DeviceIndex": "1",
+          "Precision": "mixed"
+        },
+        "opencl_device_name": "NVIDIA GeForce RTX 3060",
+        "gpu0_untouched": true
+      },
+      "system_setup": {
+        "receptor": "8PFO Human WRN D1-D2 RecA + Zn-binding core (Chain A, res 523-944, 422 res, 0 gaps)",
+        "total_atoms": 90829,
+        "n_waters_total": 27974,
+        "n_cryst_waters_retained": 15,
+        "n_na_ions": 76,
+        "n_cl_ions": 82,
+        "hmr_mass_amu": 3.0,
+        "dt_fs": 4.0,
+        "nvt_ps": 20.0,
+        "npt_eq_ps": 30.0,
+        "prod_ps": 1000.0,
+        "prod_steps": 250000,
+        "n_frames": 200,
+        "stride_ps": 5.0,
+        "charge_disclosure": "AmberTools sqm unavailable; RDKit MMFF94 partial charges normalized to exact 0.000000 e with OpenFF Sage 2.2.0.",
+        "lig_charge_meta": {
+          "charge_method": "rdkit_mmff94",
+          "net_charge_e": 0.0,
+          "raw_charge_drift_e": 0.0
+        }
+      },
+      "summary_metrics": {
+        "lig_rmsd_A": {
+          "mean": 0.852,
+          "sd": 0.19,
+          "min": 0.365,
+          "max": 1.332,
+          "second_half_mean": 0.926
+        },
+        "lig_int_rmsd_A": {
+          "mean": 0.657,
+          "sd": 0.179,
+          "min": 0.243,
+          "max": 1.074,
+          "second_half_mean": 0.691
+        },
+        "pocket_ca_rmsd_A": {
+          "mean": 1.043,
+          "sd": 0.16,
+          "min": 0.405,
+          "max": 1.415,
+          "second_half_mean": 1.1
+        },
+        "full_ca_rmsd_A": {
+          "mean": 1.303,
+          "sd": 0.219,
+          "min": 0.631,
+          "max": 1.782,
+          "second_half_mean": 1.353
+        },
+        "density_g_cm3": {
+          "mean": 1.015,
+          "sd": 0.002,
+          "min": 1.012,
+          "max": 1.019,
+          "second_half_mean": 1.015
+        },
+        "temp_K": {
+          "mean": 300.918,
+          "sd": 0.987,
+          "min": 298.82,
+          "max": 303.65,
+          "second_half_mean": 300.872
+        },
+        "cip_label": "Achiral",
+        "cip_lig_passed": "200/200",
+        "mean_first_shell_waters": 3.31,
+        "mean_active_bridge_waters": 3.02,
+        "prod_wall_s": 2004.4,
+        "total_wall_s": 2185.0,
+        "throughput_ns_per_day": 43.11
+      },
+      "contact_summary": {
+        "Cys727": {
+          "mean": 3.444,
+          "sd": 0.18,
+          "min": 2.997,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 99.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Tyr849": {
+          "mean": 3.356,
+          "sd": 0.248,
+          "min": 2.868,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 99.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Glu918": {
+          "mean": 4.33,
+          "sd": 1.168,
+          "min": 2.609,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 36.5,
+          "occ_le_4_0A_pct": 36.5,
+          "occ_le_4_5A_pct": 38.0
+        },
+        "Arg910": {
+          "mean": 3.26,
+          "sd": 0.344,
+          "min": 2.656,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 96.5,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Arg854": {
+          "mean": 4.376,
+          "sd": 0.402,
+          "min": 2.965,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 1.0,
+          "occ_le_4_0A_pct": 16.5,
+          "occ_le_4_5A_pct": 65.5
+        },
+        "Arg732": {
+          "mean": 2.863,
+          "sd": 0.107,
+          "min": 2.601,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 100.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Gly827": {
+          "mean": 6.967,
+          "sd": 0.665,
+          "min": 5.152,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 0.0,
+          "occ_le_4_0A_pct": 0.0,
+          "occ_le_4_5A_pct": 0.0
+        },
+        "Arg711": {
+          "mean": 3.827,
+          "sd": 0.811,
+          "min": 2.77,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 43.0,
+          "occ_le_4_0A_pct": 69.5,
+          "occ_le_4_5A_pct": 81.5
+        },
+        "Ala706": {
+          "mean": 5.024,
+          "sd": 0.694,
+          "min": 3.063,
+          "threshold_A": 4.5,
+          "occ_le_4_5A_pct": 23.5,
+          "occ_le_4_0A_pct": 5.5
+        }
+      },
+      "top_water_bridges": [
+        {
+          "residue": "Arg854",
+          "frames": 190,
+          "occupancy_pct": 95.0,
+          "mean_leg_dist_A": 2.883
+        },
+        {
+          "residue": "Glu918",
+          "frames": 153,
+          "occupancy_pct": 76.5,
+          "mean_leg_dist_A": 2.935
+        },
+        {
+          "residue": "Gly825",
+          "frames": 152,
+          "occupancy_pct": 76.0,
+          "mean_leg_dist_A": 3.009
+        },
+        {
+          "residue": "Arg711",
+          "frames": 93,
+          "occupancy_pct": 46.5,
+          "mean_leg_dist_A": 3.006
+        },
+        {
+          "residue": "Gln850",
+          "frames": 92,
+          "occupancy_pct": 46.0,
+          "mean_leg_dist_A": 2.98
+        },
+        {
+          "residue": "Phe730",
+          "frames": 92,
+          "occupancy_pct": 46.0,
+          "mean_leg_dist_A": 3.086
+        },
+        {
+          "residue": "Tyr849",
+          "frames": 55,
+          "occupancy_pct": 27.5,
+          "mean_leg_dist_A": 3.071
+        },
+        {
+          "residue": "Cys727",
+          "frames": 44,
+          "occupancy_pct": 22.0,
+          "mean_leg_dist_A": 3.043
+        },
+        {
+          "residue": "Gly729",
+          "frames": 31,
+          "occupancy_pct": 15.5,
+          "mean_leg_dist_A": 3.29
+        },
+        {
+          "residue": "Ile828",
+          "frames": 27,
+          "occupancy_pct": 13.5,
+          "mean_leg_dist_A": 3.183
+        },
+        {
+          "residue": "Ile725",
+          "frames": 25,
+          "occupancy_pct": 12.5,
+          "mean_leg_dist_A": 3.08
+        },
+        {
+          "residue": "Gly827",
+          "frames": 18,
+          "occupancy_pct": 9.0,
+          "mean_leg_dist_A": 3.209
+        }
+      ],
+      "representative_pdb": {
+        "frame": 110,
+        "time_ps": 550.0,
+        "local_path": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\wrn_8pfo\\WRN_8PFO_NSP_WRN_06_1ns_tip3p_rep.pdb",
+        "brain_path": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\WRN_8PFO_NSP_WRN_06_1ns_tip3p_rep.pdb",
+        "total_atoms_in_rep_pdb": 6773,
+        "n_bridging_waters_retained": 8
+      }
+    },
+    "retrosynthesis_and_admet": {
+      "generated_utc": "2026-12-21T09:33:41.277526+00:00",
+      "retrosynthesis": {
+        "NSP-WRN-02": {
+          "route_name": "Convergent Pyrimidine-2-Sulfonamide Route",
+          "target_id": "NSP-WRN-02",
+          "target_canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+          "target_formula": "C21H16F3N5O3S",
+          "target_cip_centers": [],
+          "n_steps_total": 5,
+          "n_steps_lls": 4,
+          "all_steps_atom_balanced": true,
+          "final_structure_exact_match": true,
+          "estimated_lls_overall_yield_pct": 54.0,
+          "steps": [
+            {
+              "step": 1,
+              "branch": "Fragment A (Pyrimidine Core, LLS-1)",
+              "in_lls": true,
+              "name": "Claisen Trifluoroacetylation of 4-Acetylbenzonitrile",
+              "reactants": [
+                "CC(=O)c1ccc(C#N)cc1",
+                "CCOC(=O)C(F)(F)F"
+              ],
+              "reactant_names": [
+                "4-Acetylbenzonitrile",
+                "Ethyl trifluoroacetate"
+              ],
+              "product": "N#Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1",
+              "product_name": "4-(4,4,4-Trifluoro-3-oxobutanoyl)benzonitrile",
+              "byproducts": [
+                "CCO"
+              ],
+              "byproduct_names": [
+                "EtOH"
+              ],
+              "conditions": "NaOMe (1.3 eq), MTBE or THF, 0 -> 25 C, 12 h; aq. HCl quench",
+              "precedent": "Standard aryl-CF3 1,3-diketone Claisen synthesis (WO2024/118890; CHEMBL6143539 series)",
+              "lit_yield_est_pct": 88,
+              "expected_cip": [],
+              "product_canonical_smiles": "N#Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1",
+              "product_formula": "C11H6F3NO2",
+              "reactant_formulas": [
+                "C9H7NO",
+                "C4H5F3O2"
+              ],
+              "byproduct_formulas": [
+                "C2H6O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 3,
+                "N": 1,
+                "H": 12,
+                "F": 3
+              },
+              "rhs_counts": {
+                "N": 1,
+                "C": 13,
+                "O": 3,
+                "F": 3,
+                "H": 12
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 84.0,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 2,
+              "branch": "Fragment A (Pyrimidine Core, LLS-2)",
+              "in_lls": true,
+              "name": "Thiourea Cyclocondensation to 6-CF3-Pyrimidine-2-thiol",
+              "reactants": [
+                "N#Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1",
+                "NC(=S)N"
+              ],
+              "reactant_names": [
+                "4-(4,4,4-Trifluoro-3-oxobutanoyl)benzonitrile",
+                "Thiourea"
+              ],
+              "product": "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S)n2)cc1",
+              "product_name": "4-(2-Mercapto-6-(trifluoromethyl)pyrimidin-4-yl)benzonitrile",
+              "byproducts": [
+                "O",
+                "O"
+              ],
+              "byproduct_names": [
+                "2 H2O"
+              ],
+              "conditions": "Conc. HCl (cat.) / EtOH, reflux, 16 h (or AcOH, 110 C)",
+              "precedent": "Classic 4-aryl-6-CF3-pyrimidine-2-thiol condensation (J. Heterocycl. Chem.; WO2024/118890)",
+              "lit_yield_est_pct": 84,
+              "expected_cip": [],
+              "product_canonical_smiles": "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S)n2)cc1",
+              "product_formula": "C12H6F3N3S",
+              "reactant_formulas": [
+                "C11H6F3NO2",
+                "CH4N2S"
+              ],
+              "byproduct_formulas": [
+                "H2O",
+                "H2O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 3,
+                "C": 12,
+                "O": 2,
+                "F": 3,
+                "H": 10,
+                "S": 1
+              },
+              "rhs_counts": {
+                "N": 3,
+                "C": 12,
+                "F": 3,
+                "S": 1,
+                "H": 10,
+                "O": 2
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 88.6,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 3,
+              "branch": "Fragment A (Sulfonyl Chloride, LLS-3)",
+              "in_lls": true,
+              "name": "Oxidative Chlorination to Pyrimidine-2-sulfonyl Chloride",
+              "reactants": [
+                "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S)n2)cc1",
+                "ClCl",
+                "ClCl",
+                "ClCl",
+                "O",
+                "O"
+              ],
+              "reactant_names": [
+                "4-(2-Mercapto-6-(trifluoromethyl)pyrimidin-4-yl)benzonitrile",
+                "3 Cl2 (equiv. from NaOCl/HCl)",
+                "2 H2O"
+              ],
+              "product": "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S(=O)(=O)Cl)n2)cc1",
+              "product_name": "4-(4-Cyanophenyl)-6-(trifluoromethyl)pyrimidine-2-sulfonyl chloride",
+              "byproducts": [
+                "Cl",
+                "Cl",
+                "Cl",
+                "Cl",
+                "Cl"
+              ],
+              "byproduct_names": [
+                "5 HCl"
+              ],
+              "conditions": "Aq. NaOCl (6 eq) / 2 M HCl in CH2Cl2, -5 -> 0 C, 45 min (or NCS/HCl in MeCN)",
+              "precedent": "Wright & Hallstrom heteroaryl thiol oxidative chlorination (J. Org. Chem. 2006, 71, 1080)",
+              "lit_yield_est_pct": 85,
+              "expected_cip": [],
+              "product_canonical_smiles": "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S(=O)(=O)Cl)n2)cc1",
+              "product_formula": "C12H5ClF3N3O2S",
+              "reactant_formulas": [
+                "C12H6F3N3S",
+                "Cl2",
+                "Cl2",
+                "Cl2",
+                "H2O",
+                "H2O"
+              ],
+              "byproduct_formulas": [
+                "HCl",
+                "HCl",
+                "HCl",
+                "HCl",
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 3,
+                "C": 12,
+                "F": 3,
+                "S": 1,
+                "H": 10,
+                "Cl": 6,
+                "O": 2
+              },
+              "rhs_counts": {
+                "N": 3,
+                "C": 12,
+                "F": 3,
+                "S": 1,
+                "O": 2,
+                "Cl": 6,
+                "H": 10
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 65.6,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 4,
+              "branch": "Fragment B (Parallel Glycinamide)",
+              "in_lls": false,
+              "name": "Glycinamide Synthesis (2-Amino-N-(p-tolyl)acetamide via Boc-Gly/HATU + HCl)",
+              "reactants": [
+                "NCC(=O)O",
+                "Cc1ccc(N)cc1"
+              ],
+              "reactant_names": [
+                "Glycine (as N-Boc-Gly-OH, net deprotected)",
+                "p-Toluidine"
+              ],
+              "product": "Cc1ccc(NC(=O)CN)cc1",
+              "product_name": "2-Amino-N-(p-tolyl)acetamide (CAS 13493-43-1)",
+              "byproducts": [
+                "O"
+              ],
+              "byproduct_names": [
+                "H2O"
+              ],
+              "conditions": "1) Boc-Gly-OH, HATU, DIPEA, DMF; 2) 4 M HCl/dioxane (or bulk commercial reagent)",
+              "precedent": "Standard Boc-glycine anilide synthesis (CHEMBL6143539 WRN sulfonamide series)",
+              "lit_yield_est_pct": 91,
+              "expected_cip": [],
+              "rxn_smarts": "[C:1](=[O:2])[OH].[N;H2:3][c:4]>>[C:1](=[O:2])[NH:3][c:4]",
+              "product_canonical_smiles": "Cc1ccc(NC(=O)CN)cc1",
+              "product_formula": "C9H12N2O",
+              "reactant_formulas": [
+                "C2H5NO2",
+                "C7H9N"
+              ],
+              "byproduct_formulas": [
+                "H2O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 2,
+                "C": 9,
+                "O": 2,
+                "H": 14
+              },
+              "rhs_counts": {
+                "C": 9,
+                "N": 2,
+                "O": 2,
+                "H": 14
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 90.1,
+              "rxn_smarts_verified": true
+            },
+            {
+              "step": 5,
+              "branch": "Convergent Coupling (LLS-4)",
+              "in_lls": true,
+              "name": "Convergent Sulfonamidation -> NSP-WRN-02",
+              "reactants": [
+                "N#Cc1ccc(-c2cc(C(F)(F)F)nc(S(=O)(=O)Cl)n2)cc1",
+                "Cc1ccc(NC(=O)CN)cc1"
+              ],
+              "reactant_names": [
+                "Pyrimidine-2-sulfonyl chloride",
+                "2-Amino-N-(p-tolyl)acetamide"
+              ],
+              "product": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+              "product_name": "NSP-WRN-02 (Pyrimidine-Sulfonamide Champion, Pred IC50 = 231 nM, LipE 3.38)",
+              "byproducts": [
+                "Cl"
+              ],
+              "byproduct_names": [
+                "HCl (scavenged by DIPEA)"
+              ],
+              "conditions": "DIPEA (2.5 eq), CH2Cl2, 0 -> 25 C, 2 h",
+              "precedent": "Pyrimidine-2-sulfonamide assembly (CHEMBL6143539 / WRN patent series)",
+              "lit_yield_est_pct": 86,
+              "expected_cip": [],
+              "rxn_smarts": "[S:1](=[O:2])(=[O:3])[Cl].[N;H2:4][C:5]>>[S:1](=[O:2])(=[O:3])[NH:4][C:5]",
+              "product_canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+              "product_formula": "C21H16F3N5O3S",
+              "reactant_formulas": [
+                "C12H5ClF3N3O2S",
+                "C9H12N2O"
+              ],
+              "byproduct_formulas": [
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 5,
+                "C": 21,
+                "F": 3,
+                "S": 1,
+                "O": 3,
+                "Cl": 1,
+                "H": 17
+              },
+              "rhs_counts": {
+                "C": 21,
+                "N": 5,
+                "O": 3,
+                "S": 1,
+                "F": 3,
+                "H": 17,
+                "Cl": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 92.9,
+              "rxn_smarts_verified": true
+            }
+          ]
+        },
+        "NSP-WRN-06": {
+          "route_name": "Concise Novartis-Adapted Right-Sized HRO761 Route",
+          "target_id": "NSP-WRN-06",
+          "target_canonical_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+          "target_formula": "C21H22ClF3N6O3",
+          "target_cip_centers": [],
+          "n_steps_total": 4,
+          "n_steps_lls": 3,
+          "all_steps_atom_balanced": true,
+          "final_structure_exact_match": true,
+          "estimated_lls_overall_yield_pct": 61.3,
+          "steps": [
+            {
+              "step": 1,
+              "branch": "Fragment A (Triazolopyrimidinone, LLS-1)",
+              "in_lls": true,
+              "name": "SN2 Morpholine Substitution of Ethyl 2-Bromo-3-oxopentanoate",
+              "reactants": [
+                "CCC(=O)C(Br)C(=O)OCC",
+                "C1COCCN1"
+              ],
+              "reactant_names": [
+                "Ethyl 2-bromo-3-oxopentanoate",
+                "Morpholine"
+              ],
+              "product": "CCC(=O)C(N1CCOCC1)C(=O)OCC",
+              "product_name": "Ethyl 2-morpholino-3-oxopentanoate",
+              "byproducts": [
+                "Br"
+              ],
+              "byproduct_names": [
+                "HBr (scavenged by K2CO3)"
+              ],
+              "conditions": "K2CO3 (1.5 eq), MeCN, 0 -> 25 C, 4 h",
+              "precedent": "Novartis HRO761 alpha-amino-beta-ketoester prep (Ferretti et al. Nature 2024; WO2022/249060)",
+              "lit_yield_est_pct": 89,
+              "expected_cip": [
+                "?"
+              ],
+              "rxn_smarts": "[C:1]([Br])[C:2](=O).[N;H1:3]1[C:4][C:5][O:6][C:7][C:8]1>>[C:1]([N:3]1[C:4][C:5][O:6][C:7][C:8]1)[C:2](=O)",
+              "product_canonical_smiles": "CCOC(=O)C(C(=O)CC)N1CCOCC1",
+              "product_formula": "C11H19NO4",
+              "reactant_formulas": [
+                "C7H11BrO3",
+                "C4H9NO"
+              ],
+              "byproduct_formulas": [
+                "HBr"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 11,
+                "O": 4,
+                "Br": 1,
+                "H": 20,
+                "N": 1
+              },
+              "rhs_counts": {
+                "C": 11,
+                "O": 4,
+                "N": 1,
+                "H": 20,
+                "Br": 1
+              },
+              "product_cip_centers": [
+                {
+                  "atom_idx": 4,
+                  "cip": "?"
+                }
+              ],
+              "atom_economy_pct": 73.9,
+              "rxn_smarts_verified": true
+            },
+            {
+              "step": 2,
+              "branch": "Fragment A (Triazolopyrimidinone, LLS-2)",
+              "in_lls": true,
+              "name": "Triazolopyrimidinone Cyclocondensation with 3-Amino-5-methyl-1,2,4-triazole",
+              "reactants": [
+                "CCC(=O)C(N1CCOCC1)C(=O)OCC",
+                "Cc1nc(N)[nH]n1"
+              ],
+              "reactant_names": [
+                "Ethyl 2-morpholino-3-oxopentanoate",
+                "5-Methyl-1H-1,2,4-triazol-3-amine"
+              ],
+              "product": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2[nH]1",
+              "product_name": "5-Ethyl-2-methyl-6-morpholino-[1,2,4]triazolo[1,5-a]pyrimidin-7(4H)-one",
+              "byproducts": [
+                "CCO",
+                "O"
+              ],
+              "byproduct_names": [
+                "EtOH",
+                "H2O"
+              ],
+              "conditions": "AcOH, 115 C, 12 h (Novartis HRO761 core cyclocondensation)",
+              "precedent": "Novartis HRO761 triazolopyrimidinone synthesis (WO2022/249060; Nature 2024, 629, 443)",
+              "lit_yield_est_pct": 81,
+              "expected_cip": [],
+              "product_canonical_smiles": "CCc1[nH]c2nc(C)nn2c(=O)c1N1CCOCC1",
+              "product_formula": "C12H17N5O2",
+              "reactant_formulas": [
+                "C11H19NO4",
+                "C3H6N4"
+              ],
+              "byproduct_formulas": [
+                "C2H6O",
+                "H2O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 14,
+                "O": 4,
+                "N": 5,
+                "H": 25
+              },
+              "rhs_counts": {
+                "C": 14,
+                "N": 5,
+                "O": 4,
+                "H": 25
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 80.4,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 3,
+              "branch": "Fragment B (Parallel Anilide Electrophile)",
+              "in_lls": false,
+              "name": "Acylation of 2-Chloro-4-(trifluoromethyl)aniline",
+              "reactants": [
+                "Nc1ccc(C(F)(F)F)cc1Cl",
+                "O=C(Cl)CCl"
+              ],
+              "reactant_names": [
+                "2-Chloro-4-(trifluoromethyl)aniline",
+                "2-Chloroacetyl chloride"
+              ],
+              "product": "O=C(CCl)Nc1ccc(C(F)(F)F)cc1Cl",
+              "product_name": "2-Chloro-N-(2-chloro-4-(trifluoromethyl)phenyl)acetamide",
+              "byproducts": [
+                "Cl"
+              ],
+              "byproduct_names": [
+                "HCl (scavenged by DIPEA)"
+              ],
+              "conditions": "DIPEA (1.3 eq), CH2Cl2, 0 -> 25 C, 2 h",
+              "precedent": "Novartis HRO761 acetanilide sidechain synthesis (WO2022/249060)",
+              "lit_yield_est_pct": 94,
+              "expected_cip": [],
+              "rxn_smarts": "[N;H2:1][c:2].[C:3](=[O:4])([Cl])[C:5][Cl]>>[NH:1]([c:2])[C:3](=[O:4])[C:5][Cl]",
+              "product_canonical_smiles": "O=C(CCl)Nc1ccc(C(F)(F)F)cc1Cl",
+              "product_formula": "C9H6Cl2F3NO",
+              "reactant_formulas": [
+                "C7H5ClF3N",
+                "C2H2Cl2O"
+              ],
+              "byproduct_formulas": [
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 1,
+                "C": 9,
+                "F": 3,
+                "Cl": 3,
+                "H": 7,
+                "O": 1
+              },
+              "rhs_counts": {
+                "O": 1,
+                "C": 9,
+                "Cl": 3,
+                "N": 1,
+                "F": 3,
+                "H": 7
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 88.2,
+              "rxn_smarts_verified": true
+            },
+            {
+              "step": 4,
+              "branch": "Convergent Alkylation (LLS-3)",
+              "in_lls": true,
+              "name": "Regioselective N4-Alkylation -> NSP-WRN-06 (Right-Sized -203 Da Core)",
+              "reactants": [
+                "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2[nH]1",
+                "O=C(CCl)Nc1ccc(C(F)(F)F)cc1Cl"
+              ],
+              "reactant_names": [
+                "5-Ethyl-2-methyl-6-morpholino-triazolopyrimidinone",
+                "2-Chloro-N-(2-Cl-4-CF3-Ph)acetamide"
+              ],
+              "product": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+              "product_name": "NSP-WRN-06 (Right-Sized HRO761 Core, MW 498.9 Da, 0 Ro5 Violations)",
+              "byproducts": [
+                "Cl"
+              ],
+              "byproduct_names": [
+                "HCl (scavenged by K2CO3)"
+              ],
+              "conditions": "K2CO3 (2.0 eq), KI (0.2 eq), DMF, 60 C, 4 h",
+              "precedent": "Novartis HRO761 convergent N4-alkylation (WO2022/249060; Nature 2024)",
+              "lit_yield_est_pct": 85,
+              "expected_cip": [],
+              "product_canonical_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+              "product_formula": "C21H22ClF3N6O3",
+              "reactant_formulas": [
+                "C12H17N5O2",
+                "C9H6Cl2F3NO"
+              ],
+              "byproduct_formulas": [
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 21,
+                "N": 6,
+                "O": 3,
+                "H": 23,
+                "Cl": 2,
+                "F": 3
+              },
+              "rhs_counts": {
+                "C": 21,
+                "N": 6,
+                "O": 3,
+                "F": 3,
+                "Cl": 2,
+                "H": 23
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 93.2,
+              "rxn_smarts_verified": null
+            }
+          ]
+        }
+      },
+      "right_sizing_delta_wrn06_vs_hro761": {
+        "delta_mw_Da": -203.2,
+        "delta_tpsa_A2": -66.32,
+        "delta_qed": 0.288,
+        "hro761_ro5_violations": 1,
+        "wrn06_ro5_violations": 0
+      },
+      "admet_profiles": {
+        "NSP-WRN-02": {
+          "compound_id": "NSP-WRN-02",
+          "role": "Pyrimidine-Sulfonamide Champion (231 nM, LipE 3.38)",
+          "canonical_smiles": "Cc1ccc(NC(=O)CNS(=O)(=O)c2nc(-c3ccc(C#N)cc3)cc(C(F)(F)F)n2)cc1",
+          "formula": "C21H16F3N5O3S",
+          "cip_centers": [],
+          "Pred_pActivity": 6.6365,
+          "Pred_IC50_nM": 230.92,
+          "LipE": 3.38,
+          "MW": 475.45,
+          "cLogP": 3.26,
+          "cLogD_74_est": 3.26,
+          "TPSA": 124.84,
+          "HBD": 2,
+          "HBA": 6,
+          "RotB": 6,
+          "Fsp3": 0.143,
+          "Rings": 3,
+          "AromRings": 3,
+          "QED": 0.528,
+          "SA_Score": 2.55,
+          "CNS_MPO": 2.92,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "LOW (Peripheral; TPSA > 120 A^2)",
+          "ESOL_LogS": -4.85,
+          "ESOL_mg_mL": 0.0067,
+          "ESOL_uM": 14.2,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 2.5,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Open Babel pH 7.4: q=0 (neutral sulfonamide/pyrimidine)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "NSP-WRN-04": {
+          "compound_id": "NSP-WRN-04",
+          "role": "Non-Covalent Cys727-Pocket Pyrimidine (325 nM, QED 0.61)",
+          "canonical_smiles": "CS(=O)(=O)CC[C@@H](NC(=O)c1cnc(C(F)(F)F)nc1Oc1ccc(F)cc1)C1CC1",
+          "formula": "C19H19F4N3O4S",
+          "cip_centers": [
+            {
+              "atom_idx": 6,
+              "cip": "R"
+            }
+          ],
+          "Pred_pActivity": 6.4879,
+          "Pred_IC50_nM": 325.14,
+          "LipE": 3.12,
+          "MW": 461.44,
+          "cLogP": 3.37,
+          "cLogD_74_est": 3.37,
+          "TPSA": 98.25,
+          "HBD": 1,
+          "HBA": 6,
+          "RotB": 8,
+          "Fsp3": 0.421,
+          "Rings": 3,
+          "AromRings": 2,
+          "QED": 0.606,
+          "SA_Score": 3.2,
+          "CNS_MPO": 3.96,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "MODERATE (TPSA 90-120 A^2)",
+          "ESOL_LogS": -4.58,
+          "ESOL_mg_mL": 0.0121,
+          "ESOL_uM": 26.2,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 2.2,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Open Babel pH 7.4: q=0 (saturated non-covalent sulfone; zero Michael acceptor)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "NSP-WRN-06": {
+          "compound_id": "NSP-WRN-06",
+          "role": "Right-Sized HRO761 Core (-203 Da, 0 Ro5, 717 nM)",
+          "canonical_smiles": "CCc1c(N2CCOCC2)c(=O)n2nc(C)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+          "formula": "C21H22ClF3N6O3",
+          "cip_centers": [],
+          "Pred_pActivity": 6.1447,
+          "Pred_IC50_nM": 716.6,
+          "LipE": 3.24,
+          "MW": 498.89,
+          "cLogP": 2.909,
+          "cLogD_74_est": 2.91,
+          "TPSA": 93.76,
+          "HBD": 1,
+          "HBA": 6,
+          "RotB": 5,
+          "Fsp3": 0.429,
+          "Rings": 4,
+          "AromRings": 3,
+          "QED": 0.581,
+          "SA_Score": 2.94,
+          "CNS_MPO": 4.26,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "MODERATE-HIGH (CNS MPO >= 4.0)",
+          "ESOL_LogS": -4.76,
+          "ESOL_mg_mL": 0.0086,
+          "ESOL_uM": 17.3,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 3.8,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Open Babel pH 7.4: q=0 (neutral morpholine-triazolopyrimidinone)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "NSP-WRN-08": {
+          "compound_id": "NSP-WRN-08",
+          "role": "Compact Thiadiazole-Pyrimidine Urea (829 nM, MW 406)",
+          "canonical_smiles": "N#Cc1cc(NC(=O)Nc2nnc(-c3ccnc(N)n3)s2)ccc1C(F)(F)F",
+          "formula": "C15H9F3N8OS",
+          "cip_centers": [],
+          "Pred_pActivity": 6.0814,
+          "Pred_IC50_nM": 829.13,
+          "LipE": 2.97,
+          "MW": 406.35,
+          "cLogP": 3.112,
+          "cLogD_74_est": 3.11,
+          "TPSA": 142.5,
+          "HBD": 3,
+          "HBA": 8,
+          "RotB": 3,
+          "Fsp3": 0.067,
+          "Rings": 3,
+          "AromRings": 3,
+          "QED": 0.606,
+          "SA_Score": 2.71,
+          "CNS_MPO": 3.22,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "LOW (Peripheral; TPSA > 120 A^2)",
+          "ESOL_LogS": -4.57,
+          "ESOL_mg_mL": 0.0109,
+          "ESOL_uM": 26.8,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 4.1,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Open Babel pH 7.4: q=0 (2-aminopyrimidine pKa ~3.5-4.1)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": false,
+          "Egan_Pass": false,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "HRO761": {
+          "compound_id": "HRO761",
+          "role": "Clinical Ph1 Non-Covalent Ref (8PFO YHC, Novartis)",
+          "canonical_smiles": "CCc1c(N2CCN(C(=O)c3ncnc(C)c3O)CC2)c(=O)n2nc(C3=CCOCC3)nc2n1CC(=O)Nc1ccc(C(F)(F)F)cc1Cl",
+          "formula": "C31H31ClF3N9O5",
+          "cip_centers": [],
+          "Pred_pActivity": null,
+          "Pred_IC50_nM": null,
+          "LipE": null,
+          "MW": 702.09,
+          "cLogP": 3.334,
+          "cLogD_74_est": 3.33,
+          "TPSA": 160.08,
+          "HBD": 2,
+          "HBA": 10,
+          "RotB": 7,
+          "Fsp3": 0.387,
+          "Rings": 6,
+          "AromRings": 4,
+          "QED": 0.293,
+          "SA_Score": 3.64,
+          "CNS_MPO": 2.67,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "LOW (Peripheral; TPSA > 120 A^2)",
+          "ESOL_LogS": -6.15,
+          "ESOL_mg_mL": 0.0005,
+          "ESOL_uM": 0.7,
+          "ESOL_Class": "Poorly Soluble",
+          "basic_pKa_est": 4.0,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Open Babel pH 7.4: q=0 (bRo5 MW 702.1, 2 Ro5 violations; 5-OH-pyrimidine weakly acidic)",
+          "Ro5_Violations": 1,
+          "Veber_Pass": false,
+          "Egan_Pass": false,
+          "Muegge_Pass": false,
+          "Muegge_Fails": [
+            "MW>600",
+            "TPSA>150"
+          ],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "MODERATE-HIGH (bRo5/4+ arom rings)"
+        },
+        "VVD-133214": {
+          "compound_id": "VVD-133214",
+          "role": "Clinical Ph1/2 Covalent Ref (7GQU / RO7589831, Vividion)",
+          "canonical_smiles": "CC(F)(F)c1ncc(C(=O)N[C@H](/C=C/S(C)(=O)=O)C2CC2)c(Oc2ccccc2)n1",
+          "formula": "C20H21F2N3O4S",
+          "cip_centers": [
+            {
+              "atom_idx": 11,
+              "cip": "S"
+            }
+          ],
+          "Pred_pActivity": null,
+          "Pred_IC50_nM": null,
+          "LipE": null,
+          "MW": 437.47,
+          "cLogP": 3.447,
+          "cLogD_74_est": 3.45,
+          "TPSA": 98.25,
+          "HBD": 1,
+          "HBA": 6,
+          "RotB": 8,
+          "Fsp3": 0.35,
+          "Rings": 3,
+          "AromRings": 2,
+          "QED": 0.679,
+          "SA_Score": 3.57,
+          "CNS_MPO": 4.06,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "MODERATE-HIGH (CNS MPO >= 4.0)",
+          "ESOL_LogS": -4.49,
+          "ESOL_mg_mL": 0.0141,
+          "ESOL_uM": 32.2,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 2.2,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Neutral q=0; carries covalent Cys727 vinyl-sulfone Michael acceptor warhead",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        }
+      }
+    }
+  },
+  "mission_b_prmt5_08": {
+    "mmgbsa_v7_champion": {
+      "compound_id": "NSP-PRMT5-08",
+      "series": "Dihydrofuro-Aminoquinoline (9ZL4 Hybrid)",
+      "smiles": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+      "pred_ic50_nM": 39.191,
+      "pred_pActivity": 7.407,
+      "cip_label": "Achiral",
+      "cip_retention": "20/20",
+      "winning_pose_tag": "conf23_ori0",
+      "pose_sdf": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\prmt5_mta_discovery\\physics_3d_v7\\prepared_poses_9zl4\\NSP-PRMT5-08_9zl4_minimized_3d.sdf",
+      "charge_meta": {
+        "charge_method": "rdkit_mmff94",
+        "net_charge_e": 0.0,
+        "raw_charge_drift_e": 0.0,
+        "disclosure": "AmberTools (sqm) AM1-BCC unavailable; RDKit MMFF94 partial charges normalized to exact formal charge (0.000000 e) with OpenFF Sage (openff-2.2.0.offxml)."
+      },
+      "dG_bind_mean_kcal": -45.51,
+      "dG_bind_sd_kcal": 6.369,
+      "dE_vdW_mean_kcal": -57.631,
+      "dE_vdW_sd_kcal": 4.511,
+      "dE_elec_mean_kcal": -21.983,
+      "dE_elec_sd_kcal": 5.255,
+      "dG_GB_mean_kcal": 42.333,
+      "dG_GB_sd_kcal": 3.354,
+      "dG_SA_mean_kcal": -8.228,
+      "dG_SA_sd_kcal": 0.229,
+      "max_abs_bonded_err_kcal": 0.0,
+      "max_nb_identity_err_kcal": 0.0004663,
+      "lig_mta_direct": {
+        "dG_obc2_mean_kcal": -0.33,
+        "dG_obc2_sd_kcal": 0.288,
+        "dE_gas_mean_kcal": -0.953,
+        "dE_gas_sd_kcal": 0.682,
+        "dE_vdW_mean_kcal": -1.251,
+        "dE_elec_mean_kcal": 0.298,
+        "min_heavy_dist_mean_A": 4.415,
+        "min_s5_dist_mean_A": 4.692
+      },
+      "pocket_contacts_mean_A": {
+        "Glu444_polar": 2.916,
+        "Lys333_polar": 2.938,
+        "Glu435_polar": 3.348,
+        "Phe327_heavy": 3.455,
+        "Trp579_heavy": 3.374
+      },
+      "wall_s": 147.6,
+      "mmgbsa_rank": 1
+    },
+    "md_1ns_nsp_prmt5_08": {
+      "compound_id": "NSP-PRMT5-08",
+      "generated_utc": "2026-12-21T10:32:41.173189+00:00",
+      "openmm_version": "8.6.1",
+      "rdkit_version": "2026.09.3",
+      "hardware_governance": {
+        "checked_at_utc": "2026-12-21T09:42:48.577253+00:00",
+        "attempt": 1,
+        "gpus": [
+          {
+            "index": 0,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 17.0,
+            "mem_used_mib": 10376.0,
+            "mem_free_mib": 1735.0,
+            "mem_total_mib": 12288.0
+          },
+          {
+            "index": 1,
+            "name": "NVIDIA GeForce RTX 3060",
+            "util_pct": 0.0,
+            "mem_used_mib": 4302.0,
+            "mem_free_mib": 7809.0,
+            "mem_total_mib": 12288.0
+          }
+        ],
+        "selected_platform": "OpenCL",
+        "selected_properties": {
+          "DeviceIndex": "1",
+          "Precision": "mixed"
+        },
+        "opencl_device_name": "NVIDIA GeForce RTX 3060",
+        "gpu0_untouched": true
+      },
+      "system_setup": {
+        "receptor": "9ZL4 PRMT5 catalytic Rossmann + beta-barrel domain (Chain A, res 293-637, 345 res, 0 gaps)",
+        "cofactor": "MTA (9ZL4 Chain A -> Chain B, neutral q=0 at pH 7.4)",
+        "total_atoms": 76754,
+        "n_waters_total": 23684,
+        "n_cryst_waters_retained": 19,
+        "n_na_ions": 77,
+        "n_cl_ions": 64,
+        "hmr_mass_amu": 3.0,
+        "dt_fs": 4.0,
+        "nvt_ps": 20.0,
+        "npt_eq_ps": 30.0,
+        "prod_ps": 1000.0,
+        "prod_steps": 250000,
+        "n_frames": 200,
+        "stride_ps": 5.0,
+        "charge_disclosure": "AmberTools sqm unavailable; RDKit MMFF94 partial charges normalized to exact 0.000000 e with OpenFF Sage 2.2.0.",
+        "mta_charge_meta": {
+          "charge_method": "rdkit_mmff94",
+          "net_charge_e": 0.0,
+          "raw_charge_drift_e": 0.0
+        },
+        "lig_charge_meta": {
+          "charge_method": "rdkit_mmff94",
+          "net_charge_e": 0.0,
+          "raw_charge_drift_e": 0.0
+        }
+      },
+      "summary_metrics": {
+        "lig_rmsd_A": {
+          "mean": 0.927,
+          "sd": 0.186,
+          "min": 0.51,
+          "max": 1.382,
+          "second_half_mean": 0.893
+        },
+        "lig_int_rmsd_A": {
+          "mean": 0.321,
+          "sd": 0.077,
+          "min": 0.158,
+          "max": 0.71,
+          "second_half_mean": 0.332
+        },
+        "mta_rmsd_A": {
+          "mean": 0.533,
+          "sd": 0.118,
+          "min": 0.217,
+          "max": 0.909,
+          "second_half_mean": 0.544
+        },
+        "pocket_ca_rmsd_A": {
+          "mean": 0.781,
+          "sd": 0.099,
+          "min": 0.469,
+          "max": 0.999,
+          "second_half_mean": 0.814
+        },
+        "full_ca_rmsd_A": {
+          "mean": 0.987,
+          "sd": 0.113,
+          "min": 0.617,
+          "max": 1.213,
+          "second_half_mean": 1.059
+        },
+        "density_g_cm3": {
+          "mean": 1.017,
+          "sd": 0.002,
+          "min": 1.012,
+          "max": 1.02,
+          "second_half_mean": 1.017
+        },
+        "temp_K": {
+          "mean": 300.93,
+          "sd": 1.135,
+          "min": 298.32,
+          "max": 304.08,
+          "second_half_mean": 300.855
+        },
+        "cip_label": "Achiral",
+        "cip_lig_passed": "200/200",
+        "cip_mta_passed": "200/200",
+        "mean_first_shell_waters": 4.17,
+        "mean_active_bridge_waters": 2.96,
+        "prod_wall_s": 2508.8,
+        "total_wall_s": 2992.6,
+        "throughput_ns_per_day": 34.44
+      },
+      "contact_summary": {
+        "Lig_MTA_heavy_A": {
+          "mean": 3.603,
+          "sd": 0.277,
+          "min": 3.0,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 91.5,
+          "occ_le_4_5A_pct": 99.5
+        },
+        "Lig_MTA_S5_A": {
+          "mean": 4.145,
+          "sd": 0.471,
+          "min": 3.153,
+          "threshold_A": 4.5,
+          "occ_le_4_5A_pct": 71.0,
+          "occ_le_4_0A_pct": 44.0
+        },
+        "LigPolar_MTA_S5_A": {
+          "mean": 4.145,
+          "sd": 0.471,
+          "min": 3.153,
+          "threshold_A": 4.5,
+          "occ_le_4_5A_pct": 71.0,
+          "occ_le_4_0A_pct": 44.0
+        },
+        "Glu444": {
+          "mean": 4.301,
+          "sd": 0.498,
+          "min": 3.096,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 4.5,
+          "occ_le_4_0A_pct": 27.5,
+          "occ_le_4_5A_pct": 64.5
+        },
+        "Lys333": {
+          "mean": 2.85,
+          "sd": 0.132,
+          "min": 2.568,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 100.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Glu435": {
+          "mean": 2.999,
+          "sd": 0.199,
+          "min": 2.658,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 97.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Leu437_O": {
+          "mean": 3.691,
+          "sd": 0.256,
+          "min": 3.039,
+          "threshold_A": 3.5,
+          "occ_le_3_5A_pct": 21.0,
+          "occ_le_4_0A_pct": 88.0,
+          "occ_le_4_5A_pct": 99.5
+        },
+        "Phe327": {
+          "mean": 3.418,
+          "sd": 0.185,
+          "min": 2.967,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 99.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Trp579": {
+          "mean": 3.434,
+          "sd": 0.184,
+          "min": 2.969,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 100.0,
+          "occ_le_4_5A_pct": 100.0
+        },
+        "Leu436": {
+          "mean": 3.81,
+          "sd": 0.248,
+          "min": 3.365,
+          "threshold_A": 4.5,
+          "occ_le_4_5A_pct": 98.5,
+          "occ_le_4_0A_pct": 83.0
+        },
+        "Phe580": {
+          "mean": 3.635,
+          "sd": 0.26,
+          "min": 2.932,
+          "threshold_A": 4.0,
+          "occ_le_4_0A_pct": 90.5,
+          "occ_le_4_5A_pct": 99.5
+        }
+      },
+      "top_water_bridges": [
+        {
+          "residue": "Leu437",
+          "frames": 178,
+          "occupancy_pct": 89.0,
+          "mean_leg_dist_A": 2.863
+        },
+        {
+          "residue": "Glu444",
+          "frames": 169,
+          "occupancy_pct": 84.5,
+          "mean_leg_dist_A": 2.783
+        },
+        {
+          "residue": "Ser439",
+          "frames": 156,
+          "occupancy_pct": 78.0,
+          "mean_leg_dist_A": 2.911
+        },
+        {
+          "residue": "Gln309",
+          "frames": 136,
+          "occupancy_pct": 68.0,
+          "mean_leg_dist_A": 2.967
+        },
+        {
+          "residue": "Asn443",
+          "frames": 58,
+          "occupancy_pct": 29.0,
+          "mean_leg_dist_A": 3.117
+        },
+        {
+          "residue": "Ser310",
+          "frames": 54,
+          "occupancy_pct": 27.0,
+          "mean_leg_dist_A": 3.02
+        },
+        {
+          "residue": "Tyr304",
+          "frames": 43,
+          "occupancy_pct": 21.5,
+          "mean_leg_dist_A": 2.981
+        },
+        {
+          "residue": "Thr323",
+          "frames": 6,
+          "occupancy_pct": 3.0,
+          "mean_leg_dist_A": 3.05
+        },
+        {
+          "residue": "Leu436",
+          "frames": 4,
+          "occupancy_pct": 2.0,
+          "mean_leg_dist_A": 3.023
+        },
+        {
+          "residue": "Pro311",
+          "frames": 2,
+          "occupancy_pct": 1.0,
+          "mean_leg_dist_A": 2.969
+        },
+        {
+          "residue": "Leu312",
+          "frames": 2,
+          "occupancy_pct": 1.0,
+          "mean_leg_dist_A": 2.984
+        },
+        {
+          "residue": "Gln313",
+          "frames": 1,
+          "occupancy_pct": 0.5,
+          "mean_leg_dist_A": 3.061
+        }
+      ],
+      "representative_pdb": {
+        "frame": 200,
+        "time_ps": 1000.0,
+        "local_path": "F:\\NORTHSTAR_OS\\Projects\\NSP_MATH_SCIENCE_SPRINT_V2_20261219\\sprint_v8_3d_physics_synthesis\\prmt5_08\\PRMT5_9ZL4_NSP_PRMT5_08_1ns_tip3p_rep.pdb",
+        "brain_path": "C:\\Users\\andre\\.gemini\\antigravity\\brain\\1349a0f5-5ac2-44bc-badf-16ef0e91aa30\\structures\\PRMT5_9ZL4_NSP_PRMT5_08_1ns_tip3p_rep.pdb",
+        "total_atoms_in_rep_pdb": 5582,
+        "n_bridging_waters_retained": 7
+      }
+    },
+    "retrosynthesis_and_admet": {
+      "generated_utc": "2026-12-21T09:33:41.278641+00:00",
+      "retrosynthesis": {
+        "NSP-PRMT5-08": {
+          "route_name": "Convergent Pd-Heck Dihydrofuro-2-AQ + Oxazolone Route",
+          "target_id": "NSP-PRMT5-08",
+          "target_canonical_smiles": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+          "target_formula": "C22H19N5O4",
+          "target_cip_centers": [],
+          "n_steps_total": 7,
+          "n_steps_lls": 6,
+          "all_steps_atom_balanced": true,
+          "final_structure_exact_match": true,
+          "estimated_lls_overall_yield_pct": 37.1,
+          "steps": [
+            {
+              "step": 1,
+              "branch": "Fragment A (Dihydrofuro-2-AQ, LLS-1)",
+              "in_lls": true,
+              "name": "HATU Amide Coupling of Methyl 4-Amino-3-bromobenzoate & 2,5-Dihydrofuran-3-carboxylic Acid",
+              "reactants": [
+                "COC(=O)c1ccc(N)c(Br)c1",
+                "O=C(O)C1=CCOC1"
+              ],
+              "reactant_names": [
+                "Methyl 4-amino-3-bromobenzoate",
+                "2,5-Dihydrofuran-3-carboxylic acid"
+              ],
+              "product": "COC(=O)c1ccc(NC(=O)C2=CCOC2)c(Br)c1",
+              "product_name": "Methyl 3-bromo-4-(2,5-dihydrofuran-3-carboxamido)benzoate",
+              "byproducts": [
+                "O"
+              ],
+              "byproduct_names": [
+                "H2O"
+              ],
+              "conditions": "HATU (1.2 eq), DIPEA (2.5 eq), DMF, 25 C, 6 h (or oxalyl chloride / pyridine)",
+              "precedent": "Anilide assembly for Pd-catalyzed furoquinolinone cyclization (J. Org. Chem. / WO2023/009745)",
+              "lit_yield_est_pct": 88,
+              "expected_cip": [],
+              "rxn_smarts": "[N;H2:1][c:2].[C:3](=[O:4])[OH]>>[NH:1]([c:2])[C:3](=[O:4])",
+              "product_canonical_smiles": "COC(=O)c1ccc(NC(=O)C2=CCOC2)c(Br)c1",
+              "product_formula": "C13H12BrNO4",
+              "reactant_formulas": [
+                "C8H8BrNO2",
+                "C5H6O3"
+              ],
+              "byproduct_formulas": [
+                "H2O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 5,
+                "N": 1,
+                "Br": 1,
+                "H": 14
+              },
+              "rhs_counts": {
+                "C": 13,
+                "O": 5,
+                "N": 1,
+                "Br": 1,
+                "H": 14
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 94.8,
+              "rxn_smarts_verified": true
+            },
+            {
+              "step": 2,
+              "branch": "Fragment A (Dihydrofuro-2-AQ, LLS-2)",
+              "in_lls": true,
+              "name": "Intramolecular Pd-Catalyzed Heck / C-H Direct Arylation to Furo[3,4-c]quinolin-4(5H)-one",
+              "reactants": [
+                "COC(=O)c1ccc(NC(=O)C2=CCOC2)c(Br)c1"
+              ],
+              "reactant_names": [
+                "Methyl 3-bromo-4-(2,5-dihydrofuran-3-carboxamido)benzoate"
+              ],
+              "product": "COC(=O)c1ccc2[nH]c(=O)c3c(c2c1)COC3",
+              "product_name": "Methyl 4-oxo-1,3,4,5-tetrahydrofuro[3,4-c]quinoline-8-carboxylate",
+              "byproducts": [
+                "Br"
+              ],
+              "byproduct_names": [
+                "HBr (scavenged by K2CO3)"
+              ],
+              "conditions": "Pd(OAc)2 (5 mol%), PCy3\u00b7HBF4 (10 mol%), K2CO3 (2.0 eq), DMA, 120 C, 14 h",
+              "precedent": "Intramolecular Pd-catalyzed oxidative/Heck lactamization (Fagnou / Grigg; furo[3,4-c]quinolinones)",
+              "lit_yield_est_pct": 80,
+              "expected_cip": [],
+              "product_canonical_smiles": "COC(=O)c1ccc2[nH]c(=O)c3c(c2c1)COC3",
+              "product_formula": "C13H11NO4",
+              "reactant_formulas": [
+                "C13H12BrNO4"
+              ],
+              "byproduct_formulas": [
+                "HBr"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 4,
+                "N": 1,
+                "Br": 1,
+                "H": 12
+              },
+              "rhs_counts": {
+                "C": 13,
+                "O": 4,
+                "N": 1,
+                "H": 12,
+                "Br": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 75.2,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 3,
+              "branch": "Fragment A (Dihydrofuro-2-AQ, LLS-3)",
+              "in_lls": true,
+              "name": "POCl3 Chlorination to 4-Chloro-1,3-dihydrofuro[3,4-c]quinoline Ester",
+              "reactants": [
+                "COC(=O)c1ccc2[nH]c(=O)c3c(c2c1)COC3",
+                "O=P(Cl)(Cl)Cl"
+              ],
+              "reactant_names": [
+                "Furo[3,4-c]quinolin-4(5H)-one ester",
+                "POCl3"
+              ],
+              "product": "COC(=O)c1ccc2nc(Cl)c3c(c2c1)COC3",
+              "product_name": "Methyl 4-chloro-1,3-dihydrofuro[3,4-c]quinoline-8-carboxylate",
+              "byproducts": [
+                "O=P(O)(Cl)Cl"
+              ],
+              "byproduct_names": [
+                "HOPOCl2 (hydrolyzed on workup)"
+              ],
+              "conditions": "POCl3 (3.0 eq), DIPEA (1.2 eq), MeCN, 80 C, 3 h",
+              "precedent": "Standard 2-quinolone -> 2-chloroquinoline activation (Amgen/Tango PRMT5 patents)",
+              "lit_yield_est_pct": 90,
+              "expected_cip": [],
+              "product_canonical_smiles": "COC(=O)c1ccc2nc(Cl)c3c(c2c1)COC3",
+              "product_formula": "C13H10ClNO3",
+              "reactant_formulas": [
+                "C13H11NO4",
+                "Cl3OP"
+              ],
+              "byproduct_formulas": [
+                "HCl2O2P"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 5,
+                "N": 1,
+                "H": 11,
+                "P": 1,
+                "Cl": 3
+              },
+              "rhs_counts": {
+                "C": 13,
+                "O": 5,
+                "N": 1,
+                "Cl": 3,
+                "H": 11,
+                "P": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 66.2,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 4,
+              "branch": "Fragment A (Dihydrofuro-2-AQ, LLS-4)",
+              "in_lls": true,
+              "name": "Chemoselective C4-Amination (Pd/Buchwald-NH2 or NH3/NH4OH) -> 4-Amino Ester",
+              "reactants": [
+                "COC(=O)c1ccc2nc(Cl)c3c(c2c1)COC3",
+                "N"
+              ],
+              "reactant_names": [
+                "Methyl 4-chloro-1,3-dihydrofuro[3,4-c]quinoline-8-carboxylate",
+                "NH3 (equiv. via benzophenone imine or BocNH2)"
+              ],
+              "product": "COC(=O)c1ccc2nc(N)c3c(c2c1)COC3",
+              "product_name": "Methyl 4-amino-1,3-dihydrofuro[3,4-c]quinoline-8-carboxylate",
+              "byproducts": [
+                "Cl"
+              ],
+              "byproduct_names": [
+                "HCl"
+              ],
+              "conditions": "Pd2(dba)3/BINAP, benzophenone imine, Cs2CO3, dioxane 100 C; then aq. HCl hydrolysis (net NH3)",
+              "precedent": "Buchwald-Hartwig 2-chloroquinoline amination (CHEMBL6162462 / WO2023/009745)",
+              "lit_yield_est_pct": 85,
+              "expected_cip": [],
+              "product_canonical_smiles": "COC(=O)c1ccc2nc(N)c3c(c2c1)COC3",
+              "product_formula": "C13H12N2O3",
+              "reactant_formulas": [
+                "C13H10ClNO3",
+                "H3N"
+              ],
+              "byproduct_formulas": [
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 3,
+                "N": 2,
+                "Cl": 1,
+                "H": 13
+              },
+              "rhs_counts": {
+                "C": 13,
+                "O": 3,
+                "N": 2,
+                "H": 13,
+                "Cl": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 87.0,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 5,
+              "branch": "Fragment A (Benzylic Alcohol & Chloride, LLS-5)",
+              "in_lls": true,
+              "name": "Ester Reduction (LiBH4) + SOCl2 Chlorination to Benzylic Electrophile",
+              "reactants": [
+                "COC(=O)c1ccc2nc(N)c3c(c2c1)COC3",
+                "[H][H]",
+                "[H][H]",
+                "O=S(Cl)Cl"
+              ],
+              "reactant_names": [
+                "4-Amino-1,3-dihydrofuro[3,4-c]quinoline-8-carboxylate",
+                "2 H2 (hydride equiv. LiBH4)",
+                "SOCl2"
+              ],
+              "product": "Nc1nc2ccc(CCl)cc2c2c1COC2",
+              "product_name": "8-(Chloromethyl)-1,3-dihydrofuro[3,4-c]quinolin-4-amine",
+              "byproducts": [
+                "CO",
+                "O=S=O",
+                "Cl"
+              ],
+              "byproduct_names": [
+                "MeOH",
+                "SO2",
+                "HCl"
+              ],
+              "conditions": "1) LiBH4 (2.5 eq), THF/MeOH, 0 -> 25 C; 2) SOCl2 (1.5 eq), CH2Cl2, 0 -> 25 C, 2 h",
+              "precedent": "2-Aminoquinolin-6-ylmethyl chloride assembly (WO2022/169948 PRMT5 oxazolone series)",
+              "lit_yield_est_pct": 84,
+              "expected_cip": [],
+              "product_canonical_smiles": "Nc1nc2ccc(CCl)cc2c2c1COC2",
+              "product_formula": "C12H11ClN2O",
+              "reactant_formulas": [
+                "C13H12N2O3",
+                "H2",
+                "H2",
+                "Cl2OS"
+              ],
+              "byproduct_formulas": [
+                "CH4O",
+                "O2S",
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "C": 13,
+                "O": 4,
+                "N": 2,
+                "H": 16,
+                "S": 1,
+                "Cl": 2
+              },
+              "rhs_counts": {
+                "N": 2,
+                "C": 13,
+                "Cl": 2,
+                "O": 4,
+                "H": 16,
+                "S": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 63.9,
+              "rxn_smarts_verified": null
+            },
+            {
+              "step": 6,
+              "branch": "Fragment B (Parallel Oxazolone Amide)",
+              "in_lls": false,
+              "name": "T3P Amide Coupling to N-Methyl-2-oxo-N-(pyridin-2-yl)-2,3-dihydrooxazole-4-carboxamide",
+              "reactants": [
+                "O=C(O)c1coc(=O)[nH]1",
+                "CNc1ccccn1"
+              ],
+              "reactant_names": [
+                "2-Oxo-2,3-dihydrooxazole-4-carboxylic acid",
+                "N-Methylpyridin-2-amine"
+              ],
+              "product": "CN(C(=O)c1coc(=O)[nH]1)c1ccccn1",
+              "product_name": "N-Methyl-2-oxo-N-(pyridin-2-yl)-2,3-dihydrooxazole-4-carboxamide",
+              "byproducts": [
+                "O"
+              ],
+              "byproduct_names": [
+                "H2O"
+              ],
+              "conditions": "T3P (1.5 eq, 50% EtOAc), DIPEA (3.0 eq), DMF, 0 -> 25 C, 4 h",
+              "precedent": "CHEMBL5172637 PRMT5 oxazolone-4-carboxamide synthesis (WO2022/169948)",
+              "lit_yield_est_pct": 86,
+              "expected_cip": [],
+              "rxn_smarts": "[C:1](=[O:2])[OH].[N;H1:3]([C:4])[c:5]>>[C:1](=[O:2])[N:3]([C:4])[c:5]",
+              "product_canonical_smiles": "CN(C(=O)c1coc(=O)[nH]1)c1ccccn1",
+              "product_formula": "C10H9N3O3",
+              "reactant_formulas": [
+                "C4H3NO4",
+                "C6H8N2"
+              ],
+              "byproduct_formulas": [
+                "H2O"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "O": 4,
+                "C": 10,
+                "N": 3,
+                "H": 11
+              },
+              "rhs_counts": {
+                "C": 10,
+                "N": 3,
+                "O": 4,
+                "H": 11
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 92.4,
+              "rxn_smarts_verified": true
+            },
+            {
+              "step": 7,
+              "branch": "Convergent N3-Alkylation (LLS-6)",
+              "in_lls": true,
+              "name": "Convergent Oxazolone N3-Alkylation -> NSP-PRMT5-08 (#1 Holo MM/GBSA Champion)",
+              "reactants": [
+                "Nc1nc2ccc(CCl)cc2c2c1COC2",
+                "CN(C(=O)c1coc(=O)[nH]1)c1ccccn1"
+              ],
+              "reactant_names": [
+                "8-(Chloromethyl)-1,3-dihydrofuro[3,4-c]quinolin-4-amine",
+                "Oxazolone-4-carboxamide"
+              ],
+              "product": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+              "product_name": "NSP-PRMT5-08 (#1 Holo PRMT5\u00b7MTA MM/GBSA -45.51 kcal/mol, Achiral)",
+              "byproducts": [
+                "Cl"
+              ],
+              "byproduct_names": [
+                "HCl (scavenged by Cs2CO3)"
+              ],
+              "conditions": "Cs2CO3 (2.0 eq), KI (0.2 eq), DMF, 50 C, 3 h (optional N-Boc protection on 2-NH2 on scale)",
+              "precedent": "CHEMBL5172637 / WO2022/169948 convergent oxazolone N-alkylation",
+              "lit_yield_est_pct": 82,
+              "expected_cip": [],
+              "product_canonical_smiles": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+              "product_formula": "C22H19N5O4",
+              "reactant_formulas": [
+                "C12H11ClN2O",
+                "C10H9N3O3"
+              ],
+              "byproduct_formulas": [
+                "HCl"
+              ],
+              "atom_balanced": true,
+              "element_delta": {},
+              "lhs_counts": {
+                "N": 5,
+                "C": 22,
+                "Cl": 1,
+                "O": 4,
+                "H": 20
+              },
+              "rhs_counts": {
+                "C": 22,
+                "N": 5,
+                "O": 4,
+                "H": 20,
+                "Cl": 1
+              },
+              "product_cip_centers": [],
+              "atom_economy_pct": 92.0,
+              "rxn_smarts_verified": null
+            }
+          ]
+        }
+      },
+      "admet_profiles": {
+        "NSP-PRMT5-08": {
+          "compound_id": "NSP-PRMT5-08",
+          "role": "#1 Holo MM/GBSA Champion (-45.51 kcal/mol, 39.2 nM)",
+          "canonical_smiles": "CN(C(=O)c1coc(=O)n1Cc1ccc2nc(N)c3c(c2c1)COC3)c1ccccn1",
+          "formula": "C22H19N5O4",
+          "cip_centers": [],
+          "Pred_pActivity": 7.4068,
+          "Pred_IC50_nM": 39.191,
+          "LipE": 5.08,
+          "MW": 417.43,
+          "cLogP": 2.322,
+          "cLogD_74_est": 2.15,
+          "TPSA": 116.48,
+          "HBD": 1,
+          "HBA": 7,
+          "RotB": 4,
+          "Fsp3": 0.182,
+          "Rings": 5,
+          "AromRings": 4,
+          "QED": 0.542,
+          "SA_Score": 3.23,
+          "CNS_MPO": 4.47,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "MODERATE-HIGH (CNS MPO >= 4.0)",
+          "ESOL_LogS": -4.13,
+          "ESOL_mg_mL": 0.0311,
+          "ESOL_uM": 74.5,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 7.1,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Dihydrofuro-2-AQ N1 pKa ~7.1 (neutral major state at pH 7.4)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "MODERATE (aromaticity / cLogP)"
+        },
+        "NSP-PRMT5-01": {
+          "compound_id": "NSP-PRMT5-01",
+          "role": "#1 Potency Champion (1.65 nM, (4R))",
+          "canonical_smiles": "Cc1cc2cc(C(=O)N(Cc3ccc(C#N)cn3)[C@@H]3CCCc4cn[nH]c43)ccc2nc1N",
+          "formula": "C25H23N7O",
+          "cip_centers": [
+            {
+              "atom_idx": 18,
+              "cip": "R"
+            }
+          ],
+          "Pred_pActivity": 8.782,
+          "Pred_IC50_nM": 1.652,
+          "LipE": 4.95,
+          "MW": 437.51,
+          "cLogP": 3.835,
+          "cLogD_74_est": 3.58,
+          "TPSA": 124.58,
+          "HBD": 2,
+          "HBA": 6,
+          "RotB": 4,
+          "Fsp3": 0.24,
+          "Rings": 5,
+          "AromRings": 4,
+          "QED": 0.5,
+          "SA_Score": 3.48,
+          "CNS_MPO": 2.74,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "LOW (Peripheral; TPSA > 120 A^2)",
+          "ESOL_LogS": -5.18,
+          "ESOL_mg_mL": 0.0029,
+          "ESOL_uM": 6.7,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 7.3,
+          "dominant_charge_pH74": 0,
+          "pka_note": "2-AQ N1 pKa ~7.3 (neutral in bulk pH 7.4)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "MODERATE (weak base pKa~7.3 + cLogP>=3.5)",
+          "CYP_Risk": "MODERATE (aromaticity / cLogP)"
+        },
+        "NSP-PRMT5-07": {
+          "compound_id": "NSP-PRMT5-07",
+          "role": "#1 Brain-Penetrant Champion (36.7 nM, BBB+)",
+          "canonical_smiles": "CCOc1ncccc1-n1c(=O)nc(N(C)CC)c2ccc(Cl)cc21",
+          "formula": "C18H19ClN4O2",
+          "cip_centers": [],
+          "Pred_pActivity": 7.4358,
+          "Pred_IC50_nM": 36.658,
+          "LipE": 4.15,
+          "MW": 358.83,
+          "cLogP": 3.289,
+          "cLogD_74_est": 3.29,
+          "TPSA": 60.25,
+          "HBD": 0,
+          "HBA": 5,
+          "RotB": 5,
+          "Fsp3": 0.278,
+          "Rings": 3,
+          "AromRings": 3,
+          "QED": 0.7,
+          "SA_Score": 2.72,
+          "CNS_MPO": 5.21,
+          "BBB_BOILED_Egg": true,
+          "BBB_Class": "HIGH (CNS MPO >= 4.5, BOILED-Egg BBB+)",
+          "ESOL_LogS": -4.28,
+          "ESOL_mg_mL": 0.0188,
+          "ESOL_uM": 52.4,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 4.8,
+          "dominant_charge_pH74": 0,
+          "pka_note": "Quinazolin-2-one N3 pKa ~4.8 (100% neutral at pH 7.4)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "TNG456": {
+          "compound_id": "TNG456",
+          "role": "Clinical GBM Ref (9ZL4, Ph1/2)",
+          "canonical_smiles": "C[C@H](c1ccc(C(F)(F)F)cc1)N(C)C(=O)C(=O)Nc1cnc(N)c2cn[nH]c12",
+          "formula": "C18H17F3N6O2",
+          "cip_centers": [
+            {
+              "atom_idx": 1,
+              "cip": "R"
+            }
+          ],
+          "Pred_pActivity": null,
+          "Pred_IC50_nM": null,
+          "LipE": null,
+          "MW": 406.37,
+          "cLogP": 2.717,
+          "cLogD_74_est": 2.5,
+          "TPSA": 117.0,
+          "HBD": 3,
+          "HBA": 5,
+          "RotB": 3,
+          "Fsp3": 0.222,
+          "Rings": 3,
+          "AromRings": 3,
+          "QED": 0.578,
+          "SA_Score": 3.35,
+          "CNS_MPO": 3.68,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "MODERATE (TPSA 90-120 A^2)",
+          "ESOL_LogS": -4.26,
+          "ESOL_mg_mL": 0.0225,
+          "ESOL_uM": 55.5,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 7.2,
+          "dominant_charge_pH74": 0,
+          "pka_note": "4-Amino-1H-pyrazolo[4,3-c]pyridine N5 pKa ~7.2 (neutral at pH 7.4)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [
+            "diketo_group"
+          ],
+          "NIH_Alerts": [
+            "alpha_dicarbonyl"
+          ],
+          "All_Filters_Clean": false,
+          "hERG_Risk": "LOW (neutral/non-basic pKa<7.2, cLogP<3.5)",
+          "CYP_Risk": "LOW-MODERATE (compact Ro5, cLogP<=3.5)"
+        },
+        "MRTX1719": {
+          "compound_id": "MRTX1719",
+          "role": "Clinical Ph3 Ref (7S1S, BMS-986504)",
+          "canonical_smiles": "Cn1ncc(-c2ccc3c(=O)[nH]nc(CN)c3c2)c1-c1c(F)c(Cl)cc(OC2CC2)c1C#N",
+          "formula": "C23H18ClFN6O2",
+          "cip_centers": [],
+          "Pred_pActivity": null,
+          "Pred_IC50_nM": null,
+          "LipE": null,
+          "MW": 464.89,
+          "cLogP": 3.655,
+          "cLogD_74_est": 2.43,
+          "TPSA": 122.61,
+          "HBD": 2,
+          "HBA": 6,
+          "RotB": 5,
+          "Fsp3": 0.217,
+          "Rings": 5,
+          "AromRings": 4,
+          "QED": 0.464,
+          "SA_Score": 3.23,
+          "CNS_MPO": 2.91,
+          "BBB_BOILED_Egg": false,
+          "BBB_Class": "LOW (Peripheral; TPSA > 120 A^2)",
+          "ESOL_LogS": -5.17,
+          "ESOL_mg_mL": 0.0032,
+          "ESOL_uM": 6.8,
+          "ESOL_Class": "Moderately Soluble",
+          "basic_pKa_est": 8.6,
+          "dominant_charge_pH74": 1,
+          "pka_note": "Benzylic -CH2NH2 pKa ~8.6 (cationic +1 at pH 7.4)",
+          "Ro5_Violations": 0,
+          "Veber_Pass": true,
+          "Egan_Pass": true,
+          "Muegge_Pass": true,
+          "Muegge_Fails": [],
+          "PAINS_Alerts": [],
+          "Brenk_Alerts": [],
+          "NIH_Alerts": [],
+          "All_Filters_Clean": true,
+          "hERG_Risk": "MODERATE-HIGH (basic amine pKa>=8 + cLogP>=3.5)",
+          "CYP_Risk": "MODERATE (aromaticity / cLogP)"
+        }
+      }
+    }
+  },
+  "cross_axis_7_champions_1ns_summary": [
+    {
+      "id": "NSP-STING-02",
+      "target": "STING1 (6UKM 2:1)",
+      "lig_rmsd_A": 0.577,
+      "pocket_ca_rmsd_A": 0.567,
+      "cip_retention": "400/400 (1S,2R)",
+      "top_water_bridge": "Gly166/Arg232 (100.0%)",
+      "mmgbsa_kcal": -118.32,
+      "qed": 0.871,
+      "cns_mpo": 5.53,
+      "synth_steps": "5 (5/5 \u0394=0)",
+      "ro5_violations": 0
+    },
+    {
+      "id": "NSP-KEAP-03",
+      "target": "KEAP1 Kelch",
+      "lig_rmsd_A": 1.058,
+      "pocket_ca_rmsd_A": 0.542,
+      "cip_retention": "200/200 (2S,3S)",
+      "top_water_bridge": "Arg415 (58.0%)",
+      "mmgbsa_kcal": -57.45,
+      "qed": 0.401,
+      "cns_mpo": 3.69,
+      "synth_steps": "6 (6/6 \u0394=0)",
+      "ro5_violations": 2
+    },
+    {
+      "id": "NSP-PRMT5-01",
+      "target": "PRMT5\u00b7MTA (9ZL4)",
+      "lig_rmsd_A": 1.872,
+      "pocket_ca_rmsd_A": 0.578,
+      "cip_retention": "200/200 (4R)",
+      "top_water_bridge": "Glu444 (99.5%)",
+      "mmgbsa_kcal": -38.342,
+      "qed": 0.5,
+      "cns_mpo": 2.74,
+      "synth_steps": "6 total / 5 LLS (6/6 \u0394=0)",
+      "ro5_violations": 0
+    },
+    {
+      "id": "NSP-PRMT5-07",
+      "target": "PRMT5\u00b7MTA (9ZL4 BBB+)",
+      "lig_rmsd_A": 1.279,
+      "pocket_ca_rmsd_A": 0.733,
+      "cip_retention": "200/200 Achiral",
+      "top_water_bridge": "Glu444 (78.5%)",
+      "mmgbsa_kcal": -37.617,
+      "qed": 0.7,
+      "cns_mpo": 5.21,
+      "synth_steps": "4 linear (4/4 \u0394=0)",
+      "ro5_violations": 0
+    },
+    {
+      "id": "NSP-PRMT5-08",
+      "target": "PRMT5\u00b7MTA (9ZL4 #1 \u0394G)",
+      "lig_rmsd_A": 0.927,
+      "pocket_ca_rmsd_A": 0.781,
+      "cip_retention": "200/200 Achiral",
+      "top_water_bridge": "Leu437 (89.0%)",
+      "mmgbsa_kcal": -45.51,
+      "qed": 0.542,
+      "cns_mpo": 4.47,
+      "synth_steps": "7 total / 6 LLS (7/7 \u0394=0)",
+      "ro5_violations": 0
+    },
+    {
+      "id": "NSP-WRN-02",
+      "target": "WRN (8PFO Sulfonamide)",
+      "lig_rmsd_A": 1.888,
+      "pocket_ca_rmsd_A": 1.086,
+      "cip_retention": "200/200 Achiral",
+      "top_water_bridge": "Gln850 (75.5%)",
+      "mmgbsa_kcal": -29.028,
+      "qed": 0.528,
+      "cns_mpo": 2.92,
+      "synth_steps": "5 total / 4 LLS (5/5 \u0394=0)",
+      "ro5_violations": 0
+    },
+    {
+      "id": "NSP-WRN-06",
+      "target": "WRN (8PFO -203 Da Core)",
+      "lig_rmsd_A": 0.852,
+      "pocket_ca_rmsd_A": 1.043,
+      "cip_retention": "200/200 Achiral",
+      "top_water_bridge": "Arg854 (95.0%)",
+      "mmgbsa_kcal": -54.655,
+      "qed": 0.581,
+      "cns_mpo": 4.26,
+      "synth_steps": "4 total / 3 LLS (4/4 \u0394=0)",
+      "ro5_violations": 0
+    }
+  ]
+}
